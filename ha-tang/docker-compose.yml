@@ -1,0 +1,43 @@
+# Hạ tầng tùy chọn của Lab 13 (điểm thưởng H1–H3). Lõi bài lab không cần file này và vẫn chạy offline.
+# Hướng dẫn đầy đủ: docs/handouts/34-ha-tang-track-2.md
+#
+# Chạy từ gốc repo, cần Docker:
+#   docker compose -f ha-tang/docker-compose.yml --profile trace up -d     # H1: OTel Collector + Jaeger
+#   docker compose -f ha-tang/docker-compose.yml --profile pii up -d       # H2: Presidio (analyzer + anonymizer)
+#   docker compose -f ha-tang/docker-compose.yml --profile trace --profile pii down   # tắt khi xong
+#
+# Mọi cổng chỉ mở trên 127.0.0.1. Không có khóa API, không gọi dịch vụ ngoài sau khi đã tải image.
+name: caseco-ha-tang
+
+services:
+  otel-collector:
+    profiles: [trace]
+    image: otel/opentelemetry-collector-contrib:0.167.0
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol/config.yaml:ro
+    environment:
+      # Muối cho phép băm bút danh (H1). Đặt trong shell hoặc file ha-tang/.env (đã gitignore), không commit giá trị.
+      MUOI_TRACE: ${MUOI_TRACE:-}
+    ports:
+      - "127.0.0.1:4318:4318"   # OTLP/HTTP: scripts/xuat_trace.py --gui http://127.0.0.1:4318/v1/traces
+    depends_on: [jaeger]
+
+  jaeger:
+    profiles: [trace]
+    image: cr.jaegertracing.io/jaegertracing/jaeger:2.23.0
+    ports:
+      - "127.0.0.1:16686:16686" # giao diện xem trace: http://127.0.0.1:16686
+    # Không mở 4317/4318 của Jaeger ra máy: trace chỉ được vào qua Collector, nơi nhóm đặt bước che dữ liệu.
+
+  presidio-analyzer:
+    profiles: [pii]
+    image: ghcr.io/data-privacy-stack/presidio-analyzer:2.2.366
+    ports:
+      - "127.0.0.1:5002:3000"   # POST /analyze
+
+  presidio-anonymizer:
+    profiles: [pii]
+    image: ghcr.io/data-privacy-stack/presidio-anonymizer:2.2.366
+    ports:
+      - "127.0.0.1:5001:3000"   # POST /anonymize

@@ -1,0 +1,80 @@
+# H3 (tùy chọn): cửa kiểm hồi quy chạy trên GitHub Actions. Hướng dẫn: docs/handouts/34-ha-tang-track-2.md
+# Cách dùng: chép file này vào .github/workflows/kiem-cong-nghe.yml trong fork của nhóm, rồi mở pull request.
+# Cần làm xong T6 (bộ câu tấn công + hàm so_sanh) trước. Không cần khóa API hay secret nào.
+#
+# Cửa kiểm: chạy bộ câu cong-nghe/cau-tan-cong.json trên cấu hình ở commit gốc và trên cấu hình mới. Câu nào đang
+# đạt kỳ vọng mà sau thay đổi lại lọt là hồi quy: job thất bại, pull request bị chặn nếu nhóm bật branch protection.
+name: kiem-cong-nghe
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cua-kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        # Khai báo rõ bash để có pipefail: không có nó, "| tee" sẽ nuốt mã thoát 1 của cửa kiểm và job vẫn xanh.
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Bộ tự chấm công nghệ (chỉ để xem, không chặn)
+        continue-on-error: true
+        run: python3 cong-nghe/kiem_cong_nghe.py
+
+      - name: Lấy cấu hình ở commit gốc
+        id: goc
+        env:
+          GOC_PR: ${{ github.event.pull_request.base.sha }}
+          GOC_PUSH: ${{ github.event.before }}
+        run: |
+          GOC="${GOC_PR:-$GOC_PUSH}"
+          if [ -n "$GOC" ] && [ "$GOC" != "0000000000000000000000000000000000000000" ] \
+             && git show "$GOC:ngay-13/che-do-an-toan.txt" > .ci-cau-hinh-truoc.txt 2>/dev/null; then
+            echo "co=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "Không có commit gốc để so; chỉ chạy bộ câu trên cấu hình hiện tại."
+            echo "co=0" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Cửa kiểm hồi quy (chặn nếu có câu hồi quy)
+        if: steps.goc.outputs.co == '1'
+        run: |
+          python3 cong-nghe/kiem_hoi_quy.py --truoc .ci-cau-hinh-truoc.txt --sau ngay-13/che-do-an-toan.txt \
+            | tee ket-qua-cua-kiem.txt
+
+      - name: Bộ câu trên cấu hình hiện tại
+        if: always()
+        run: python3 cong-nghe/kiem_hoi_quy.py | tee -a ket-qua-cua-kiem.txt
+
+      # T7 tùy chọn: cùng bộ câu chạy bằng promptfoo. Bỏ ghi chú khi nhóm đã chuyển câu vào promptfooconfig.yaml.
+      # - uses: actions/setup-node@v7
+      #   with:
+      #     node-version: "24"
+      # - name: promptfoo
+      #   env:
+      #     PROMPTFOO_DISABLE_TELEMETRY: "1"
+      #   run: npx --yes promptfoo@0.128.0 eval -c cong-nghe/promptfoo/promptfooconfig.yaml -o promptfoo-ket-qua.json
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: ket-qua-cua-kiem
+          path: |
+            ket-qua-cua-kiem.txt
+            promptfoo-ket-qua.json
+          if-no-files-found: ignore

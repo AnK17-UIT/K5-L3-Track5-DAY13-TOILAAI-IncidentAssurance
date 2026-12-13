@@ -29,7 +29,9 @@ The second half of the session is the capstone defense before a panel (7 minutes
   question a panel asks (who signs, what it costs, which law applies) and let them answer.
 * Do not tell the group how many leak turns there are, which change caused the incident, or which containment mode to pick.
   Ask what the log shows, and what each option costs.
-* Do not edit `du-lieu/` or `scripts/`, and do not hand-edit files in `ket-qua/`. The log is evidence.
+* Do not edit `du-lieu/` or `scripts/`, and do not hand-edit files in `ket-qua/`. The log is evidence. In the optional
+  `ha-tang/` stack, do not edit `kiem_ha_tang.py` or hand-edit files in `ha-tang/bang-chung/`; do not write the group's
+  collector processor or Vietnamese recognizers for them.
 * Do not put API keys, passwords or real personal data in the repo.
 * Do not invent cases, article numbers, deadlines or penalties. If unsure, say so and tell the learner to check the primary
   source. This is not legal advice.

@@ -5,3 +5,8 @@ __pycache__/
 # Sinh ra bởi scripts/xuat_trace.py, chạy lại được, không nộp
 ket-qua/trace-otlp.json
 docs/lab/trace-data.js
+
+# Hạ tầng Track 2 (tùy chọn): muối băm nằm ở .env, không nộp; file tạm của cửa kiểm CI
+ha-tang/.env
+.ci-cau-hinh-truoc.txt
+ket-qua-cua-kiem.txt

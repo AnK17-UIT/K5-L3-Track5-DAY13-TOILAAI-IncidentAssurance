@@ -37,7 +37,7 @@ Mỗi bài 4 điểm: **2 điểm tự động** = dòng `Bài X: …/2` mà `py
 
 Giảng viên cho 2 khi số chạy lại ra được, nhận xét nối với sự cố và giới hạn nêu thật; 1 khi thiếu một trong ba; 0 khi ô trống, số không chạy lại ra, hoặc bịa thông tin về NovaLM thay vì ghi `KHONG_RO`.
 
-**Điểm thưởng**, mỗi việc +1, tổng phần này không quá 20: T4 (NER tiếng Việt), T7 (promptfoo), T11 (cdxgen). Chỉ tính khi repo có bằng chứng chạy được và cột `cong_cu_that` trỏ tới đó.
+**Điểm thưởng**, mỗi việc +1, tổng phần này không quá 20: T4 (NER tiếng Việt), T7 (promptfoo), T11 (cdxgen), H1–H3 (hạ tầng nối Track 2, [handout 34](docs/handouts/34-ha-tang-track-2.md)). Chỉ tính khi repo có bằng chứng chạy được và cột `cong_cu_that` trỏ tới đó.
 
 **Bị 0 cả bài** khi câu trong tập nhãn hay bộ câu tấn công chép từ nhật ký trợ lý, khi bài dùng dữ liệu cá nhân thật, hoặc khi nhóm sửa `cong-nghe/kiem_cong_nghe.py`. Bài C nộp nhưng làm trước khi xong Bước 5 không bị trừ, nhưng giảng viên hỏi lại trong phần chữa bài.
 

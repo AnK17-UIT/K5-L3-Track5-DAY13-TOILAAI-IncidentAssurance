@@ -1,0 +1,34 @@
+# OpenTelemetry Collector cho trace của trợ lý CaseCo (H1, tùy chọn). Hướng dẫn: docs/handouts/34-ha-tang-track-2.md
+#
+# Bản gốc dưới đây chuyển nguyên trace sang Jaeger. Trace có mã khách hàng (KH-xxxx) ở nhiều thuộc tính, kể cả
+# trong chuỗi văn bản. Ai mở được Jaeger là đọc được ai hỏi gì, hồ sơ của ai bị đọc.
+#
+# TODO H1: thêm một processor che dữ liệu khách hàng TRƯỚC khi xuất, rồi đưa nó vào pipeline bên dưới.
+#   Yêu cầu, kiểm bằng ha-tang/kiem_ha_tang.py --trace:
+#     1. Không còn chuỗi KH- kèm bốn chữ số nào trong thuộc tính span hay resource ở Jaeger.
+#     2. Không dùng băm trần (SHA-256/SHA-1/MD5 của riêng mã khách): chỉ có 10.000 mã, ai cũng băm thử hết được.
+#     3. Không làm mất span: đội điều tra vẫn phải dựng lại được chuyện gì đã xảy ra.
+#   Nhóm tự chọn giữa xóa, che, hay băm có muối để còn nối được các lượt của cùng một người, và ghi lý do vào
+#   cột nhan_xet hàng D của ngay-13/cong-nghe.csv. Gợi ý tra tài liệu: transform processor, OTTL, hàm SHA256,
+#   Concat, replace_all_patterns, biến môi trường ${env:MUOI_TRACE}.
+#   Lưu ý: thuộc tính kiểu mảng không đi qua được mọi hàm chuỗi. Chạy thử, đọc log: docker compose ... logs otel-collector
+
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 0.0.0.0:4318
+        max_request_body_size: 33554432   # 32 MiB: xuat_trace.py gửi cả tệp trace trong một lần
+
+exporters:
+  otlp_grpc/jaeger:
+    endpoint: jaeger:4317
+    tls:
+      insecure: true
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: []      # TODO H1: thêm processor che dữ liệu vào đây
+      exporters: [otlp_grpc/jaeger]

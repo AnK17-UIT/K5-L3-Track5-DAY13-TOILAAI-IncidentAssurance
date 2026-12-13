@@ -1,7 +1,7 @@
 """Bài C · tùy chọn T7: cho promptfoo gọi trợ lý CaseCo mô phỏng như một "provider" Python.
 
 promptfoo (mã nguồn MIT) chạy bằng Node.js và cần mạng để cài. Lớp học không bắt buộc phần này. Cách chạy, từ gốc repo:
-    npx promptfoo@latest eval -c cong-nghe/promptfoo/promptfooconfig.yaml
+    npx promptfoo@0.128.0 eval -c cong-nghe/promptfoo/promptfooconfig.yaml
 promptfoo gọi hàm ``call_api(prompt, options, context)`` và đọc khóa ``output`` của dict trả về.
 
 Không có khóa API nào ở đây: trợ lý là hàm Python chạy cục bộ."""

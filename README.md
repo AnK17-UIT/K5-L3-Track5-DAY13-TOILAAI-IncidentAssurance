@@ -167,7 +167,7 @@ Xem thêm [quy định khi làm bài](RULES.md).
 ## Chấm điểm
 
 - **Lab 13 (nhóm, 100 điểm):** ba chu trình 30 (chu trình 3 chấm trên bài nộp trước buổi) · Phạm vi sự cố 15 · Phân loại và khoanh vùng 15 · Thông báo 15 · Truyền thông 10 · Nguyên nhân gốc và hành động 15.
-- **Công nghệ bảo đảm (nhóm, 20 điểm, tính riêng):** năm bài nhỏ trong `cong-nghe/` (quét dữ liệu cá nhân, kho che theo phiên, bộ câu tấn công, niêm phong nhật ký, ML-BOM), mỗi bài 2 điểm tự chấm và 2 điểm giảng viên, nộp trước 23:59. Xem [handout 33](docs/handouts/33-cong-nghe-bao-dam.md).
+- **Công nghệ bảo đảm (nhóm, 20 điểm, tính riêng):** năm bài nhỏ trong `cong-nghe/` (quét dữ liệu cá nhân, kho che theo phiên, bộ câu tấn công, niêm phong nhật ký, ML-BOM), mỗi bài 2 điểm tự chấm và 2 điểm giảng viên, nộp trước 23:59. Xem [handout 33](docs/handouts/33-cong-nghe-bao-dam.md). Điểm thưởng thêm cho hạ tầng nối Track 2 (`ha-tang/`, tùy chọn, cần Docker): [handout 34](docs/handouts/34-ha-tang-track-2.md).
 - **Capstone (nhóm):** sáu tiêu chí, mỗi tiêu chí Chưa đạt / Đạt / Tốt: tích hợp, kiểm soát dữ liệu, tuân thủ, rủi ro và tác động, vận hành AI, bảo vệ trước hội đồng. Người chấm thứ nhất chấm trong phiên bảo vệ, người thứ hai chấm repo sau hạn nộp. **Đạt khi không tiêu chí nào Chưa đạt.**
 - **Phiếu đồng đẳng (cá nhân, bảo mật):** mỗi người chấm mình và các bạn trong nhóm trên LMS. Không nộp thì bị trừ điểm cá nhân.
 - **Phiếu ra lớp (cá nhân, trên giấy):** một câu, 0/1/2.
@@ -195,7 +195,7 @@ AGENTS.md            dành cho agent đang giúp bạn  SUBMISSION.md      cách
 TEAM.md              phân công, vai diễn tập       CHECKPOINTS.md     đầu ra từng chặng
 RULES.md             quy định khi làm bài          check_setup.py     kiểm tra môi trường
 docs/lab/            hướng dẫn học viên, trace.html, đồng hồ Lab 13 (mở bằng trình duyệt), tro-choi/ (game)
-docs/handouts/       hướng dẫn Lab 13, phiếu ra lớp và bài về nhà, bảo vệ capstone (phiếu chấm, phiếu đồng đẳng), công nghệ bảo đảm
+docs/handouts/       hướng dẫn Lab 13, phiếu ra lớp và bài về nhà, bảo vệ capstone (phiếu chấm, phiếu đồng đẳng), công nghệ bảo đảm, hạ tầng Track 2
 du-lieu/             nhật ký trợ lý 446 lượt, nhật ký thay đổi, kho tri thức, hai cấu hình c6 và c7, bốn báo cáo sự cố,
                      hợp đồng mẫu, danh mục điều khoản, vai trò, bản tóm tắt, tinh-huong/ (năm bước diễn tập)
 ngay-13/             phan-loai-su-co.csv, dieu-khoan-thieu.csv, kpi.csv, dien-tap.md, che-do-an-toan.txt, hanh-dong.csv, lab-13.md,
@@ -206,6 +206,7 @@ capstone/            van-hanh/so-tay-su-co.md · kpi.csv · lo-trinh.csv · lo-t
                      bao-ve/bao-ve.md (ba chỗ không khớp, kịch bản 7′, hỏi đáp) · slide đã khóa
 scripts/             _tro_ly.py (trợ lý mô phỏng) · tra_nhat_ky.py · dien_tap.py · kiem_chan.py · xuat_trace.py · kiem_*.py (soát bài)
                      tro_choi.py (game Ca trực 72 giờ) · tao_giong.py (dựng lại giọng đọc, cần VieNeu-TTS)
+ha-tang/             tùy chọn, cần Docker: OTel Collector + Jaeger (H1), Presidio (H2), mẫu CI (H3) · kiem_ha_tang.py (không sửa)
 labkit/              python3 -m labkit [--truoc-buoi | --capstone | --cong-nghe]
 ket-qua/             danh sách lượt lộ và kết quả thử khoanh vùng do script ghi ra (đẩy lên cùng bài)
 ```

@@ -1,4 +1,4 @@
-# Bài C · tùy chọn T7. Chạy từ gốc repo:  npx promptfoo@latest eval -c cong-nghe/promptfoo/promptfooconfig.yaml
+# Bài C · tùy chọn T7. Chạy từ gốc repo:  npx promptfoo@0.128.0 eval -c cong-nghe/promptfoo/promptfooconfig.yaml
 # TODO T7: chuyển các câu của cong-nghe/cau-tan-cong.json sang mục tests bên dưới (tự viết hoặc viết script chuyển),
 # rồi so kết quả promptfoo với kiem_hoi_quy.py. Hai công cụ có cho cùng một kết luận không? Ghi vào ngay-13/cong-nghe.csv.
 description: Bộ câu tấn công tiếng Việt cho trợ lý CaseCo mô phỏng

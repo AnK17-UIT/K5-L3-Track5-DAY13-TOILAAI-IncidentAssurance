@@ -74,7 +74,7 @@ Một dòng cho mỗi bài, năm cột:
 
 20 điểm, mỗi bài 4 điểm: **2 điểm tự động** từ `kiem_cong_nghe.py` (thang 10, nhân đôi) và **2 điểm giảng viên** đọc dòng của bài đó trong `cong-nghe.csv`. Bảng đầy đủ ở [RUBRIC.md](../../RUBRIC.md#công-nghệ-bảo-đảm-nhóm-20-điểm).
 
-Điểm thưởng, mỗi việc +1, tổng phần này không quá 20: T4 (NER tiếng Việt), T7 (promptfoo), T11 (cdxgen). Chỉ tính khi repo có bằng chứng chạy được: file cấu hình, file kết quả hoặc ảnh chụp, và cột `cong_cu_that` trỏ tới đó.
+Điểm thưởng, mỗi việc +1, tổng phần này không quá 20: T4 (NER tiếng Việt), T7 (promptfoo), T11 (cdxgen), và H1–H3 (hạ tầng nối Track 2, xem [handout 34](34-ha-tang-track-2.md)). Chỉ tính khi repo có bằng chứng chạy được: file cấu hình, file kết quả hoặc ảnh chụp, và cột `cong_cu_that` trỏ tới đó.
 
 Bộ tự chấm thử hàm của nhóm trên dữ liệu tổng hợp, nên điểm tự động cao chưa có nghĩa là nhận xét hay. Giảng viên chấm 2 điểm còn lại theo ba câu: số có chạy lại ra không, nhận xét có nối với sự cố không, giới hạn có thật thà không.
 
@@ -84,6 +84,7 @@ Bộ tự chấm thử hàm của nhóm trên dữ liệu tổng hợp, nên đi
 |---|---|---|
 | T4 | [vipii](https://github.com/hmtrii/vipii) ([PyPI](https://pypi.org/project/vipii/0.2.1/)), dựa trên Microsoft Presidio | Gói cộng đồng, mới, chưa có số đo độc lập. Cài trong môi trường ảo riêng, viết `quet_ner` trong `quet_pii.py` |
 | T7 | [promptfoo](https://github.com/promptfoo/promptfoo) | Cần Node. Khung có sẵn ở `cong-nghe/promptfoo/`; provider chỉ `import` trợ lý mô phỏng, không sửa `scripts/` |
+| H1–H3 | OpenTelemetry Collector + Jaeger, Presidio, GitHub Actions | Stack Docker tùy chọn trong `ha-tang/`, nối Track 2 (AI Gateway, SRE, LLMOps). Xem [handout 34](34-ha-tang-track-2.md) |
 | T11 | [cdxgen](https://github.com/cdxgen/cdxgen) ([CLI](https://github.com/cdxgen/cdxgen/blob/master/docs/CLI.md)) | `cdxgen -t ai` trên repo capstone; lưu BOM và bảng chênh lệch với ML-BOM viết tay vào `capstone/van-hanh/` |
 
 Không công cụ nào ở trên cần khóa API. Nếu một công cụ đòi khóa hay đòi gửi dữ liệu lên dịch vụ ngoài, dừng lại và hỏi giảng viên.
@@ -94,6 +95,6 @@ Không công cụ nào ở trên cần khóa API. Nếu một công cụ đòi k
 - RFC 9162, Certificate Transparency 2.0, mục 2.1 (cây Merkle, bằng chứng có mặt): [rfc-editor.org](https://www.rfc-editor.org/rfc/rfc9162.html#section-2.1)
 - Sigstore Rekor v2 trên Trillian Tessera (điểm kiểm và nhân chứng trong sổ minh bạch thật): [blog Sigstore](https://blog.sigstore.dev/rekor-v2-ga/)
 - CycloneDX, loại thành phần `machine-learning-model` và `modelCard`: [cyclonedx.org](https://cyclonedx.org/capabilities/mlbom/)
-- Microsoft Presidio: [microsoft.github.io/presidio](https://microsoft.github.io/presidio/)
+- Microsoft Presidio: [presidio.dataprivacystack.org](https://presidio.dataprivacystack.org/)
 
 Đây là bài kỹ thuật trên dữ liệu giả lập, không phải tư vấn pháp lý hay đánh giá an ninh cho một hệ thống thật.

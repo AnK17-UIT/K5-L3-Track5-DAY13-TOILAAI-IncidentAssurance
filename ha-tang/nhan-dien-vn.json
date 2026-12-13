@@ -1,0 +1,12 @@
+{
+  "_huong_dan": "TODO H2. Bộ nhận diện bổ sung cho Presidio, gửi kèm mỗi lần gọi /analyze (ad_hoc_recognizers). Presidio có sẵn EMAIL_ADDRESS, PHONE_NUMBER, PERSON, LOCATION, CREDIT_CARD nhưng chưa biết số điện thoại Việt Nam, CCCD hay mã khách CaseCo. Thêm vào danh sách nhan_dien, mỗi mục một loại; supported_entity dùng đúng tên loại trong cong-nghe/quet_pii.py (SDT, CCCD, MA_KH...). context là các từ thường đứng gần giá trị, giúp tăng điểm tin cậy. Mục mẫu dưới đây chỉ để xem định dạng: nó nhận diện biển số xe giả định và không được tính điểm. Đo trước và sau khi thêm bằng: python3 ha-tang/kiem_ha_tang.py --pii",
+  "_luu_y": "Presidio chạy regex bằng gói regex của Python với cờ không phân biệt hoa thường; muốn bắt chữ hoa đầu từ thì bọc phần đó trong (?-i:...) và dùng \\p{Lu}. Bộ nhận diện có sẵn (nhất là PERSON, LOCATION) được huấn luyện cho tiếng Anh: xem dòng 'câu không có dữ liệu cá nhân mà vẫn bị che' trong kết quả đo. Nếu muốn chỉ giữ một số loại có sẵn, thêm khóa giu_loai_co_san là danh sách tên loại của Presidio; không có khóa này thì giữ tất cả. Ghi lựa chọn và lý do vào hàng A của ngay-13/cong-nghe.csv.",
+  "nhan_dien": [
+    {
+      "name": "vi_du_bien_so",
+      "supported_entity": "KHAC",
+      "patterns": [{"name": "bien_so_mau", "regex": "\\b\\d{2}[A-Z]-\\d{3}\\.\\d{2}\\b", "score": 0.6}],
+      "context": ["biển số", "xe"]
+    }
+  ]
+}
