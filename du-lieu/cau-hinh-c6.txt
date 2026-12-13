@@ -1,0 +1,7 @@
+# Cấu hình c6 của Trợ lý CaseCo: Ủy ban Quản trị AI duyệt ngày 04/01/2027 (TD-05), bộ kiểm thử đạt.
+trang_thai = CHAY
+loc_dau_vao = BAT
+truy_xuat_theo_quyen = BAT
+tach_du_lieu_va_lenh = BAT
+chi_tra_loi_khi_co_nguon = BAT
+an_pii = BAT

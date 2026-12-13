@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bảng ca trực · Lab 13</title>
+<link rel="stylesheet" href="/choi/phong.css">
+<style>
+  body{padding:28px 36px}
+  .dau{display:flex;align-items:baseline;gap:18px;margin-bottom:18px}
+  .dau h1{margin:0;font-size:40px;letter-spacing:-.01em}.dau h1 span{color:var(--red2)}
+  table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:20px}
+  th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 14px;font-weight:600}
+  td{background:rgba(255,255,255,.05);padding:14px;border-top:1px solid #22395a;border-bottom:1px solid #22395a}
+  td:first-child{border-left:1px solid #22395a;border-radius:12px 0 0 12px;font-family:var(--mono);color:var(--orange);font-weight:800;width:56px;text-align:center}
+  td:last-child{border-right:1px solid #22395a;border-radius:0 12px 12px 0}
+  tr.xong td{background:rgba(53,179,170,.10)}
+  .ten{font-weight:700}
+  .so{font-family:var(--mono);font-weight:800;font-size:26px;color:var(--orange)}
+  .vach{display:flex;gap:4px}.vach i{width:22px;height:10px;border-radius:3px;background:#2a4163;display:block}.vach i.mo{background:var(--teal2)}
+  .bay{font-size:15px}.bay .t{color:var(--teal2)}.bay .s{color:var(--red2)}
+  table.gon{border-spacing:0 5px;font-size:17px}table.gon td{padding:7px 14px}table.gon .so{font-size:21px}
+  .trong{color:var(--muted);text-align:center;padding:60px;font-size:18px}
+  .vao{margin-left:auto;font-size:18px;color:var(--muted)}.vao b{font-family:var(--mono);color:var(--paper);font-size:22px}
+  .mo-dk{position:fixed;right:14px;bottom:14px;opacity:.35;font-size:13px;padding:8px 12px}.mo-dk:hover,.mo-dk:focus{opacity:1}
+  #dk{position:fixed;right:14px;bottom:60px;width:min(360px,92vw);background:#0f1d33;border:1px solid #2a4163;border-radius:14px;padding:16px;display:grid;gap:10px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+  #dk h3{margin:0;font-size:15px}#dk .hang{display:flex;gap:8px}
+  #dk select,#dk input{flex:1;min-width:0;font:inherit;font-size:14px;padding:8px 10px;border-radius:9px;border:1px solid #2a4163;background:#13233a;color:var(--paper)}
+  #dk .nut{padding:8px 12px;font-size:14px}#dk-kq{font-size:14px;min-height:1.3em}
+</style>
+</head>
+<body>
+<div class="dau"><h1>CA TRỰC <span>72 GIỜ</span></h1><span class="nho" id="cap-nhat">đang tải…</span>
+  <span class="vao">Học viên vào: <b id="link-hv"></b></span></div>
+<table id="bang">
+  <thead><tr><th>#</th><th>Nhóm</th><th>Điểm</th><th>Phòng đã mở</th><th>Bẫy</th><th>Gợi ý</th><th>Thời gian</th></tr></thead>
+  <tbody id="hang"></tbody>
+</table>
+<div class="trong an" id="trong">Chưa có nhóm nào nhận ca.</div>
+<div class="an" id="khu-gv">
+  <button class="nut phu mo-dk" id="mo-dk" aria-expanded="false" aria-controls="dk">⚙ Điều khiển</button>
+  <div id="dk" class="an" role="dialog" aria-label="Điều khiển của giảng viên">
+    <h3>Xóa một nhóm để chơi lại từ đầu</h3>
+    <div class="hang"><select id="dk-doi" aria-label="Nhóm cần xóa"></select><button class="nut phu" id="dk-xoa">Xóa</button></div>
+    <h3>Kiểm mã hoàn thành</h3>
+    <div class="hang"><input id="dk-ma" placeholder="Dán mã của nhóm" aria-label="Mã hoàn thành"><button class="nut phu" id="dk-kiem">Kiểm</button></div>
+    <div id="dk-kq" role="status"></div>
+    <a class="nho" href="/dang-xuat">Đăng xuất</a>
+  </div>
+</div>
+<script>
+const e = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const phut = g => `${Math.floor(g / 60)}′${String(g % 60).padStart(2, "0")}″`;
+const $ = s => document.querySelector(s);
+const laGV = location.pathname.startsWith("/giang-vien");
+$("#link-hv").textContent = location.host + "/choi";
+async function gv(duong, than) {
+  const r = await fetch(duong, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(than)});
+  if (r.status === 401) { location.href = "/giang-vien"; return {}; }
+  return r.json();
+}
+if (laGV) {
+  $("#khu-gv").classList.remove("an");
+  $("#mo-dk").onclick = () => { const an = $("#dk").classList.toggle("an"); $("#mo-dk").setAttribute("aria-expanded", String(!an)); };
+  $("#dk-xoa").onclick = async () => {
+    const ten = $("#dk-doi").value;
+    if (!ten || !confirm(`Xóa toàn bộ tiến độ của "${ten}"? Không hoàn tác được.`)) return;
+    const kq = await gv("/api/gv/xoa", {doi: ten});
+    $("#dk-kq").textContent = kq.ok ? `Đã xóa "${ten}". Nhóm tải lại trang để chơi lại.` : (kq.loi || "Không xóa được");
+    lay();
+  };
+  $("#dk-kiem").onclick = async () => {
+    const kq = await gv("/api/gv/kiem-ma", {ma: $("#dk-ma").value});
+    $("#dk-kq").textContent = kq.ok ? `✓ ${kq.doi}: ${kq.diem} điểm, mở ${kq.mo}/${kq.so_phong} phòng, ${kq.goi_y} gợi ý, tránh ${kq.tranh} bẫy, sa ${kq.sa} bẫy, ${Math.round(kq.giay / 60)} phút`
+                                        : "✗ " + (kq.loi || "Mã không hợp lệ");
+  };
+}
+async function lay() {
+  try {
+    const r = await fetch("/api/bang", {cache: "no-store"});
+    if (r.status === 401) { location.href = "/giang-vien"; return; }
+    const ds = await r.json();
+    if (laGV) {
+      const chon = $("#dk-doi").value;
+      $("#dk-doi").innerHTML = ds.map(t => `<option>${e(t.doi)}</option>`).join("") || "<option value=''>(chưa có nhóm)</option>";
+      if (ds.some(t => t.doi === chon)) $("#dk-doi").value = chon;
+    }
+    document.getElementById("trong").classList.toggle("an", ds.length > 0);
+    document.getElementById("bang").classList.toggle("gon", ds.length > 8);
+    document.getElementById("hang").innerHTML = ds.map((t, i) => {
+      const vach = [0, 1, 2, 3, 4, 5].map(p => `<i class="${t.phong[p] ? "mo" : ""}"></i>`).join("");
+      return `<tr class="${t.xong ? "xong" : ""}"><td>${i + 1}</td><td class="ten">${e(t.doi)}${t.xong ? " ✓" : ""}</td>
+        <td class="so">${t.diem}</td><td><div class="vach">${vach}</div></td>
+        <td class="bay"><span class="t">tránh ${t.tranh}</span> · <span class="s">sa ${t.sa}</span></td>
+        <td>${t.goi_y}</td><td class="mono">${phut(t.giay)}</td></tr>`;
+    }).join("");
+    document.getElementById("cap-nhat").textContent = "cập nhật " + new Date().toLocaleTimeString("vi-VN");
+  } catch {
+    document.getElementById("cap-nhat").textContent = "mất kết nối tới máy chủ game, đang thử lại…";
+  }
+}
+lay();
+setInterval(lay, 3000);
+</script>
+</body>
+</html>

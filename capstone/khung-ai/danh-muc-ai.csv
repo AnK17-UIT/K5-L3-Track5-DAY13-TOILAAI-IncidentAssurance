@@ -1,0 +1,12 @@
+ma,he_thong,la_ai,muc_dich,du_lieu,loai_quyet_dinh,nguoi_bi_anh_huong,muc_tac_dong,nguoi_can_thiep,owner
+A01,Ước tính thời gian đến (ETA),CO,Báo khách số phút xe tới,"Hành trình 18 tháng, GPS, thời tiết",TU_DONG,Khách hàng,THAP,,Giám đốc Sản phẩm khách hàng
+A02,Giá cao điểm,KHONG,,,,,,,
+A03,Gợi ý điểm đến,CO,Gợi ý điểm đến khi khách mở app,Lịch sử chuyến của từng khách,TU_DONG,Khách hàng,THAP,,Giám đốc Sản phẩm khách hàng
+A04,Khóa tài khoản sau 5 lần sai mật khẩu,KHONG,,,,,,,
+A05,Phát hiện cuốc xe gian lận,CO,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận","GPS, thời gian, thanh toán",TU_DONG,"Tài xế, khách hàng",CAO,"Nhóm Xử lý khiếu nại tài xế, xem lại trong 24 giờ",Trưởng phòng Quản lý rủi ro
+A06,Chatbot hỗ trợ khách,CO,Trả lời câu hỏi thường gặp,"Kho câu hỏi, chính sách giá, lịch sử hội thoại",TU_DONG,Khách hàng,TRUNG_BINH,Nhân viên chăm sóc khách hàng nhận chuyển tiếp,Giám đốc Chăm sóc khách hàng
+A07,Từ chối hồ sơ tài xế trên 60 tuổi,KHONG,,,,,,,
+A08,Điểm an toàn lái xe (SafeScore),CO,"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật","Phanh gấp, tăng tốc, tốc độ từ app tài xế",HO_TRO,Tài xế,CAO,Trưởng nhóm Vận hành tài xế,Giám đốc Vận hành tài xế
+A09,Thưởng đủ 40 chuyến mỗi tuần,KHONG,,,,,,,
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast),CO,Đề xuất duyệt hay từ chối hồ sơ ứng tuyển,Hồ sơ ứng tuyển 2025–2026 có đồng ý (977 hồ sơ),HO_TRO,Ứng viên tài xế,CAO,Nhân viên tuyển dụng quyết định cuối,Trưởng phòng Tuyển dụng tài xế
+A11,"Xác thực khuôn mặt tài xế (FaceCheck, Ngày 6)",CO,Đối chiếu khuôn mặt trước ca làm,"Ảnh khuôn mặt, ảnh hồ sơ",TU_DONG,Tài xế,CAO,Trưởng nhóm Vận hành tài xế mở khóa thủ công,Giám đốc Vận hành tài xế

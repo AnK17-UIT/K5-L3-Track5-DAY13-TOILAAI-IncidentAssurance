@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ca trực 72 giờ · Lab 13</title>
+<link rel="stylesheet" href="/choi/phong.css">
+</head>
+<body>
+
+<main id="man-dau">
+  <div class="dau-khung">
+    <div class="dau-nhan">Lab 13 · Track 5 · Diễn tập sự cố</div>
+    <h1 class="dau-ten">CA TRỰC <span>72 GIỜ</span></h1>
+    <div id="dau-nv" class="dau-nv" aria-hidden="true"></div>
+    <p class="dau-mo">Sáu phòng, sáu cánh cửa. Bấm vào đồ vật và người trong phòng để tìm manh mối.</p>
+    <div class="dau-bai">
+      <div class="nho">08:40 · 2.000+ lượt chia sẻ</div>
+      “App đặt xe <b>đưa địa chỉ nhà tôi cho người lạ</b>.”
+    </div>
+    <form class="dau-form" id="form-vao">
+      <input id="ten-doi" maxlength="40" placeholder="Tên nhóm (vd Nhóm 3 · Bàn cửa sổ)" autocomplete="off" required>
+      <button class="nut" id="nut-vao">Nhận ca</button>
+    </form>
+    <p class="nho" id="dau-tiep"></p>
+    <div class="dau-luat">
+      <div><b>Mở cửa +100</b>Nhanh thì thêm tới +50.</div>
+      <div><b>Bẫy ±50</b>Sẽ có người gọi tới.</div>
+      <div><b>Gợi ý −20</b>Ba gợi ý mỗi phòng.</div>
+    </div>
+    <p class="nho" style="margin-top:22px">Điểm game là điểm vui. Bài nộp vẫn là <span class="mono">ngay-13/dien-tap.md</span>.</p>
+  </div>
+</main>
+
+<div id="game" class="an">
+  <header class="thanh">
+    <div class="logo">CA TRỰC <span>72H</span></div>
+    <nav class="lo-trinh" id="lo-trinh" aria-label="Các phòng"></nav>
+    <span class="nho" id="ten-doi-hien"></span>
+    <div class="dong-ho">
+      <div class="dh"><small>Giờ trong truyện</small><b id="dh-truyen">--:--</b></div>
+      <div class="dh phap khoa" id="dh-phap-o" title="Mở Phòng pháp chế để biết hạn"><small>Hạn báo cơ quan</small><b id="dh-phap">??:??:??</b></div>
+      <div class="dh diem"><small>Điểm</small><b id="diem">0</b></div>
+      <button class="nut phu nho-nut" id="nut-goi-y" title="Mỗi gợi ý trừ 20 điểm">Gợi ý −20</button>
+      <button class="nut phu nho-nut" id="nut-tieng" aria-pressed="false">🔊</button>
+    </div>
+  </header>
+  <div id="san"></div>
+</div>
+
+<div id="bao-o" aria-live="polite"></div>
+<script src="/choi/phong.js"></script>
+</body>
+</html>

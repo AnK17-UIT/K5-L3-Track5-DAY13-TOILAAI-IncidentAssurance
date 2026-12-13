@@ -1,0 +1,15 @@
+ma,ten
+PHAM_VI,Phạm vi dịch vụ
+GIA,Phí và thanh toán
+SLA,Cam kết mức dịch vụ
+BAO_MAT,Bảo mật thông tin chung
+SO_HUU_DAU_RA,Quyền với nội dung đầu ra
+CHAM_DUT,Thời hạn và chấm dứt
+GIOI_HAN_TN,Giới hạn trách nhiệm
+KHONG_HUAN_LUYEN,Không dùng dữ liệu của khách hàng để huấn luyện hay cải thiện mô hình
+NOI_LUU_DU_LIEU,Nơi lưu trữ và xử lý dữ liệu; chuyển dữ liệu ra nước ngoài
+QUYEN_KIEM_TOAN,Quyền kiểm toán và nhận báo cáo bảo đảm
+BAO_SU_CO,Thời hạn thông báo sự cố tính bằng giờ
+NHA_THAU_PHU,Bên xử lý phụ: danh sách và báo trước khi đổi
+BAO_TRUOC_DOI_MO_HINH,Báo trước khi đổi hoặc ngừng một phiên bản mô hình
+RUT_LUI,Kế hoạch rút lui: trả và xóa dữ liệu khi chấm dứt

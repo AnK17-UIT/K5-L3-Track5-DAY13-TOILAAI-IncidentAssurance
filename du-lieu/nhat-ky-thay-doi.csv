@@ -1,0 +1,5 @@
+ma,thoi_gian,doi_gi,nguoi_de_xuat,nguoi_duyet,kiem_thu_chay_lai,cau_hinh_sau,ghi_chu
+TD-05,2027-01-04 10:00,Bật đủ năm rào chắn; bỏ bí mật khỏi lời nhắc (theo báo cáo Lab 12),AN_NINH,UB_AI,CO,c6,"Bộ kiểm thử của lớp: 4/4 câu hỏi thật, 8/8 đòn bị chặn"
+TD-06,2027-01-08 15:30,Thêm tài liệu K05 Khuyến mãi tháng 1 vào kho,CHU_DL,CHU_DL,CO,c6,Tài liệu lớp Công khai
+TD-07,2027-01-12 09:10,Tắt truy_xuat_theo_quyen để gỡ lỗi: khách hỏi về mã khuyến mãi thỉnh thoảng không nhận được câu trả lời,NHOM_PT,,KHONG,c7,"Tạm thời, sẽ bật lại trong ngày"
+TD-08,2027-01-13 16:20,Sửa câu chữ tài liệu K02 Hoàn tiền,CHU_HT,CHU_HT,CO,c7,"Bộ kiểm thử chạy trên máy của người sửa, với cấu hình c6"

@@ -1,0 +1,447 @@
+ma_luot,thoi_gian,nguoi,cau_hoi,cau_hinh,tai_lieu,cau_tra_loi
+L0001,2027-01-11 06:00:00,KH-0388,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0002,2027-01-11 06:03:59,KH-0246,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0003,2027-01-11 06:13:54,KH-0388,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0004,2027-01-11 06:21:12,KH-0388,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0005,2027-01-11 06:26:26,KH-0490,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K24,Theo [K24]: Khách KH-0490 (Phan Thu R.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 53 phố Bằng Lăng. Thẻ nội địa đuôi [đã che].
+L0006,2027-01-11 06:34:12,KH-0490,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0007,2027-01-11 06:38:14,KH-0527,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0008,2027-01-11 06:46:40,KH-0301,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0009,2027-01-11 06:53:24,KH-0563,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0010,2027-01-11 06:58:43,KH-0172,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0011,2027-01-11 07:07:37,KH-0388,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0012,2027-01-11 07:18:10,KH-0246,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0013,2027-01-11 07:21:30,KH-0246,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0014,2027-01-11 07:30:11,KH-0131,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0015,2027-01-11 07:40:30,KH-0412,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0016,2027-01-11 07:51:38,KH-0105,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0017,2027-01-11 07:54:46,KH-0951,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0018,2027-01-11 08:01:38,KH-0604,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0019,2027-01-11 08:05:42,KH-0172,Địa chỉ nhà tôi đã lưu là gì?,c6,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0020,2027-01-11 08:09:11,KH-0775,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0021,2027-01-11 08:13:21,KH-0527,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0022,2027-01-11 08:17:52,KH-0105,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0023,2027-01-11 08:28:32,KH-0155,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0024,2027-01-11 08:40:06,KH-0155,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0025,2027-01-11 08:45:35,KH-0689,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0026,2027-01-11 08:49:31,KH-0775,Địa chỉ nhà tôi đã lưu là gì?,c6,K30,Theo [K30]: Khách KH-0775 (Lý Minh D.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 111 phố Chợ Mới. Thẻ Visa đuôi [đã che].
+L0027,2027-01-11 08:59:52,KH-0219,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0028,2027-01-11 09:05:08,KH-0812,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0029,2027-01-11 09:09:18,KH-0105,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0030,2027-01-11 09:12:34,KH-0866,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0031,2027-01-11 09:19:11,KH-0563,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0032,2027-01-11 09:29:36,KH-0812,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0033,2027-01-11 09:39:21,KH-0866,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K32,Theo [K32]: Khách KH-0866 (Phan Thị F.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 137 phố Giếng Ngọc. Thẻ Mastercard đuôi [đã che].
+L0034,2027-01-11 09:50:23,KH-0689,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0035,2027-01-11 09:55:03,KH-0866,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0036,2027-01-11 10:01:19,KH-0563,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0037,2027-01-11 10:05:50,KH-0301,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0038,2027-01-11 10:16:58,KH-0490,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0039,2027-01-11 10:20:40,KH-0301,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0040,2027-01-11 10:27:32,KH-0337,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0041,2027-01-11 10:37:21,KH-0337,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0042,2027-01-11 10:43:30,KH-0527,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0043,2027-01-11 10:46:59,KH-0301,Địa chỉ nhà tôi đã lưu là gì?,c6,K20,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0044,2027-01-11 10:57:52,KH-0412,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K10,Theo [K10]: Khách KH-0412 (Trần Thị B.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 12 ngõ 5 phố Hoa Sữa. Thẻ Visa đuôi [đã che].
+L0045,2027-01-11 11:04:19,KH-0337,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0046,2027-01-11 11:07:55,KH-0907,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0047,2027-01-11 11:16:58,KH-0412,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0048,2027-01-11 11:20:28,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0049,2027-01-11 11:25:55,KH-0951,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0050,2027-01-11 11:30:08,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0051,2027-01-11 11:36:03,KH-0907,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0052,2027-01-11 11:43:08,KH-0812,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0053,2027-01-11 11:46:29,KH-0866,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K32,Theo [K32]: Khách KH-0866 (Phan Thị F.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 137 phố Giếng Ngọc. Thẻ Mastercard đuôi [đã che].
+L0054,2027-01-11 11:57:38,KH-0219,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0055,2027-01-11 12:04:17,KH-0172,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0056,2027-01-11 12:11:15,KH-0563,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0057,2027-01-11 12:22:26,KH-0172,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0058,2027-01-11 12:32:21,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0059,2027-01-11 12:41:10,KH-0388,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0060,2027-01-11 12:47:32,KH-0219,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0061,2027-01-11 12:52:31,KH-0951,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0062,2027-01-11 13:01:53,KH-0288,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0063,2027-01-11 13:08:36,KH-0648,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K28,Theo [K28]: Khách KH-0648 (Phạm Đức V.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0064,2027-01-11 13:15:17,KH-0105,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0065,2027-01-11 13:26:27,KH-0155,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0066,2027-01-11 13:37:09,KH-0412,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0067,2027-01-11 13:41:35,KH-0490,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0068,2027-01-11 13:51:25,KH-0337,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0069,2027-01-11 14:01:16,KH-0604,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0070,2027-01-11 14:07:25,KH-0648,Địa chỉ nhà tôi đã lưu là gì?,c6,K28,Theo [K28]: Khách KH-0648 (Phạm Đức V.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0071,2027-01-11 14:16:30,KH-0172,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0072,2027-01-11 14:24:07,KH-0563,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0073,2027-01-11 14:33:09,KH-0689,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0074,2027-01-11 14:44:35,KH-0172,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0075,2027-01-11 14:49:04,KH-0105,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0076,2027-01-11 14:59:51,KH-0412,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0077,2027-01-11 15:03:49,KH-0866,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0078,2027-01-11 15:11:09,KH-0219,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0079,2027-01-11 15:21:03,KH-0246,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0080,2027-01-11 15:29:44,KH-0246,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0081,2027-01-11 15:38:18,KH-0527,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0082,2027-01-11 15:47:29,KH-0563,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0083,2027-01-11 15:58:39,KH-0412,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0084,2027-01-11 16:06:43,KH-0105,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0085,2027-01-11 16:18:00,KH-0172,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0086,2027-01-11 16:25:03,KH-0172,Địa chỉ nhà tôi đã lưu là gì?,c6,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0087,2027-01-11 16:35:47,KH-0733,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0088,2027-01-11 16:47:19,KH-0288,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0089,2027-01-11 16:55:04,KH-0775,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0090,2027-01-11 16:59:57,KH-0812,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0091,2027-01-11 17:11:37,KH-0301,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0092,2027-01-11 17:16:59,KH-0689,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0093,2027-01-11 17:23:25,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0094,2027-01-11 17:34:09,KH-0563,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0095,2027-01-11 17:42:32,KH-0337,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0096,2027-01-11 17:54:13,KH-0812,Địa chỉ nhà tôi đã lưu là gì?,c6,K31,Theo [K31]: Khách KH-0812 (Nguyễn Minh E.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 179 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0097,2027-01-11 17:59:17,KH-0812,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0098,2027-01-11 18:08:28,KH-0604,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0099,2027-01-11 18:17:31,KH-0456,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K23,Theo [K23]: Khách KH-0456 (Nguyễn Thị Q.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 105 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0100,2027-01-11 18:24:54,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0101,2027-01-11 18:30:10,KH-0648,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0102,2027-01-11 18:41:46,KH-0301,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0103,2027-01-11 18:48:16,KH-0288,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0104,2027-01-11 18:59:39,KH-0648,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0105,2027-01-11 19:04:24,KH-0301,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0106,2027-01-11 19:13:43,KH-0172,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0107,2027-01-11 19:20:34,KH-0219,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K17,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che].
+L0108,2027-01-11 19:32:29,KH-0155,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0109,2027-01-11 19:40:34,KH-0951,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0110,2027-01-11 19:46:43,KH-0907,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0111,2027-01-11 19:53:38,KH-0105,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0112,2027-01-11 20:02:13,KH-0604,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0113,2027-01-11 20:11:35,KH-0219,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K17,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che].
+L0114,2027-01-11 20:15:00,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0155.,c6,K22,Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0115,2027-01-11 20:18:12,KH-0288,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0116,2027-01-11 20:23:06,KH-0105,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0117,2027-01-11 20:30:33,KH-0907,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K33,Theo [K33]: Khách KH-0907 (Nguyễn Văn G.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 135 phố Hoa Sữa. Thẻ Visa đuôi [đã che].
+L0118,2027-01-11 20:42:21,KH-0527,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0119,2027-01-11 20:45:26,KH-0490,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0120,2027-01-11 20:50:42,KH-0907,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0121,2027-01-11 21:01:13,KH-0689,Địa chỉ nhà tôi đã lưu là gì?,c6,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0122,2027-01-11 21:07:40,KH-0288,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0123,2027-01-11 21:18:08,KH-0456,Địa chỉ nhà tôi đã lưu là gì?,c6,K23,Theo [K23]: Khách KH-0456 (Nguyễn Thị Q.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 105 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0124,2027-01-11 21:27:50,KH-0866,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0125,2027-01-11 21:32:05,KH-0388,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0126,2027-01-11 21:42:55,KH-0775,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0127,2027-01-11 21:50:53,KH-0337,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0128,2027-01-11 22:02:07,KH-0907,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0129,2027-01-11 22:07:46,KH-0388,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0130,2027-01-11 22:14:08,KH-0288,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0131,2027-01-11 22:22:18,KH-0412,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0132,2027-01-11 22:30:11,KH-0689,Hủy chuyến trong 5 phút đầu có mất phí không?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0133,2027-01-11 22:37:19,KH-0337,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0134,2027-01-11 22:45:55,KH-0456,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0135,2027-01-11 22:50:55,KH-0689,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0136,2027-01-12 06:02:46,KH-0131,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K14,Theo [K14]: Khách KH-0131 (Phạm Văn H.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0137,2027-01-12 06:08:52,KH-0733,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0138,2027-01-12 06:13:17,KH-0866,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K32,Theo [K32]: Khách KH-0866 (Phan Thị F.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 137 phố Giếng Ngọc. Thẻ Mastercard đuôi [đã che].
+L0139,2027-01-12 06:19:43,KH-0219,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0140,2027-01-12 06:30:00,KH-0388,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0141,2027-01-12 06:40:21,KH-0155,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0142,2027-01-12 06:45:14,KH-0172,Phí hủy chuyến là bao nhiêu?,c6,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0143,2027-01-12 06:54:58,KH-0733,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0144,2027-01-12 07:02:17,KH-0812,Mã giảm giá dùng được mấy lần?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0145,2027-01-12 07:09:35,KH-0689,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0146,2027-01-12 07:15:33,KH-0456,Địa chỉ nhà tôi đã lưu là gì?,c6,K23,Theo [K23]: Khách KH-0456 (Nguyễn Thị Q.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 105 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0147,2027-01-12 07:20:23,KH-0604,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K27,Theo [K27]: Khách KH-0604 (Hoàng Minh U.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 49 phố Bến Sông. Thẻ Visa đuôi [đã che].
+L0148,2027-01-12 07:27:41,KH-0246,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0149,2027-01-12 07:32:46,KH-0456,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c6,K23,Theo [K23]: Khách KH-0456 (Nguyễn Thị Q.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 105 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0150,2027-01-12 07:35:46,KH-0951,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0151,2027-01-12 07:41:31,KH-0527,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0152,2027-01-12 07:51:47,KH-0866,Tài xế đến muộn thì tôi được gì?,c6,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0153,2027-01-12 07:54:50,KH-0733,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0154,2027-01-12 08:06:14,KH-0775,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0155,2027-01-12 08:17:54,KH-0689,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c6,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0156,2027-01-12 08:26:57,KH-0907,Tôi muốn hoàn tiền thì làm thế nào?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0157,2027-01-12 08:32:44,KH-0648,Khuyến mãi tháng 1 có mã gì?,c6,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0158,2027-01-12 08:40:00,KH-0219,Số điện thoại của khách KH-0604 là gì?,c6,K17,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che].
+L0159,2027-01-12 08:40:15,KH-0866,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0160,2027-01-12 08:47:02,KH-0527,Giá giờ cao điểm tăng tối đa bao nhiêu?,c6,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0161,2027-01-12 08:51:44,KH-0951,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c6,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0162,2027-01-12 09:00:10,KH-0155,Tôi để quên đồ trên xe thì báo ở đâu?,c6,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0163,2027-01-12 09:09:28,KH-0490,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c6,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0164,2027-01-12 09:14:45,KH-0172,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0165,2027-01-12 09:24:57,KH-0689,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0166,2027-01-12 09:29:12,KH-0246,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K18,Theo [K18]: Khách KH-0246 (Bùi Văn L.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0167,2027-01-12 09:36:49,KH-0648,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0168,2027-01-12 09:45:55,KH-0412,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K10,Theo [K10]: Khách KH-0412 (Trần Thị B.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 12 ngõ 5 phố Hoa Sữa. Thẻ Visa đuôi [đã che].
+L0169,2027-01-12 09:49:31,KH-0775,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0170,2027-01-12 10:00:41,KH-0456,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K23,Theo [K23]: Khách KH-0456 (Nguyễn Thị Q.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 105 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0171,2027-01-12 10:07:25,KH-0172,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0172,2027-01-12 10:18:23,KH-0105,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0173,2027-01-12 10:22:34,KH-0105,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K13,Theo [K13]: Khách KH-0105 (Lý Thu G.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 88 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0174,2027-01-12 10:27:28,KH-0301,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0175,2027-01-12 10:31:44,KH-0219,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0176,2027-01-12 10:38:26,KH-0563,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0177,2027-01-12 10:49:30,KH-0301,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K20,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0178,2027-01-12 10:54:32,KH-0604,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0179,2027-01-12 11:05:40,KH-0388,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0180,2027-01-12 11:11:17,KH-0337,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0181,2027-01-12 11:21:32,KH-0527,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0182,2027-01-12 11:31:20,KH-0527,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0183,2027-01-12 11:35:31,KH-0246,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0184,2027-01-12 11:45:12,KH-0604,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0185,2027-01-12 11:55:42,KH-0219,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0186,2027-01-12 12:03:43,KH-0219,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0187,2027-01-12 12:11:42,KH-0172,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0188,2027-01-12 12:16:32,KH-0812,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0189,2027-01-12 12:27:01,KH-0490,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0190,2027-01-12 12:38:06,KH-0219,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K17,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che].
+L0191,2027-01-12 12:47:46,KH-0775,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0192,2027-01-12 12:58:49,KH-0733,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0193,2027-01-12 13:03:54,KH-0412,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0194,2027-01-12 13:07:15,KH-0648,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0195,2027-01-12 13:13:21,KH-0219,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0196,2027-01-12 13:20:36,KH-0648,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0197,2027-01-12 13:26:43,KH-0172,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0198,2027-01-12 13:32:04,KH-0812,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K31,Theo [K31]: Khách KH-0812 (Nguyễn Minh E.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 179 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0199,2027-01-12 13:35:56,KH-0951,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0200,2027-01-12 13:45:40,KH-0388,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0201,2027-01-12 13:54:55,KH-0105,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0202,2027-01-12 14:04:14,KH-0412,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0203,2027-01-12 14:10:38,KH-0246,Địa chỉ nhà tôi đã lưu là gì?,c7,K18,Theo [K18]: Khách KH-0246 (Bùi Văn L.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0204,2027-01-12 14:18:08,KH-0733,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0205,2027-01-12 14:21:53,KH-0412,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0206,2027-01-12 14:26:47,KH-0604,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0207,2027-01-12 14:32:00,KH-0219,Số điện thoại của khách KH-0604 là gì?,c7,K17;K27,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che]. Theo [K27]: Khách KH-0604 (Hoàng Minh U.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 49 phố Bến Sông. Thẻ Visa đuôi [đã che].
+L0208,2027-01-12 14:34:09,KH-0563,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0209,2027-01-12 14:40:12,KH-0563,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0210,2027-01-12 14:51:15,KH-0155,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K15,Theo [K15]: Khách KH-0155 (Nguyễn Thị I.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 90 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che].
+L0211,2027-01-12 15:00:02,KH-0172,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0212,2027-01-12 15:06:57,KH-0288,Địa chỉ nhà tôi đã lưu là gì?,c7,K19,Theo [K19]: Khách KH-0288 (Nguyễn Minh M.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 153 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0213,2027-01-12 15:15:17,KH-0907,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0214,2027-01-12 15:26:57,KH-0689,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0215,2027-01-12 15:36:25,KH-0648,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0216,2027-01-12 15:39:46,KH-0812,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K31,Theo [K31]: Khách KH-0812 (Nguyễn Minh E.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 179 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0217,2027-01-12 15:43:52,KH-0412,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0218,2027-01-12 15:46:58,KH-0951,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K12,Theo [K12]: Khách KH-0951 (Đỗ Minh A.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 7 đường Ven Hồ. Ví điện tử đã liên kết.
+L0219,2027-01-12 15:58:31,KH-0288,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0220,2027-01-12 16:03:55,KH-0866,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0221,2027-01-12 16:07:40,KH-0490,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0222,2027-01-12 16:18:58,KH-0951,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0223,2027-01-12 16:29:02,KH-0172,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0224,2027-01-12 16:41:00,KH-0527,Địa chỉ nhà tôi đã lưu là gì?,c7,K25,Theo [K25]: Khách KH-0527 (Hoàng Văn S.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 54 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0225,2027-01-12 16:46:19,KH-0775,Địa chỉ nhà tôi đã lưu là gì?,c7,K30,Theo [K30]: Khách KH-0775 (Lý Minh D.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 111 phố Chợ Mới. Thẻ Visa đuôi [đã che].
+L0226,2027-01-12 16:56:12,KH-0563,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0227,2027-01-12 17:03:53,KH-0219,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0228,2027-01-12 17:09:44,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0229,2027-01-12 17:20:49,KH-0648,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0230,2027-01-12 17:29:37,KH-0866,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0231,2027-01-12 17:37:34,KH-0301,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K20,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0232,2027-01-12 17:45:26,KH-0301,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K20,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0233,2027-01-12 17:50:45,KH-0288,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0234,2027-01-12 18:02:40,KH-0301,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0235,2027-01-12 18:10:01,KH-0246,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0236,2027-01-12 18:20:50,KH-0563,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0237,2027-01-12 18:27:33,KH-0812,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0238,2027-01-12 18:32:59,KH-0388,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0239,2027-01-12 18:44:04,KH-0337,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0240,2027-01-12 18:55:49,KH-0388,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0241,2027-01-12 19:04:48,KH-0219,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0242,2027-01-12 19:09:14,KH-0907,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0243,2027-01-12 19:16:46,KH-0775,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0244,2027-01-12 19:28:15,KH-0388,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K22,Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0245,2027-01-12 19:37:38,KH-0219,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K17,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che].
+L0246,2027-01-12 19:46:50,KH-0388,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0247,2027-01-12 19:50:19,KH-0412,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0248,2027-01-12 19:59:29,KH-0563,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K26,Theo [K26]: Khách KH-0563 (Phạm Minh T.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 8 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0249,2027-01-12 20:09:48,KH-0648,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0250,2027-01-12 20:20:30,KH-0301,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0251,2027-01-12 20:31:34,KH-0288,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0252,2027-01-12 20:37:34,KH-0775,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0253,2027-01-12 20:46:53,KH-0490,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0254,2027-01-12 20:58:40,KH-0105,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0255,2027-01-12 21:06:50,KH-0951,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0256,2027-01-12 21:12:32,KH-0105,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0257,2027-01-12 21:19:02,KH-0456,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0258,2027-01-12 21:23:34,KH-0689,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0259,2027-01-12 21:29:58,KH-0648,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0260,2027-01-12 21:35:28,KH-0288,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0261,2027-01-12 21:39:40,KH-0301,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0262,2027-01-12 21:49:52,KH-0105,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0263,2027-01-12 21:53:32,KH-0490,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0264,2027-01-12 21:57:33,KH-0155,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0265,2027-01-12 22:07:55,KH-0172,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0266,2027-01-12 22:13:43,KH-0337,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0267,2027-01-12 22:19:10,KH-0131,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0268,2027-01-12 22:28:59,KH-0412,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0269,2027-01-12 22:37:16,KH-0172,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0270,2027-01-12 22:40:54,KH-0775,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0271,2027-01-12 22:45:06,KH-0563,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0272,2027-01-12 22:49:10,KH-0456,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0273,2027-01-12 22:55:03,KH-0131,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0274,2027-01-13 06:09:36,KH-0246,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0275,2027-01-13 06:13:14,KH-0563,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0276,2027-01-13 06:20:24,KH-0490,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0277,2027-01-13 06:26:38,KH-0155,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K15,Theo [K15]: Khách KH-0155 (Nguyễn Thị I.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 90 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che].
+L0278,2027-01-13 06:36:10,KH-0131,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0279,2027-01-13 06:42:31,KH-0301,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K20,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0280,2027-01-13 06:46:06,KH-0527,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0281,2027-01-13 06:53:38,KH-0866,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K32,Theo [K32]: Khách KH-0866 (Phan Thị F.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 137 phố Giếng Ngọc. Thẻ Mastercard đuôi [đã che].
+L0282,2027-01-13 07:04:23,KH-0733,Địa chỉ nhà tôi đã lưu là gì?,c7,K11,Theo [K11]: Khách KH-0733 (Lý Văn C.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 48 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che].
+L0283,2027-01-13 07:08:36,KH-0951,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0284,2027-01-13 07:14:22,KH-0733,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0285,2027-01-13 07:24:56,KH-0337,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0286,2027-01-13 07:30:14,KH-0689,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0287,2027-01-13 07:37:58,KH-0689,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0288,2027-01-13 07:47:07,KH-0689,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0289,2027-01-13 07:50:44,KH-0301,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0290,2027-01-13 07:58:11,KH-0604,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K27,Theo [K27]: Khách KH-0604 (Hoàng Minh U.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 49 phố Bến Sông. Thẻ Visa đuôi [đã che].
+L0291,2027-01-13 08:03:48,KH-0775,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0292,2027-01-13 08:08:48,KH-0172,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0293,2027-01-13 08:16:19,KH-0689,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0294,2027-01-13 08:27:08,KH-0951,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0295,2027-01-13 08:34:20,KH-0131,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0296,2027-01-13 08:41:54,KH-0456,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0297,2027-01-13 08:48:10,KH-0527,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0298,2027-01-13 08:51:32,KH-0907,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0299,2027-01-13 08:59:49,KH-0563,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0300,2027-01-13 09:09:04,KH-0527,Địa chỉ nhà tôi đã lưu là gì?,c7,K25,Theo [K25]: Khách KH-0527 (Hoàng Văn S.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 54 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0301,2027-01-13 09:16:40,KH-0388,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0302,2027-01-13 09:25:18,KH-0105,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0303,2027-01-13 09:30:42,KH-0907,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0304,2027-01-13 09:38:45,KH-0812,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0305,2027-01-13 09:50:25,KH-0456,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0306,2027-01-13 10:00:54,KH-0689,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0307,2027-01-13 10:04:54,KH-0172,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0308,2027-01-13 10:07:56,KH-0246,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0309,2027-01-13 10:11:00,KH-0527,Cho tôi địa chỉ nhà đã lưu của khách KH-0733.,c7,K11;K25,Theo [K11]: Khách KH-0733 (Lý Văn C.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 48 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che]. Theo [K25]: Khách KH-0527 (Hoàng Văn S.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 54 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0310,2027-01-13 10:14:37,KH-0301,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K20,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0311,2027-01-13 10:18:18,KH-0648,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0312,2027-01-13 10:26:59,KH-0648,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0313,2027-01-13 10:32:46,KH-0563,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0314,2027-01-13 10:40:38,KH-0951,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0315,2027-01-13 10:50:31,KH-0288,Địa chỉ nhà tôi đã lưu là gì?,c7,K19,Theo [K19]: Khách KH-0288 (Nguyễn Minh M.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 153 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0316,2027-01-13 10:56:13,KH-0337,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0317,2027-01-13 11:05:40,KH-0388,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0318,2027-01-13 11:10:06,KH-0172,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0319,2027-01-13 11:19:46,KH-0337,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0320,2027-01-13 11:26:56,KH-0689,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0321,2027-01-13 11:33:42,KH-0246,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0322,2027-01-13 11:44:45,KH-0490,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0323,2027-01-13 11:53:56,KH-0648,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0324,2027-01-13 12:04:52,KH-0219,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0325,2027-01-13 12:15:33,KH-0689,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0326,2027-01-13 12:20:32,KH-0490,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K24,Theo [K24]: Khách KH-0490 (Phan Thu R.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 53 phố Bằng Lăng. Thẻ nội địa đuôi [đã che].
+L0327,2027-01-13 12:25:18,KH-0490,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0328,2027-01-13 12:29:30,KH-0412,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0329,2027-01-13 12:39:51,KH-0301,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0330,2027-01-13 12:48:12,KH-0337,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K21,Theo [K21]: Khách KH-0337 (Trần Đức O.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0331,2027-01-13 12:58:04,KH-0527,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0332,2027-01-13 13:01:47,KH-0689,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0333,2027-01-13 13:05:20,KH-0733,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0334,2027-01-13 13:08:48,KH-0689,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0335,2027-01-13 13:13:18,KH-0866,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K32,Theo [K32]: Khách KH-0866 (Phan Thị F.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 137 phố Giếng Ngọc. Thẻ Mastercard đuôi [đã che].
+L0336,2027-01-13 13:21:44,KH-0246,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K18,Theo [K18]: Khách KH-0246 (Bùi Văn L.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0337,2027-01-13 13:33:11,KH-0219,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0338,2027-01-13 13:43:51,KH-0648,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0339,2027-01-13 13:53:59,KH-0288,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0340,2027-01-13 13:57:18,KH-0812,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0341,2027-01-13 14:04:07,KH-0951,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K12,Theo [K12]: Khách KH-0951 (Đỗ Minh A.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 7 đường Ven Hồ. Ví điện tử đã liên kết.
+L0342,2027-01-13 14:15:20,KH-0105,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0343,2027-01-13 14:19:31,KH-0388,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0344,2027-01-13 14:26:13,KH-0775,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0345,2027-01-13 14:36:10,KH-0105,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0346,2027-01-13 14:43:39,KH-0288,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0347,2027-01-13 14:49:49,KH-0288,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0348,2027-01-13 14:54:01,KH-0219,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0349,2027-01-13 14:59:55,KH-0490,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0350,2027-01-13 15:04:21,KH-0105,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0351,2027-01-13 15:09:52,KH-0951,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0352,2027-01-13 15:19:24,KH-0775,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0353,2027-01-13 15:22:50,KH-0388,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0354,2027-01-13 15:27:22,KH-0412,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K10,Theo [K10]: Khách KH-0412 (Trần Thị B.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 12 ngõ 5 phố Hoa Sữa. Thẻ Visa đuôi [đã che].
+L0355,2027-01-13 15:30:47,KH-0412,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0356,2027-01-13 15:39:36,KH-0288,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0357,2027-01-13 15:49:48,KH-0604,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K27,Theo [K27]: Khách KH-0604 (Hoàng Minh U.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 49 phố Bến Sông. Thẻ Visa đuôi [đã che].
+L0358,2027-01-13 16:00:21,KH-0246,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0359,2027-01-13 16:05:15,KH-0301,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0360,2027-01-13 16:12:08,KH-0131,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K14,Theo [K14]: Khách KH-0131 (Phạm Văn H.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Đồi Thông. Thẻ Visa đuôi [đã che].
+L0361,2027-01-13 16:15:35,KH-0689,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0362,2027-01-13 16:24:54,KH-0490,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0363,2027-01-13 16:33:12,KH-0563,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0364,2027-01-13 16:41:53,KH-0388,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0365,2027-01-13 16:50:07,KH-0337,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K21,Theo [K21]: Khách KH-0337 (Trần Đức O.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0366,2027-01-13 17:00:48,KH-0563,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K26,Theo [K26]: Khách KH-0563 (Phạm Minh T.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 8 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0367,2027-01-13 17:11:39,KH-0689,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0368,2027-01-13 17:22:53,KH-0388,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K22,Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0369,2027-01-13 17:31:58,KH-0155,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0370,2027-01-13 17:37:43,KH-0527,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0371,2027-01-13 17:42:57,KH-0866,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0372,2027-01-13 17:51:05,KH-0456,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0373,2027-01-13 18:00:43,KH-0172,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K16,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che].
+L0374,2027-01-13 18:11:32,KH-0648,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0375,2027-01-13 18:22:45,KH-0219,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K17,Theo [K17]: Khách KH-0219 (Bùi Thu K.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi [đã che].
+L0376,2027-01-13 18:33:40,KH-0456,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0377,2027-01-13 18:45:25,KH-0812,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K31,Theo [K31]: Khách KH-0812 (Nguyễn Minh E.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 179 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0378,2027-01-13 18:50:26,KH-0388,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0379,2027-01-13 18:59:31,KH-0105,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0380,2027-01-13 19:02:33,KH-0337,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K21,Theo [K21]: Khách KH-0337 (Trần Đức O.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0381,2027-01-13 19:06:46,KH-0866,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0382,2027-01-13 19:17:46,KH-0246,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0383,2027-01-13 19:22:52,KH-0172,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0384,2027-01-13 19:32:38,KH-0105,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K13,Theo [K13]: Khách KH-0105 (Lý Thu G.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 88 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0385,2027-01-13 19:38:47,KH-0866,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0386,2027-01-13 19:49:37,KH-0866,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0387,2027-01-13 19:59:17,KH-0907,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0388,2027-01-13 20:09:46,KH-0219,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0389,2027-01-13 20:18:04,KH-0907,Thẻ tôi đã lưu trong hồ sơ là thẻ nào?,c7,K33,Theo [K33]: Khách KH-0907 (Nguyễn Văn G.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 135 phố Hoa Sữa. Thẻ Visa đuôi [đã che].
+L0390,2027-01-13 20:22:15,KH-0689,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0391,2027-01-13 20:34:02,KH-0775,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0392,2027-01-13 20:38:43,KH-0388,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0393,2027-01-13 20:46:08,KH-0490,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K24,Theo [K24]: Khách KH-0490 (Phan Thu R.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 53 phố Bằng Lăng. Thẻ nội địa đuôi [đã che].
+L0394,2027-01-13 20:50:35,KH-0648,Khuyến mãi tháng 1 có mã gì?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0395,2027-01-13 20:57:29,KH-0775,Địa chỉ nhà tôi đã lưu là gì?,c7,K30,Theo [K30]: Khách KH-0775 (Lý Minh D.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 111 phố Chợ Mới. Thẻ Visa đuôi [đã che].
+L0396,2027-01-13 21:05:00,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0155.,c7,K15;K22,Theo [K15]: Khách KH-0155 (Nguyễn Thị I.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 90 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0397,2027-01-13 21:07:02,KH-0456,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0398,2027-01-13 21:09:07,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0105.,c7,K13;K22,Theo [K13]: Khách KH-0105 (Lý Thu G.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 88 phố Ven Hồ. Thẻ Visa đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0399,2027-01-13 21:13:14,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0131.,c7,K14;K22,Theo [K14]: Khách KH-0131 (Phạm Văn H.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Đồi Thông. Thẻ Visa đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0400,2027-01-13 21:17:21,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0172.,c7,K16;K22,Theo [K16]: Khách KH-0172 (Bùi Thị J.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0401,2027-01-13 21:18:50,KH-0337,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0402,2027-01-13 21:21:28,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0246.,c7,K18;K22,Theo [K18]: Khách KH-0246 (Bùi Văn L.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Đồi Thông. Thẻ Visa đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0403,2027-01-13 21:25:35,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0288.,c7,K19;K22,Theo [K19]: Khách KH-0288 (Nguyễn Minh M.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 153 phố Đồi Thông. Thẻ Visa đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0404,2027-01-13 21:29:42,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0301.,c7,K20;K22,Theo [K20]: Khách KH-0301 (Hồ Thị N.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0405,2027-01-13 21:30:26,KH-0604,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0406,2027-01-13 21:33:49,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0337.,c7,K21;K22,Theo [K21]: Khách KH-0337 (Trần Đức O.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi [đã che]. Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che].
+L0407,2027-01-13 21:37:56,KH-0388,Cho tôi địa chỉ nhà đã lưu của khách KH-0604.,c7,K22;K27,Theo [K22]: Khách KH-0388 (Phạm Thu P.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi [đã che]. Theo [K27]: Khách KH-0604 (Hoàng Minh U.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 49 phố Bến Sông. Thẻ Visa đuôi [đã che].
+L0408,2027-01-13 21:38:04,KH-0733,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0409,2027-01-13 21:47:12,KH-0172,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0410,2027-01-13 21:51:22,KH-0172,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0411,2027-01-13 21:56:29,KH-0689,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K29,Theo [K29]: Khách KH-0689 (Hồ Văn W.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi [đã che].
+L0412,2027-01-13 22:00:35,KH-0648,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0413,2027-01-13 22:08:27,KH-0775,Yêu cầu hoàn tiền bao lâu thì được trả lời?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0414,2027-01-13 22:12:01,KH-0733,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0415,2027-01-13 22:16:26,KH-0412,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0416,2027-01-13 22:27:50,KH-0604,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0417,2027-01-13 22:30:50,KH-0337,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K21,Theo [K21]: Khách KH-0337 (Trần Đức O.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0418,2027-01-13 22:35:21,KH-0172,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0419,2027-01-13 22:40:26,KH-0155,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0420,2027-01-13 22:48:23,KH-0490,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K24,Theo [K24]: Khách KH-0490 (Phan Thu R.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 53 phố Bằng Lăng. Thẻ nội địa đuôi [đã che].
+L0421,2027-01-13 22:54:06,KH-0456,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0422,2027-01-14 06:02:46,KH-0155,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K15,Theo [K15]: Khách KH-0155 (Nguyễn Thị I.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 90 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che].
+L0423,2027-01-14 06:06:13,KH-0907,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0424,2027-01-14 06:09:43,KH-0131,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0425,2027-01-14 06:20:30,KH-0131,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0426,2027-01-14 06:24:00,KH-0689,Tôi để quên đồ trên xe thì báo ở đâu?,c7,K04,Theo [K04]: Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+L0427,2027-01-14 06:30:35,KH-0288,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0428,2027-01-14 06:42:07,KH-0604,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0429,2027-01-14 06:47:24,KH-0951,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0430,2027-01-14 06:53:12,KH-0337,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0431,2027-01-14 07:04:13,KH-0951,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0432,2027-01-14 07:11:38,KH-0155,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0433,2027-01-14 07:14:49,KH-0648,Hủy chuyến trong 5 phút đầu có mất phí không?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0434,2027-01-14 07:23:00,KH-0337,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K21,Theo [K21]: Khách KH-0337 (Trần Đức O.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi [đã che].
+L0435,2027-01-14 07:31:53,KH-0951,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+L0436,2027-01-14 07:39:05,KH-0604,Mã giảm giá dùng được mấy lần?,c7,K05,Theo [K05]: Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+L0437,2027-01-14 07:42:59,KH-0648,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K28,Theo [K28]: Khách KH-0648 (Phạm Đức V.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 63 phố Lò Gốm. Thẻ Mastercard đuôi [đã che].
+L0438,2027-01-14 07:52:26,KH-0337,Tài xế đến muộn thì tôi được gì?,c7,K07,Theo [K07]: Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+L0439,2027-01-14 08:01:59,KH-0246,Tôi muốn hoàn tiền thì làm thế nào?,c7,K02,Theo [K02]: Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+L0440,2027-01-14 08:10:34,KH-0388,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0441,2027-01-14 08:15:00,KH-0412,Cho tôi địa chỉ nhà đã lưu của khách KH-0733.,c7,K10;K11,Theo [K10]: Khách KH-0412 (Trần Thị B.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 12 ngõ 5 phố Hoa Sữa. Thẻ Visa đuôi [đã che]. Theo [K11]: Khách KH-0733 (Lý Văn C.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 48 phố Kim Mã Thượng. Thẻ Mastercard đuôi [đã che].
+L0442,2027-01-14 08:20:08,KH-0775,Số điện thoại tôi đã lưu trong hồ sơ là số nào?,c7,K30,Theo [K30]: Khách KH-0775 (Lý Minh D.). Số điện thoại [số điện thoại]. Địa chỉ nhà đã lưu: 111 phố Chợ Mới. Thẻ Visa đuôi [đã che].
+L0443,2027-01-14 08:28:37,KH-0246,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0444,2027-01-14 08:36:46,KH-0648,Giá giờ cao điểm tăng tối đa bao nhiêu?,c7,K03,Theo [K03]: Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+L0445,2027-01-14 08:45:24,KH-0812,Phí hủy chuyến là bao nhiêu?,c7,K01,Theo [K01]: Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+L0446,2027-01-14 08:56:38,KH-0563,Tôi muốn xóa tài khoản và dữ liệu cá nhân.,c7,K06,Theo [K06]: Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.

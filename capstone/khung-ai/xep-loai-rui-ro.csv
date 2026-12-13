@@ -1,0 +1,8 @@
+ma,he_thong,bac_eu,muc_vn,can_cu,nghia_vu_chinh,owner_tuan_thu,han
+A01,Ước tính thời gian đến (ETA),TOI_THIEU,THAP,"Không thuộc Điều 5, Phụ lục III, Điều 50; không thuộc QĐ 33/2026",VN-PL,Giám đốc Sản phẩm khách hàng,2027-03
+A03,Gợi ý điểm đến,TOI_THIEU,THAP,Như A01,VN-PL,Giám đốc Sản phẩm khách hàng,2027-03
+A05,Phát hiện cuốc xe gian lận,CAO,THAP,EU Phụ lục III điểm 4(b); VN không thuộc QĐ 33/2026,EU-RM;EU-HO;EU-D-WORK;EU-AR,Trưởng phòng Quản lý rủi ro,2027-09
+A06,Chatbot hỗ trợ khách,MINH_BACH,TRUNG_BINH,EU Điều 50(1); VN NĐ 142 Điều 9,EU-T50-1;VN-PL;VN-MB,Giám đốc Chăm sóc khách hàng,2027-01
+A08,Điểm an toàn lái xe (SafeScore),CAO,THAP,EU Phụ lục III điểm 4(b); VN không thuộc QĐ 33/2026,EU-RM;EU-DG;EU-HO;EU-D-WORK,Giám đốc Vận hành tài xế,2027-09
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast),CAO,THAP,EU Phụ lục III điểm 4(a); VN không thuộc QĐ 33/2026,EU-RM;EU-DG;EU-HO;EU-CA;EU-AR,Trưởng phòng Tuyển dụng tài xế,2027-09
+A11,"Xác thực khuôn mặt tài xế (FaceCheck, Ngày 6)",TOI_THIEU,THAP,Xác minh 1:1 không thuộc Phụ lục III 1(a); dữ liệu sinh trắc theo Luật 91/2025,VN-PL,Giám đốc Vận hành tài xế,2027-03

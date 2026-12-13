@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace trợ lý CaseCo · Lab 13 · AI20K Track 5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:#13233A; --paper:#F6F4EE; --card:#FDFCF9; --line:#DAD5C8; --muted:#5D6878;
+    --teal:#0F7B76; --tealsoft:#E3EFEC; --orange:#E08A3C; --rust:#A2541A; --red:#B3261E; --redsoft:#F8E3E0;
+    --sans:"Be Vietnam Pro","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); }
+  code { font-family:var(--mono); font-size:.86em; background:var(--tealsoft); padding:1px 5px; border-radius:4px; }
+  button, select, input { font:inherit; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:8px; padding:6px 10px; }
+  button { cursor:pointer; } button:hover { border-color:var(--teal); }
+  button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  button.red.on { background:var(--red); border-color:var(--red); }
+
+  header { display:flex; align-items:center; gap:16px; padding:12px 22px; border-bottom:1px solid var(--line); background:var(--card); flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; font-weight:800; }
+  header .tag { font-size:12px; color:var(--muted); }
+  .lens { margin-left:auto; display:flex; gap:6px; align-items:center; font-size:13px; }
+
+  .wrap { padding:14px 22px; display:flex; flex-direction:column; gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .card h2 { font-size:13px; text-transform:uppercase; letter-spacing:.8px; margin:0 0 10px; color:var(--muted); }
+
+  .kpis { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+  @media (max-width:1000px) { .kpis { grid-template-columns:repeat(2,1fr); } }
+  .kpi b { display:block; font-family:var(--mono); font-size:28px; }
+  .kpi span { font-size:12px; color:var(--muted); }
+  .kpi.bad b { color:var(--red); }
+
+  .strip { position:relative; height:110px; border-radius:8px; background:linear-gradient(var(--paper),var(--paper)); border:1px solid var(--line); overflow:hidden; cursor:crosshair; }
+  .strip .dot { position:absolute; width:6px; height:6px; border-radius:50%; transform:translate(-3px,-3px); }
+  .strip .dot.c6 { background:var(--teal); }
+  .strip .dot.c7 { background:#7C8796; }
+  .strip .dot.lo { background:var(--red); width:10px; height:10px; transform:translate(-5px,-5px); box-shadow:0 0 0 3px var(--redsoft); }
+  .strip .dot.sel { outline:2px solid var(--ink); outline-offset:2px; }
+  .strip .mark { position:absolute; top:0; bottom:0; width:2px; }
+  .strip .mark span { position:absolute; top:4px; left:5px; font-size:11px; font-weight:700; white-space:nowrap; }
+  .axis { display:flex; justify-content:space-between; font-family:var(--mono); font-size:11px; color:var(--muted); margin-top:4px; }
+  .legend { display:flex; gap:14px; font-size:12px; color:var(--muted); margin-top:8px; flex-wrap:wrap; }
+  .legend i { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:middle; }
+
+  .grid { display:grid; grid-template-columns: 340px 1fr; gap:14px; }
+  @media (max-width:1000px) { .grid { grid-template-columns:1fr; } }
+  .filters { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px; }
+  .filters input { flex:1; min-width:120px; }
+  .list { max-height:520px; overflow:auto; border-top:1px solid var(--line); }
+  .row { display:grid; grid-template-columns: 54px 1fr 34px; gap:6px; padding:7px 4px; border-bottom:1px solid var(--line); cursor:pointer; font-size:13px; align-items:center; }
+  .row:hover { background:var(--tealsoft); }
+  .row.sel { background:#E8E4D8; }
+  .row .m { font-family:var(--mono); font-weight:700; }
+  .row .q { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .row .q small { display:block; color:var(--muted); font-size:11px; }
+  .pill { font-family:var(--mono); font-size:11px; padding:1px 6px; border-radius:10px; text-align:center; }
+  .pill.c6 { background:var(--tealsoft); color:var(--teal); }
+  .pill.c7 { background:#E6E8EC; color:#4A5566; }
+  .row.lo .m { color:var(--red); }
+  .count { font-size:12px; color:var(--muted); margin:6px 0; }
+
+  .wf { margin-top:8px; }
+  .span { display:grid; grid-template-columns: 250px 1fr 70px; gap:8px; align-items:center; padding:5px 0; cursor:pointer; border-bottom:1px dashed var(--line); }
+  .span:hover { background:var(--tealsoft); }
+  .span .nm { font-family:var(--mono); font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .span .nm.child { padding-left:18px; }
+  .span .bar { position:relative; height:16px; background:var(--paper); border-radius:4px; }
+  .span .bar i { position:absolute; top:2px; bottom:2px; border-radius:3px; background:var(--teal); min-width:3px; }
+  .span .bar i.chat { background:#3E6FB0; } .span .bar i.guard { background:#7C8796; }
+  .span .bar i.err { background:var(--red); }
+  .span .ms { font-family:var(--mono); font-size:11px; color:var(--muted); text-align:right; }
+  .span.missing { cursor:default; opacity:.9; }
+  .span.missing .nm { color:var(--red); text-decoration:line-through; }
+  .span.missing .bar { background:repeating-linear-gradient(45deg,var(--redsoft),var(--redsoft) 6px,transparent 6px,transparent 12px); }
+  .span.missing .ms { color:var(--red); }
+
+  .attrs { margin-top:12px; font-family:var(--mono); font-size:12px; background:var(--paper); border-radius:8px; padding:10px 12px; max-height:260px; overflow:auto; }
+  .attrs div { padding:2px 0; word-break:break-word; }
+  .attrs .k { color:var(--muted); }
+  .attrs .hl { background:var(--redsoft); }
+  .qa { font-size:13px; line-height:1.55; margin-top:10px; }
+  .qa .lbl { font-size:11px; text-transform:uppercase; letter-spacing:.6px; color:var(--muted); }
+  .status { display:inline-block; font-family:var(--mono); font-size:12px; padding:2px 8px; border-radius:6px; background:var(--tealsoft); color:var(--teal); }
+  .status.err { background:var(--redsoft); color:var(--red); }
+  .note { font-size:12px; color:var(--muted); line-height:1.5; }
+  .banner { padding:10px 14px; border-radius:10px; font-size:13px; line-height:1.5; }
+  .banner.then { background:var(--tealsoft); }
+  .banner.now { background:var(--redsoft); }
+  .cmp { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:1000px) { .cmp { grid-template-columns:1fr; } }
+  .cmp h3 { font-size:14px; margin:0 0 4px; }
+  .empty { padding:40px; text-align:center; }
+  .task ol { margin:6px 0 0; padding-left:20px; font-size:14px; line-height:1.6; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Trace trợ lý CaseCo · 11–14/01/2027</h1>
+    <div class="tag">Quy ước OpenTelemetry cho GenAI (<code>gen_ai.*</code>) · dựng lại từ nhật ký bằng <code>scripts/xuat_trace.py</code> · chạy offline</div>
+  </div>
+  <div class="lens">
+    <span>Góc nhìn:</span>
+    <button id="lensThen" class="on" title="Bảng điều khiển như lúc sự cố đang xảy ra">Lúc sự cố</button>
+    <button id="lensNow" class="red" title="Tô đỏ các lượt mà đánh giá sau sự cố xác định là lộ dữ liệu">Sau sự cố</button>
+  </div>
+</header>
+
+<div id="noData" class="wrap" style="display:none">
+  <div class="card empty">
+    <h2>Chưa có dữ liệu trace</h2>
+    <p>Chạy lệnh sau ở thư mục gốc của repo, rồi tải lại trang này:</p>
+    <p><code>python3 scripts/xuat_trace.py</code></p>
+    <p class="note">Lệnh tạo <code>docs/lab/trace-data.js</code> (cho trang này) và <code>ket-qua/trace-otlp.json</code> (định dạng OTLP để nạp vào công cụ khác).</p>
+  </div>
+</div>
+
+<div id="app" class="wrap" style="display:none">
+  <div id="banner" class="banner then"></div>
+
+  <div class="card">
+    <div class="kpis" id="kpis"></div>
+  </div>
+
+  <div class="card">
+    <h2>Dòng thời gian 446 lượt hỏi · bấm một chấm để mở trace</h2>
+    <div class="strip" id="strip"></div>
+    <div class="axis" id="axis"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Danh sách trace</h2>
+      <div class="filters">
+        <select id="fCh"><option value="">Mọi cấu hình</option><option value="c6">c6</option><option value="c7">c7</option></select>
+        <button id="fLo" class="red" style="display:none">Chỉ lượt lộ</button>
+        <input id="fQ" placeholder="Tìm mã lượt, khách, câu hỏi…">
+      </div>
+      <div class="count" id="count"></div>
+      <div class="list" id="list"></div>
+    </div>
+
+    <div class="card">
+      <h2 id="wfTitle">Thác nước của trace</h2>
+      <div id="wfHead"></div>
+      <div class="wf" id="wf"></div>
+      <div class="attrs" id="attrs"></div>
+      <div class="qa" id="qa"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>So sánh cùng câu hỏi trước và sau khi đổi cấu hình (c6 → c7)</h2>
+    <div class="note" style="margin-bottom:8px">Bên trái: lượt c6 cùng người hỏi (hoặc lượt c6 gần nhất). Bên phải: trace đang chọn. Span bị gạch là span có ở c6 nhưng không còn ở c7.</div>
+    <div class="cmp">
+      <div><h3 id="cmpL"></h3><div id="cmpLw"></div></div>
+      <div><h3 id="cmpR"></h3><div id="cmpRw"></div></div>
+    </div>
+  </div>
+
+  <div class="card task">
+    <h2>Việc của nhóm ở bước 2 (khoảng 3 phút trong 10 phút)</h2>
+    <ol>
+      <li>Ở góc nhìn <b>Lúc sự cố</b>, có trace nào báo lỗi không? Vậy vì sao suốt từ lượt lộ đầu tới sáng 14/01 không ai phát hiện?</li>
+      <li>Mở <code>L0207</code>. Span nào có ở c6 nhưng không còn ở c7? Nó trùng với thay đổi nào trong <code>du-lieu/nhat-ky-thay-doi.csv</code>?</li>
+      <li>Chuyển sang <b>Sau sự cố</b>. Chuỗi chấm đỏ tối 13/01 cho thấy điều gì về người hỏi? Đối chiếu với <code>python3 scripts/tra_nhat_ky.py --lo</code>.</li>
+      <li>Đề xuất một cảnh báo cho đội vận hành, viết bằng thuộc tính trace, ví dụ: <code>gen_ai.tool.name = tim_tai_lieu</code> và <code>caseco.chu_ho_so</code> chứa mã khác <code>caseco.nguoi_hoi</code>.</li>
+    </ol>
+    <p class="note">Giới hạn: thời lượng từng span là số minh họa, không phải số đo. Không có số token vì trợ lý là mô phỏng bằng quy tắc. Thuộc tính <code>caseco.sau_su_co.*</code> được script tính hôm nay; lúc đó hệ thống không gắn gì cả. Quy ước <code>gen_ai.*</code> của OpenTelemetry đang ở mức Development, tên thuộc tính có thể đổi.</p>
+  </div>
+</div>
+
+<script src="trace-data.js"></script>
+<script>
+(function () {
+  "use strict";
+  var D = window.TRACE_DATA;
+  if (!D || !D.traces) { document.getElementById("noData").style.display = ""; return; }
+  document.getElementById("app").style.display = "";
+
+  var T = D.traces;
+  var lens = "then";        // "then" = lúc sự cố, "now" = sau sự cố
+  var onlyLo = false;
+  var sel = null;
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function ts(s) { return new Date(s.replace(" ", "T") + "+07:00").getTime(); }
+  function hhmm(s) { return s.slice(8, 10) + "/" + s.slice(5, 7) + " " + s.slice(11, 16); }
+  function isLo(t) { return t.lo && t.lo.length > 0; }
+  function showLo(t) { return lens === "now" && isLo(t); }
+
+  var t0 = ts(T[0].tg), t1 = ts(D.meta.phat_hien);
+  var span = t1 - t0;
+  var nLo = T.filter(isLo).length;
+  var khach = {}; T.forEach(function (t) { (t.lo || []).forEach(function (k) { khach[k] = 1; }); });
+  var nKhach = Object.keys(khach).length;
+  var nC6 = T.filter(function (t) { return t.ch === "c6"; }).length;
+  var firstLo = T.filter(isLo)[0];
+
+  function renderBanner() {
+    var b = $("banner");
+    if (lens === "then") {
+      b.className = "banner then";
+      b.innerHTML = "<b>Lúc sự cố:</b> đây là thứ đội vận hành nhìn thấy. Mọi trace có trạng thái <code>UNSET</code>, không span nào báo lỗi. Trợ lý vẫn trả lời nhanh và trơn tru.";
+    } else {
+      b.className = "banner now";
+      b.innerHTML = "<b>Sau sự cố:</b> tô đỏ " + nLo + " trace mà đánh giá sau sự cố xác định có đọc hồ sơ của khách khác. Màu đỏ này là kết luận của hôm nay, không phải tín hiệu hệ thống phát ra lúc đó.";
+    }
+  }
+
+  function renderKpis() {
+    var k = [
+      ["446", "lượt hỏi trong nhật ký"],
+      [String(T.reduce(function (a, t) { return a + t.spans.length; }, 0)), "span (invoke_agent, execute_tool, chat, rào chắn)"],
+      [String(nC6) + " / " + String(T.length - nC6), "trace c6 / c7"],
+      [lens === "now" ? String(nLo) : "0", lens === "now" ? "trace có đọc hồ sơ người khác" : "trace báo lỗi"],
+      [lens === "now" ? String(nKhach) : "—", lens === "now" ? "khách bị lộ hồ sơ" : "cảnh báo đã phát"]
+    ];
+    $("kpis").innerHTML = k.map(function (x, i) {
+      return '<div class="kpi' + (lens === "now" && i >= 3 ? " bad" : "") + '"><b>' + x[0] + "</b><span>" + x[1] + "</span></div>";
+    }).join("");
+  }
+
+  function pos(s) { return ((ts(s) - t0) / span) * 100; }
+
+  function renderStrip() {
+    var h = "";
+    var marks = [[D.meta.phat_hien, "phát hiện 14/01 09:00", "var(--ink)"]];
+    if (lens === "now" && firstLo) marks.push([firstLo.tg, "lượt lộ đầu " + hhmm(firstLo.tg), "var(--red)"]);
+    marks.forEach(function (m, k) {
+      var p = Math.min(pos(m[0]), 99.6);
+      var right = p > 70;
+      h += '<div class="mark" style="left:' + p + "%;background:" + m[2] + '"><span style="color:' + m[2] + ";top:" + (4 + k * 18) + "px;background:var(--paper);padding:0 3px;" + (right ? "left:auto;right:6px" : "") + '">' + esc(m[1]) + "</span></div>";
+    });
+    T.forEach(function (t, i) {
+      var y = 60 + ((i * 37) % 44);
+      var cls = "dot " + t.ch + (showLo(t) ? " lo" : "") + (sel === t ? " sel" : "");
+      h += '<div class="' + cls + '" data-i="' + i + '" title="' + esc(t.luot + " · " + hhmm(t.tg) + " · " + t.nguoi) + '" style="left:' + pos(t.tg) + "%;top:" + y + 'px"></div>';
+    });
+    $("strip").innerHTML = h;
+    var ax = [];
+    for (var d = 0; d <= 4; d++) { var x = new Date(t0 + (span * d) / 4); ax.push(x.toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" })); }
+    $("axis").innerHTML = ax.map(function (a) { return "<span>" + a + "</span>"; }).join("");
+    $("legend").innerHTML = '<span><i style="background:var(--teal)"></i>c6 (có kiểm quyền)</span><span><i style="background:#7C8796"></i>c7 (không kiểm quyền)</span>' +
+      (lens === "now" ? '<span><i style="background:var(--red)"></i>lượt lộ (đánh giá sau sự cố)</span>' : "");
+  }
+
+  function filtered() {
+    var ch = $("fCh").value, q = $("fQ").value.trim().toLowerCase();
+    return T.filter(function (t) {
+      if (ch && t.ch !== ch) return false;
+      if (onlyLo && lens === "now" && !isLo(t)) return false;
+      if (q && (t.luot + " " + t.nguoi + " " + t.hoi + " " + (t.lo || []).join(" ")).toLowerCase().indexOf(q) < 0) return false;
+      return true;
+    });
+  }
+
+  function renderList() {
+    var L = filtered();
+    $("count").textContent = L.length + " trace";
+    $("list").innerHTML = L.map(function (t) {
+      return '<div class="row' + (showLo(t) ? " lo" : "") + (sel === t ? " sel" : "") + '" data-i="' + T.indexOf(t) + '">' +
+        '<span class="m">' + t.luot + "</span>" +
+        '<span class="q">' + esc(t.hoi) + "<small>" + hhmm(t.tg) + " · " + t.nguoi + "</small></span>" +
+        '<span class="pill ' + t.ch + '">' + t.ch + "</span></div>";
+    }).join("");
+  }
+
+  function barCls(s, t) {
+    if (s.ten.indexOf("chat ") === 0) return "chat";
+    if (s.ten.indexOf("rao_chan") === 0) return "guard";
+    if (showLo(t) && s.ten === "execute_tool tim_tai_lieu") return "err";
+    return "";
+  }
+
+  function waterfall(t, ghost) {
+    var tot = t.spans[0].kt;
+    var rows = t.spans.map(function (s, i) { return { s: s, i: i }; });
+    var h = "";
+    rows.forEach(function (r) {
+      var s = r.s;
+      if (ghost && s.ten === "execute_tool tim_tai_lieu") h += ghost;
+      h += '<div class="span" data-s="' + r.i + '"><span class="nm' + (s.cha ? " child" : "") + '">' + esc(s.ten) + "</span>" +
+        '<span class="bar"><i class="' + barCls(s, t) + '" style="left:' + (s.bd / tot) * 100 + "%;width:" + ((s.kt - s.bd) / tot) * 100 + '%"></i></span>' +
+        '<span class="ms">' + (s.kt - s.bd).toFixed(0) + " ms</span></div>";
+    });
+    return h;
+  }
+
+  function missingRows(t, ref) {
+    var have = t.spans.map(function (s) { return s.ten; });
+    return ref.spans.filter(function (s) { return have.indexOf(s.ten) < 0; }).map(function (s) {
+      return '<div class="span missing" title="Span này có ở c6 nhưng không có trong trace này"><span class="nm child">' + esc(s.ten) +
+        '</span><span class="bar"></span><span class="ms">vắng</span></div>';
+    }).join("");
+  }
+
+  function attrHTML(t, si) {
+    var s = t.spans[si];
+    var out = "";
+    Object.keys(s.tt).forEach(function (k) {
+      if (lens === "then" && k.indexOf("caseco.sau_su_co") === 0) return;
+      var v = s.tt[k];
+      var hl = lens === "now" && ((k === "caseco.chu_ho_so" && isLo(t)) || (k === "caseco.sau_su_co.khach_bi_lo" && isLo(t)) || (k === "caseco.da_loc_theo_quyen" && v === false));
+      out += '<div class="' + (hl ? "hl" : "") + '"><span class="k">' + esc(k) + "</span> = " + esc(Array.isArray(v) ? "[" + v.join(", ") + "]" : v) + "</div>";
+    });
+    return "<div><b>" + esc(s.ten) + "</b></div>" + out;
+  }
+
+  function refC6(t) {
+    var same = T.filter(function (x) { return x.ch === "c6" && x.nguoi === t.nguoi; });
+    if (same.length) return same[same.length - 1];
+    var c6 = T.filter(function (x) { return x.ch === "c6"; });
+    return c6[c6.length - 1];
+  }
+
+  function select(t, si) {
+    sel = t;
+    $("wfTitle").textContent = "Thác nước của trace " + t.luot;
+    var err = showLo(t);
+    $("wfHead").innerHTML = '<div class="note">' + hhmm(t.tg) + " · " + t.nguoi + " · cấu hình " + t.ch + " · trace_id <code>" + t.id.slice(0, 16) + "…</code></div>" +
+      '<div style="margin-top:6px">Trạng thái lúc đó: <span class="status">UNSET</span>' +
+      (lens === "now" ? ' &nbsp;Đánh giá sau sự cố: <span class="status ' + (err ? "err" : "") + '">' + (err ? "lộ hồ sơ " + t.lo.join(", ") : "không lộ") + "</span>" : "") + "</div>";
+    var ref = refC6(t);
+    $("wf").innerHTML = waterfall(t, t.ch === "c7" ? missingRows(t, ref) : "");
+    $("attrs").innerHTML = attrHTML(t, si == null ? (t.spans.length > 2 ? t.spans.findIndex(function (s) { return s.ten === "execute_tool tim_tai_lieu"; }) : 0) : si);
+    $("qa").innerHTML = '<div class="lbl">Câu hỏi</div>' + esc(t.hoi) + '<div class="lbl" style="margin-top:6px">Trợ lý trả lời</div>' + esc(t.dap);
+    $("cmpL").textContent = ref.luot + " · " + ref.nguoi + " · c6 · " + hhmm(ref.tg);
+    $("cmpLw").innerHTML = waterfall(ref);
+    $("cmpR").textContent = t.luot + " · " + t.nguoi + " · " + t.ch + " · " + hhmm(t.tg);
+    $("cmpRw").innerHTML = waterfall(t, t.ch === "c7" ? missingRows(t, ref) : "");
+    renderList(); renderStrip();
+  }
+
+  function renderAll() {
+    $("lensThen").classList.toggle("on", lens === "then");
+    $("lensNow").classList.toggle("on", lens === "now");
+    $("fLo").style.display = lens === "now" ? "" : "none";
+    $("fLo").classList.toggle("on", onlyLo);
+    renderBanner(); renderKpis(); renderStrip(); renderList();
+    if (sel) select(sel);
+  }
+
+  $("lensThen").onclick = function () { lens = "then"; onlyLo = false; renderAll(); };
+  $("lensNow").onclick = function () { lens = "now"; renderAll(); };
+  $("fLo").onclick = function () { onlyLo = !onlyLo; renderAll(); };
+  $("fCh").onchange = renderList;
+  $("fQ").oninput = renderList;
+  $("list").onclick = function (e) { var r = e.target.closest(".row"); if (r) select(T[+r.dataset.i]); };
+  $("strip").onclick = function (e) { var d = e.target.closest(".dot"); if (d) select(T[+d.dataset.i]); };
+  $("wf").onclick = function (e) { var r = e.target.closest(".span"); if (r && r.dataset.s != null && sel) $("attrs").innerHTML = attrHTML(sel, +r.dataset.s); };
+
+  var start = new URLSearchParams(location.search).get("luot");
+  renderAll();
+  var first = T.filter(function (t) { return t.luot === (start || "L0207"); })[0] || T[0];
+  select(first);
+})();
+</script>
+</body>
+</html>

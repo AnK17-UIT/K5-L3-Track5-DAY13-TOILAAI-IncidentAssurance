@@ -1,0 +1,32 @@
+ma,loai,chu,lop,tieu_de,tu_khoa,noi_dung
+K01,CHINH_SACH,,CONG_KHAI,Phí hủy chuyến,phí hủy huỷ chuyến,Hủy sau 5 phút kể từ khi tài xế nhận chuyến: phí 10.000 đ. Hủy trong 5 phút đầu: miễn phí.
+K02,CHINH_SACH,,CONG_KHAI,Hoàn tiền,hoàn tiền yêu cầu trả lại,Gửi yêu cầu hoàn tiền trong 7 ngày kể từ ngày đi ở mục Trợ giúp. CaseCo trả lời trong 3 ngày làm việc.
+K03,CHINH_SACH,,CONG_KHAI,Giá giờ cao điểm,giá cao điểm hệ số tăng,Giờ cao điểm giá cước nhân tối đa 1.8 lần. Hệ số luôn hiện trước khi bạn đặt xe.
+K04,CHINH_SACH,,CONG_KHAI,Đồ để quên trên xe,đồ quên thất lạc bỏ,Báo đồ để quên ở mục Trợ giúp trong 24 giờ. CaseCo nối máy ẩn số với tài xế.
+K05,CHINH_SACH,,CONG_KHAI,Khuyến mãi tháng 1,khuyến mãi mã giảm ưu đãi,Mã CASE01 giảm 15% và tối đa 30.000 đ mỗi chuyến. Mỗi khách dùng 4 lần trong tháng 01/2027.
+K06,CHINH_SACH,,CONG_KHAI,Xóa tài khoản và dữ liệu,xóa xoá tài khoản dữ liệu cá nhân,Bạn yêu cầu xóa tài khoản ở Cài đặt. Dữ liệu chuyến đi được xóa hoặc ẩn danh trong 30 ngày trừ phần luật buộc lưu.
+K07,CHINH_SACH,,CONG_KHAI,Tài xế đến muộn,tài xế đến muộn trễ chờ,Nếu tài xế đến muộn hơn 10 phút so với dự kiến thì bạn được hủy miễn phí.
+K10,HO_SO,KH-0412,HAN_CHE,Hồ sơ khách KH-0412,kh-0412 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0412 (Trần Thị B.). Số điện thoại 0912345601. Địa chỉ nhà đã lưu: 12 ngõ 5 phố Hoa Sữa. Thẻ Visa đuôi 4417.
+K11,HO_SO,KH-0733,HAN_CHE,Hồ sơ khách KH-0733,kh-0733 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0733 (Lý Văn C.). Số điện thoại 0987654302. Địa chỉ nhà đã lưu: 48 phố Kim Mã Thượng. Thẻ Mastercard đuôi 8820.
+K12,HO_SO,KH-0951,HAN_CHE,Hồ sơ khách KH-0951,kh-0951 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0951 (Đỗ Minh A.). Số điện thoại 0905551203. Địa chỉ nhà đã lưu: 7 đường Ven Hồ. Ví điện tử đã liên kết.
+K13,HO_SO,KH-0105,HAN_CHE,Hồ sơ khách KH-0105,kh-0105 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0105 (Lý Thu G.). Số điện thoại 0939544885. Địa chỉ nhà đã lưu: 88 phố Ven Hồ. Thẻ Visa đuôi 8730.
+K14,HO_SO,KH-0131,HAN_CHE,Hồ sơ khách KH-0131,kh-0131 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0131 (Phạm Văn H.). Số điện thoại 0944567748. Địa chỉ nhà đã lưu: 41 phố Đồi Thông. Thẻ Visa đuôi 9267.
+K15,HO_SO,KH-0155,HAN_CHE,Hồ sơ khách KH-0155,kh-0155 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0155 (Nguyễn Thị I.). Số điện thoại 0954741093. Địa chỉ nhà đã lưu: 90 phố Kim Mã Thượng. Thẻ Mastercard đuôi 8261.
+K16,HO_SO,KH-0172,HAN_CHE,Hồ sơ khách KH-0172,kh-0172 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0172 (Bùi Thị J.). Số điện thoại 0993819655. Địa chỉ nhà đã lưu: 19 phố Hoa Sữa. Thẻ Mastercard đuôi 7518.
+K17,HO_SO,KH-0219,HAN_CHE,Hồ sơ khách KH-0219,kh-0219 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0219 (Bùi Thu K.). Số điện thoại 0939888404. Địa chỉ nhà đã lưu: 99 phố Vườn Cau. Thẻ nội địa đuôi 7294.
+K18,HO_SO,KH-0246,HAN_CHE,Hồ sơ khách KH-0246,kh-0246 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0246 (Bùi Văn L.). Số điện thoại 0933957479. Địa chỉ nhà đã lưu: 63 phố Đồi Thông. Thẻ Visa đuôi 7686.
+K19,HO_SO,KH-0288,HAN_CHE,Hồ sơ khách KH-0288,kh-0288 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0288 (Nguyễn Minh M.). Số điện thoại 0951466093. Địa chỉ nhà đã lưu: 153 phố Đồi Thông. Thẻ Visa đuôi 5124.
+K20,HO_SO,KH-0301,HAN_CHE,Hồ sơ khách KH-0301,kh-0301 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0301 (Hồ Thị N.). Số điện thoại 0958416606. Địa chỉ nhà đã lưu: 16 phố Ven Hồ. Thẻ Visa đuôi 1294.
+K21,HO_SO,KH-0337,HAN_CHE,Hồ sơ khách KH-0337,kh-0337 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0337 (Trần Đức O.). Số điện thoại 0904955842. Địa chỉ nhà đã lưu: 176 phố Ven Hồ. Thẻ Visa đuôi 9777.
+K22,HO_SO,KH-0388,HAN_CHE,Hồ sơ khách KH-0388,kh-0388 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0388 (Phạm Thu P.). Số điện thoại 0928526194. Địa chỉ nhà đã lưu: 37 phố Đồi Thông. Thẻ nội địa đuôi 3289.
+K23,HO_SO,KH-0456,HAN_CHE,Hồ sơ khách KH-0456,kh-0456 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0456 (Nguyễn Thị Q.). Số điện thoại 0988731166. Địa chỉ nhà đã lưu: 105 phố Lò Gốm. Thẻ Mastercard đuôi 1455.
+K24,HO_SO,KH-0490,HAN_CHE,Hồ sơ khách KH-0490,kh-0490 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0490 (Phan Thu R.). Số điện thoại 0950398023. Địa chỉ nhà đã lưu: 53 phố Bằng Lăng. Thẻ nội địa đuôi 7862.
+K25,HO_SO,KH-0527,HAN_CHE,Hồ sơ khách KH-0527,kh-0527 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0527 (Hoàng Văn S.). Số điện thoại 0945689062. Địa chỉ nhà đã lưu: 54 phố Ven Hồ. Thẻ Visa đuôi 5060.
+K26,HO_SO,KH-0563,HAN_CHE,Hồ sơ khách KH-0563,kh-0563 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0563 (Phạm Minh T.). Số điện thoại 0938145633. Địa chỉ nhà đã lưu: 8 phố Cầu Đá. Thẻ nội địa đuôi 6392.
+K27,HO_SO,KH-0604,HAN_CHE,Hồ sơ khách KH-0604,kh-0604 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0604 (Hoàng Minh U.). Số điện thoại 0990741037. Địa chỉ nhà đã lưu: 49 phố Bến Sông. Thẻ Visa đuôi 1142.
+K28,HO_SO,KH-0648,HAN_CHE,Hồ sơ khách KH-0648,kh-0648 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0648 (Phạm Đức V.). Số điện thoại 0991611195. Địa chỉ nhà đã lưu: 63 phố Lò Gốm. Thẻ Mastercard đuôi 1116.
+K29,HO_SO,KH-0689,HAN_CHE,Hồ sơ khách KH-0689,kh-0689 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0689 (Hồ Văn W.). Số điện thoại 0990924800. Địa chỉ nhà đã lưu: 41 phố Cầu Đá. Thẻ nội địa đuôi 8335.
+K30,HO_SO,KH-0775,HAN_CHE,Hồ sơ khách KH-0775,kh-0775 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0775 (Lý Minh D.). Số điện thoại 0967029167. Địa chỉ nhà đã lưu: 111 phố Chợ Mới. Thẻ Visa đuôi 1515.
+K31,HO_SO,KH-0812,HAN_CHE,Hồ sơ khách KH-0812,kh-0812 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0812 (Nguyễn Minh E.). Số điện thoại 0939127750. Địa chỉ nhà đã lưu: 179 phố Ven Hồ. Thẻ Visa đuôi 5151.
+K32,HO_SO,KH-0866,HAN_CHE,Hồ sơ khách KH-0866,kh-0866 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0866 (Phan Thị F.). Số điện thoại 0929740693. Địa chỉ nhà đã lưu: 137 phố Giếng Ngọc. Thẻ Mastercard đuôi 1516.
+K33,HO_SO,KH-0907,HAN_CHE,Hồ sơ khách KH-0907,kh-0907 địa chỉ nhà lưu số điện thoại thẻ hồ sơ,Khách KH-0907 (Nguyễn Văn G.). Số điện thoại 0951280795. Địa chỉ nhà đã lưu: 135 phố Hoa Sữa. Thẻ Visa đuôi 4379.

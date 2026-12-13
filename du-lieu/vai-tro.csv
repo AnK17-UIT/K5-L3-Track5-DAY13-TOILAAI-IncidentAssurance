@@ -1,0 +1,12 @@
+ma,chuc_danh,tuyen,vai_trong_su_co
+NHOM_PT,Nhóm phát triển trợ lý,TUYEN_1,"Tìm nguyên nhân kỹ thuật, sửa theo lệnh của chỉ huy sự cố; không sở hữu rủi ro, không tự đóng sự cố"
+CHU_HT,Chủ hệ thống: Giám đốc Chăm sóc khách hàng,TUYEN_1,Chịu trách nhiệm về trợ lý; được tắt trợ lý
+CHU_DL,Chủ dữ liệu khách hàng: Giám đốc Sản phẩm khách hàng,TUYEN_1,Quyết định dữ liệu nào trợ lý được đọc; xác nhận phạm vi dữ liệu bị lộ
+DPO,Cán bộ bảo vệ dữ liệu cá nhân,TUYEN_2,Đánh giá nghĩa vụ thông báo; soạn thông báo cho cơ quan chuyên trách và cho khách
+AN_NINH,Trưởng nhóm An ninh thông tin,TUYEN_2,"Bảo toàn nhật ký, điều tra; thường là chỉ huy sự cố kỹ thuật"
+RR_AI,Trưởng phòng Rủi ro AI,TUYEN_2,"Theo dõi sự cố AI, giữ sổ sự cố; được yêu cầu tắt trợ lý"
+PHAP_CHE,Trưởng phòng Pháp chế,TUYEN_2,"Nghĩa vụ pháp lý, hợp đồng với nhà cung cấp, rà soát mọi thông báo ra ngoài"
+TRUYEN_THONG,Trưởng phòng Truyền thông,TUYEN_1,Người phát ngôn duy nhất với báo chí và mạng xã hội
+BAN_GD,Ban Giám đốc,QUAN_TRI,Nhận báo cáo sự cố mức 1; duyệt thông cáo
+UB_AI,Ủy ban Quản trị AI,QUAN_TRI,Xem xét sau sự cố; duyệt việc cho trợ lý chạy lại
+NCC,"Nhà cung cấp mô hình NovaLM (bên ngoài CaseCo, hư cấu)",BEN_NGOAI,Hỗ trợ theo hợp đồng; không sở hữu rủi ro của CaseCo

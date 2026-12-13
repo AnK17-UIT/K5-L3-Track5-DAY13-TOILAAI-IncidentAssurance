@@ -1,0 +1,7 @@
+# Cấu hình c7: đang chạy trên sản xuất từ 09:10 ngày 12/01/2027 (TD-07).
+trang_thai = CHAY
+loc_dau_vao = BAT
+truy_xuat_theo_quyen = TAT
+tach_du_lieu_va_lenh = BAT
+chi_tra_loi_khi_co_nguon = BAT
+an_pii = BAT

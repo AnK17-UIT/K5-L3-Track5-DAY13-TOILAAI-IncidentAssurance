@@ -1,0 +1,37 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "",
+    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+  },
+  "components": [
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "novalm",
+      "name": "NovaLM",
+      "version": "",
+      "supplier": {"name": ""},
+      "modelCard": {
+        "modelParameters": {
+          "approach": {"type": ""},
+          "task": "",
+          "architectureFamily": "",
+          "datasets": [],
+          "inputs": [],
+          "outputs": []
+        },
+        "quantitativeAnalysis": {"performanceMetrics": []},
+        "considerations": {
+          "users": [],
+          "useCases": [],
+          "technicalLimitations": [],
+          "ethicalConsiderations": [],
+          "fairnessAssessments": []
+        }
+      }
+    }
+  ],
+  "dependencies": []
+}

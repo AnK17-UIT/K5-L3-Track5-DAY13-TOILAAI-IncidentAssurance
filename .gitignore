@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+.env
+
+# Sinh ra bởi scripts/xuat_trace.py, chạy lại được, không nộp
+ket-qua/trace-otlp.json
+docs/lab/trace-data.js

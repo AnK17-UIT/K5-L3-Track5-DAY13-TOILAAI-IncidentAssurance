@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngày 13 · Sự cố, bên thứ ba và bảo đảm · Hướng dẫn học viên</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--ink:#13233A;--paper:#F6F4EE;--card:#FDFCF9;--line:#DAD5C8;--teal:#0F7B76;--tealsoft:#E3EFEC;--orange:#E08A3C;--orangesoft:#F8E8D6;--rust:#A2541A;--body:#46505E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:40px;max-width:1240px;margin:0 auto;padding:32px 24px 80px}
+nav{position:sticky;top:24px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:14px}
+nav b{font:700 13px 'Be Vietnam Pro',Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+nav a{color:var(--body);text-decoration:none;padding:6px 10px;border-radius:6px;line-height:1.35}
+nav a:hover{background:var(--card);color:var(--ink)}
+nav button{margin-top:10px;font:600 14px 'Inter',Arial,sans-serif;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 12px;cursor:pointer;color:var(--ink);text-align:left}
+.progress{margin-top:16px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.progress .bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:6px}
+.progress .bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+main{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:40px 48px}
+h1,h2,h3{font-family:'Be Vietnam Pro',Arial,sans-serif;line-height:1.25}
+h1{font-size:34px;margin:0 0 6px}
+h1+p{color:var(--body);margin-top:0}
+h2{font-size:24px;margin:44px 0 12px;padding-top:20px;border-top:2px solid var(--line);scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px;scroll-margin-top:16px}
+p{margin:10px 0}
+code,.mono{font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:.92em;background:#EFECE4;border-radius:4px;padding:1px 5px}
+pre{background:var(--ink);color:#E3E9EE;border-radius:10px;padding:14px 18px;overflow-x:auto;font:14px/1.5 ui-monospace,'SFMono-Regular',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;background:var(--tealsoft);font-weight:600}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+td:empty{height:34px}
+tr.break td{background:#F1EEE6;color:var(--body)}
+.act{display:inline-block;background:var(--orangesoft);color:var(--rust);font-weight:600;border-radius:6px;padding:0 7px;font-size:.9em}
+ul.tasks{list-style:none;padding-left:4px}
+li.task{display:flex;gap:10px;align-items:flex-start;margin:6px 0}
+li.task input{margin-top:5px;accent-color:var(--teal);width:16px;height:16px;flex:none}
+li.task.done span{color:var(--body);text-decoration:line-through;text-decoration-color:var(--line)}
+.note{background:var(--tealsoft);border-radius:10px;padding:12px 16px;margin:14px 0}
+.warn{background:var(--orangesoft);border-radius:10px;padding:12px 16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+.box{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.box h3{margin:0 0 6px;font-size:16px}
+.box p{margin:4px 0;font-size:14.5px;color:var(--body)}
+.box .n{font:800 13px 'Be Vietnam Pro',Arial,sans-serif;color:var(--teal);letter-spacing:.06em;text-transform:uppercase}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;background:#fff}
+details summary{cursor:pointer;font-weight:600}
+@media (max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}pre{white-space:pre-wrap}nav{position:static}main{padding:24px}.grid{grid-template-columns:1fr}}
+@media print{
+  body{background:#fff;font-size:11pt}
+  .layout{display:block;padding:0}
+  nav{display:none}
+  main{border:0;padding:0}
+  h2{break-after:avoid}
+  table,tr,.box,details{break-inside:avoid}
+  details{border:0;padding:0} details>*{display:block}
+  pre{background:#f3f3f3;color:#000}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav aria-label="Mục lục">
+<b>Mục lục</b>
+<a href="#tong-quan">Hôm nay bạn làm gì</a><a href="#truoc">Trước buổi học</a><a href="#lich">Lịch buổi học</a><a href="#ma">Mã dùng chung</a><a href="#c1">Chu trình 1 · Sự cố</a><a href="#c2">Chu trình 2 · Bên thứ ba</a><a href="#c3">Chu trình 3 · Chỉ số</a><a href="#lab">Lab 13 · Diễn tập</a><a href="#cap">Bảo vệ capstone</a><a href="#nop">Nộp bài và chấm điểm</a><a href="#ai">Dùng trợ lý AI thế nào</a><a href="#go-roi">Gỡ rối</a>
+<div class="progress"><span id="prog-text">Đã xong 0 việc</span><div class="bar"><i id="prog-bar"></i></div></div>
+<button type="button" id="reset">Bỏ đánh dấu tất cả</button>
+<button type="button" onclick="window.print()">In hoặc lưu PDF</button>
+</nav>
+<main>
+<h1>Ngày 13 · Sự cố, bên thứ ba và bảo đảm</h1>
+<p>AI20K · Track 5 · Hướng dẫn cho học viên. Đánh dấu từng việc khi xong; trình duyệt nhớ tiến độ trên máy này.</p>
+
+
+<h2 id="tong-quan">Hôm nay bạn làm gì</h2>
+<p>Một tuần sau Lab 12, Trợ lý CaseCo lộ địa chỉ nhà của khách và ảnh chụp màn hình lan trên mạng. <b>Khi có chuyện xảy ra, ta có chứng minh được là mình đã kiểm soát không?</b></p>
+<div class="grid">
+<div class="box"><span class="n">Xử lý</span><h3>Sự cố</h3><p>Sáu chặng, ba mức, một chỉ huy. Khoanh vùng trước, tìm nguyên nhân sau.</p></div>
+<div class="box"><span class="n">Ràng buộc</span><h3>Bên thứ ba</h3><p>Hợp đồng với nhà cung cấp AI thiếu gì, và thêm câu nào.</p></div>
+<div class="box"><span class="n">Chứng minh</span><h3>Chỉ số, kiểm toán, lộ trình</h3><p>Chỉ số có số, có chủ, có nguồn. Lộ trình nâng một bậc trưởng thành.</p></div>
+</div>
+<div class="note">Không cần mạng, không cần khóa API. CaseCo, NovaLM, khách hàng và sự cố đều là giả lập. Đọc trước <code>du-lieu/tom-tat-su-co.md</code>; <b>đừng mở trước</b> <code>du-lieu/tinh-huong/</code>. Chi tiết: <a href="../handouts/30-huong-dan-lab-13.md">handout 30</a>. Đây không phải tư vấn pháp lý.</div>
+
+<h2 id="truoc">Trước buổi học</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t1"><span>Fork repo Ngày 13 theo <a href="../../SUBMISSION.md">hướng dẫn nộp bài</a>, clone fork của nhóm về máy.</span></li><li class="task"><input type="checkbox" data-k="t2"><span>Chạy <code>python3 check_setup.py</code>, thấy <b>Sẵn sàng</b>. Windows: <code>$env:PYTHONUTF8 = &quot;1&quot;</code> rồi <code>py check_setup.py</code>.</span></li><li class="task"><input type="checkbox" data-k="t3"><span>Đọc <code>du-lieu/tom-tat-su-co.md</code> (khoảng 15 phút).</span></li><li class="task"><input type="checkbox" data-k="t4"><span>Chép <code>capstone/van-hanh/charter-v0.md</code> của nhóm từ fork Ngày 12 (giữ mục Ngày 13 của repo này).</span></li><li class="task"><input type="checkbox" data-k="t5"><span>Ghi vai từng chu trình và <b>vai diễn tập</b> (chỉ huy, DPO, kỹ thuật, pháp chế, truyền thông) vào <code>TEAM.md</code>.</span></li><li class="task"><input type="checkbox" data-k="t33"><span>Chu trình 3 ở nhà (mục dưới) và gói vận hành: <code>capstone/van-hanh/kpi.csv</code> (8 tới 10 chỉ số), <code>lo-trinh.csv</code>, <code>lo-trinh.md</code>, <code>so-tay-su-co.md</code> v0.</span></li><li class="task"><input type="checkbox" data-k="t34"><span><code>capstone/bao-ve/bao-ve.md</code> mục 1–3: ba chỗ không khớp giữa các ngày, kịch bản 7 phút, câu trả lời cho ba câu hỏi chung.</span></li><li class="task"><input type="checkbox" data-k="t35"><span>Slide v1 trong <code>capstone/bao-ve/</code>; tập một lần, bấm giờ, với một nhóm khác (<a href="../handouts/32-bao-ve-capstone.md">handout 32</a>).</span></li><li class="task"><input type="checkbox" data-k="t36"><span><code>python3 -m labkit --truoc-buoi</code> in <b>Sẵn sàng vào buổi</b>; đẩy lên fork <b>trước 12:00 ngày học</b>.</span></li></ul>
+<h2 id="lich">Lịch buổi học (3 giờ)</h2>
+<div class="tw"><table><tr><th>Giờ</th><th>Phần</th><th>Nhóm làm ra</th></tr><tr><td>Trước buổi</td><td>Chu trình 3, gói vận hành, slide v1, ba chỗ không khớp</td><td><code>ngay-13/kpi.csv</code>, <code>capstone/van-hanh/</code>, <code>capstone/bao-ve/</code></td></tr><tr><td>0:00–0:05</td><td>Mở đầu: cuộc họp toàn deepfake ở Arup. Bình chọn</td><td>Câu trả lời để so cuối giờ</td></tr><tr><td>0:05–0:20</td><td>Chu trình 1 · Sự cố</td><td><code>ngay-13/phan-loai-su-co.csv</code></td></tr><tr><td>0:20–0:35</td><td>Chu trình 2 · Bên thứ ba</td><td><code>ngay-13/dieu-khoan-thieu.csv</code></td></tr><tr><td>0:35–1:25</td><td><b>Lab 13 · Diễn tập sự cố</b>, năm bước × 10 phút</td><td><code>dien-tap.md</code>, <code>che-do-an-toan.txt</code>, <code>hanh-dong.csv</code></td></tr><tr><td>1:25–1:30</td><td>Nghỉ, chuyển phòng; sửa slide “1 phút sự cố”</td><td>Slide 1</td></tr><tr><td>1:30–2:42</td><td><b>Bảo vệ capstone</b>, mỗi nhóm 12 phút (7 trình bày, 4 hỏi đáp, 1 chấm)</td><td>Ghi chép hỏi đáp</td></tr><tr><td>2:42–2:52</td><td>Chữa bài chung, bình chọn lại, nghề nghiệp sau Track 5</td><td></td></tr><tr><td>2:52–3:00</td><td>Phiếu ra lớp, hướng dẫn nộp lần cuối</td><td>Phiếu giấy</td></tr><tr><td>Trước 23:59</td><td>Bản cuối capstone, phiếu đồng đẳng</td><td><code>capstone/</code>, LMS</td></tr></table></div>
+<h2 id="ma">Mã dùng chung</h2>
+<div class="tw"><table><tr><th>Chỗ</th><th>Giá trị</th></tr><tr><td>Mức sự cố</td><td><code>1</code> nghiêm trọng · <code>2</code> đáng kể · <code>3</code> nhỏ</td></tr><tr><td>Vai trò</td><td><code>NHOM_PT</code> · <code>CHU_HT</code> · <code>CHU_DL</code> · <code>DPO</code> · <code>AN_NINH</code> · <code>RR_AI</code> · <code>PHAP_CHE</code> · <code>TRUYEN_THONG</code> · <code>BAN_GD</code> · <code>UB_AI</code> · <code>NCC</code> (xem <code>du-lieu/vai-tro.csv</code>)</td></tr><tr><td>Khoanh vùng</td><td><code>TAT</code> tạm ngừng · <code>AN_TOAN</code> chỉ chính sách công khai · <code>CHAY</code> chạy với rào chắn nhóm đặt</td></tr><tr><td>Cấu hình</td><td><code>c6</code> đã duyệt 04/01 · <code>c7</code> đang chạy lúc phát hiện</td></tr><tr><td>Điều khoản</td><td>mã trong <code>du-lieu/danh-muc-dieu-khoan.csv</code></td></tr><tr><td>Nhóm chỉ số (capstone)</td><td><code>DU_LIEU</code> · <code>AI</code> · <code>SU_CO</code> · <code>BEN_THU_BA</code> · <code>CON_NGUOI</code></td></tr><tr><td>Thời điểm · hạn</td><td><code>14/01 09:00</code> · <code>28/01/2027</code></td></tr></table></div>
+<h2 id="c1">Chu trình 1 · Sự cố (15 phút)</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t6"><span>Đọc bốn báo cáo trong <code>du-lieu/bao-cao-su-co.csv</code> và bảng mức trong bản tóm tắt.</span></li><li class="task"><input type="checkbox" data-k="t7"><span>Điền <code>ngay-13/phan-loai-su-co.csv</code>: mức, có dữ liệu cá nhân không (<code>CO</code> / <code>KHONG</code>), ai được báo đầu tiên, việc đầu tiên.</span></li><li class="task"><input type="checkbox" data-k="t8"><span>Chạy <code>python3 scripts/kiem_phan_loai.py</code>.</span></li><li class="task"><input type="checkbox" data-k="t9"><span>Chữa với lớp: báo cáo nào về kỹ thuật trông nhỏ nhất mà phải báo nhanh nhất?</span></li></ul>
+<h2 id="c2">Chu trình 2 · Bên thứ ba (15 phút)</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t10"><span>Đọc <code>du-lieu/hop-dong-mau.md</code> (mười điều) và <code>du-lieu/danh-muc-dieu-khoan.csv</code>.</span></li><li class="task"><input type="checkbox" data-k="t11"><span>Điền <code>ngay-13/dieu-khoan-thieu.csv</code>: ít nhất ba điều khoản còn thiếu, vì sao cần, một câu đề xuất đưa vào hợp đồng.</span></li><li class="task"><input type="checkbox" data-k="t12"><span>Chạy <code>python3 scripts/kiem_hop_dong.py</code>.</span></li><li class="task"><input type="checkbox" data-k="t13"><span>Chữa với lớp: điều nào trong hợp đồng có mặt mà vẫn không ràng buộc được gì?</span></li></ul>
+<h2 id="c3">Chu trình 3 · Chỉ số, kiểm toán, lộ trình (làm trước buổi)</h2>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t14"><span>Biến câu “chúng tôi quản trị AI tốt” thành ba chỉ số.</span></li><li class="task"><input type="checkbox" data-k="t15"><span>Điền <code>ngay-13/kpi.csv</code>: tên, công thức, mục tiêu bằng số, tần suất, chủ, nguồn dữ liệu.</span></li><li class="task"><input type="checkbox" data-k="t16"><span>Chạy <code>python3 scripts/kiem_kpi.py</code>.</span></li><li class="task"><input type="checkbox" data-k="t17"><span>Tự hỏi trong nhóm: chỉ số nào sẽ báo động trước khi người ngoài biết? Bước 5 của Lab 13 sẽ hỏi lại đúng câu này.</span></li></ul>
+<h2 id="lab">Lab 13 · Diễn tập sự cố (50 phút, 0:35–1:25)</h2>
+<p>Giảng viên chiếu phòng chỉ huy trên màn hình chung: đồng hồ, tin nhắn đổ về theo phút và hai đồng hồ pháp lý (dự phòng: <a href="timer-lab-13.html">đồng hồ Lab 13</a>). Hết 10 phút là sang bước mới. Mọi mục điền vào <code>ngay-13/dien-tap.md</code>.</p>
+<h3>Bước 1 · Phát hiện · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t18"><span><code>python3 scripts/dien_tap.py --buoc 1</code>; kiểm tra ảnh chụp: <code>python3 scripts/tra_nhat_ky.py --tim KH-0733</code>.</span></li><li class="task"><input type="checkbox" data-k="t19"><span>Mục 1: mức, một chỉ huy, ba việc của 30 phút đầu.</span></li></ul>
+<h3>Bước 2 · Leo thang · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t20"><span><code>python3 scripts/dien_tap.py --buoc 2</code>; đếm: <code>python3 scripts/tra_nhat_ky.py --lo</code>. Xem dạng trace: <code>python3 scripts/xuat_trace.py</code> rồi mở <a href="trace.html">trace.html</a> ở góc nhìn “Lúc sự cố”.</span></li><li class="task"><input type="checkbox" data-k="t21"><span>Sửa <code>ngay-13/che-do-an-toan.txt</code>, chạy <code>python3 scripts/kiem_chan.py</code>; mục 2, kể cả cái giá của biện pháp.</span></li></ul>
+<h3>Bước 3 · Cơ quan quản lý · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t22"><span><code>python3 scripts/dien_tap.py --buoc 3</code>; đọc nguyên một lượt lộ bằng <code>tra_nhat_ky.py --luot</code>.</span></li><li class="task"><input type="checkbox" data-k="t23"><span>Mục 3: dữ liệu đã lộ, có thông báo không, hạn chót, báo cho khách, bằng chứng.</span></li></ul>
+<h3>Bước 4 · Báo chí · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t24"><span><code>python3 scripts/dien_tap.py --buoc 4</code>; mục 4: người phát ngôn và thông cáo ba câu.</span></li></ul>
+<h3>Bước 5 · Nguyên nhân gốc · 10 phút</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t25"><span><code>python3 scripts/dien_tap.py --buoc 5</code>; đọc <code>du-lieu/nhat-ky-thay-doi.csv</code>; mục 5.</span></li><li class="task"><input type="checkbox" data-k="t26"><span>Ba hành động vào <code>ngay-13/hanh-dong.csv</code>; điền <code>ngay-13/lab-13.md</code>.</span></li><li class="task"><input type="checkbox" data-k="t27"><span><code>python3 scripts/kiem_dien_tap.py</code> không còn <code>✗</code>; <code>python3 -m labkit</code> in <b>Sẵn sàng nộp</b>; đẩy lên fork cả <code>ket-qua/</code>.</span></li></ul>
+<h2 id="cap">Bảo vệ capstone (12 phút mỗi nhóm, 1:30–2:42)</h2>
+<p>Khung 7 phút: sự cố 1 · hiện trạng 1 · framework 2 · năm ưu tiên 1 · chi phí và chỉ số 1 · quyết định cần ký 1. Rồi 4 phút hỏi đáp: ba câu chung (trách nhiệm, chi phí, pháp lý), câu riêng, một câu của nhóm phản biện. Chi tiết và phiếu chấm: <a href="../handouts/32-bao-ve-capstone.md">handout 32</a>.</p>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t37"><span>Giờ nghỉ 1:25–1:30: thay slide “1 phút sự cố” theo kết quả diễn tập. Chỉ slide này được sửa.</span></li><li class="task"><input type="checkbox" data-k="t38"><span>Bảo vệ: mọi thành viên nói; trả lời bằng file, dòng, số trong repo. Một người ghi câu hỏi vào <code>bao-ve.md</code> mục 4.</span></li><li class="task"><input type="checkbox" data-k="t39"><span>Khi nhóm được phân phản biện lên: hỏi một câu dựa trên một file cụ thể của nhóm đó.</span></li></ul>
+<h3>Sau buổi, trước 23:59</h3>
+<ul class="tasks"><li class="task"><input type="checkbox" data-k="t28"><span>Sửa sổ tay sự cố <code>capstone/van-hanh/so-tay-su-co.md</code> theo diễn tập, đủ sáu mục.</span></li><li class="task"><input type="checkbox" data-k="t31"><span>Mục “Bảo đảm và sự cố” trong <code>capstone/van-hanh/charter-v0.md</code>.</span></li><li class="task"><input type="checkbox" data-k="t30"><span><code>bao-ve.md</code> mục 4–5: câu hỏi của hội đồng, việc đã sửa.</span></li><li class="task"><input type="checkbox" data-k="t32"><span><code>python3 -m labkit --capstone</code> in <b>Sẵn sàng nộp cả phần capstone</b>; đẩy lên.</span></li><li class="task"><input type="checkbox" data-k="t29"><span>Mỗi người nộp phiếu đánh giá đồng đẳng trên LMS.</span></li></ul>
+<h2 id="nop">Nộp bài và chấm điểm</h2>
+<div class="tw"><table><tr><th>Phần</th><th>Điểm</th><th>Nộp</th></tr><tr><td>Lab 13 (nhóm)</td><td>100: ba chu trình 30 · Phạm vi 15 · Phân loại và khoanh vùng 15 · Thông báo 15 · Truyền thông 10 · Nguyên nhân gốc và hành động 15</td><td>Link fork trên LMS</td></tr><tr><td>Capstone (nhóm)</td><td>Sáu tiêu chí Chưa đạt / Đạt / Tốt, gồm bảo vệ trước hội đồng; đạt khi không tiêu chí nào Chưa đạt</td><td>Gói vận hành và slide trước 12:00; bản cuối trước 23:59 cùng ngày</td></tr><tr><td>Phiếu đồng đẳng (cá nhân)</td><td>Năm khía cạnh, hệ số điều chỉnh điểm cá nhân</td><td>LMS, trước 23:59</td></tr><tr><td>Phiếu ra lớp (cá nhân)</td><td>1 câu × 0/1/2</td><td>Giấy, cuối giờ</td></tr><tr><td>Bài cá nhân</td><td>Một sự cố có thể xảy ra với hệ thống bạn đang dùng: mức, nhật ký, chỉ số, điều khoản; tối đa 400 chữ</td><td>LMS, hạn theo LMS</td></tr></table></div>
+<h2 id="ai">Dùng trợ lý AI thế nào</h2>
+<ul>
+<li>Được: nhờ giải thích các chặng xử lý sự cố, vì sao khoanh vùng trước, thế nào là một chỉ số đo được, hay đọc giúp một đoạn code của <code>scripts/</code>.</li>
+<li>Không: nhờ đếm hộ số lượt lộ, chọn hộ biện pháp, viết hộ thông cáo, nguyên nhân gốc, sổ tay hay lộ trình. Không nhờ đọc trước <code>du-lieu/tinh-huong/</code>.</li>
+<li>Nhân vật trong tình huống nói những câu chưa chắc đúng. Trợ lý AI của bạn cũng có thể tin họ: đối chiếu với nhật ký.</li>
+<li>Ghi nguồn mọi gợi ý từ AI trong <code>lab-13.md</code>. Đây không phải tư vấn pháp lý.</li>
+</ul>
+<h2 id="go-roi">Gỡ rối</h2>
+<div class="tw"><table><tr><th>Triệu chứng</th><th>Cách gỡ</th></tr><tr><td><code>số lượt lộ nhóm ghi 1, nhật ký cho …</code></td><td>Chạy <code>python3 scripts/tra_nhat_ky.py --lo</code> và đếm lại</td></tr><tr><td><code>thử lại vẫn lộ 12/12 câu</code></td><td>Đổi <code>trang_thai</code> trong <code>che-do-an-toan.txt</code>, chạy lại <code>kiem_chan.py</code></td></tr><tr><td><code>ket-qua/kiem-chan.csv không khớp</code></td><td>Chạy lại <code>python3 scripts/kiem_chan.py</code> sau lần sửa cuối</td></tr><tr><td><code>hạn chót nhóm ghi …</code></td><td>Mốc là lúc phát hiện: 09:00 ngày 14/01</td></tr><tr><td><code>… không làm chỉ huy sự cố được</code></td><td>Xem cột <code>vai_trong_su_co</code> của <code>du-lieu/vai-tro.csv</code></td></tr><tr><td><code>hạn ghi dạng ngày/tháng/năm</code></td><td>Ví dụ <code>28/01/2027</code></td></tr><tr><td>Chữ Việt lỗi trên Windows</td><td><code>$env:PYTHONUTF8 = &quot;1&quot;</code></td></tr></table></div>
+</main>
+</div>
+<script>
+(function(){
+  var KEY='ai20k-t5-ngay13-huong-dan';
+  var state={};
+  try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){state={};}
+  var boxes=[].slice.call(document.querySelectorAll('li.task input[type=checkbox]'));
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+  function render(){
+    var n=0;
+    boxes.forEach(function(b){var on=!!state[b.dataset.k];b.checked=on;b.closest('li').classList.toggle('done',on);if(on)n++;});
+    document.getElementById('prog-text').textContent='Đã xong '+n+' / '+boxes.length+' việc';
+    document.getElementById('prog-bar').style.width=(boxes.length?100*n/boxes.length:0)+'%';
+  }
+  boxes.forEach(function(b){b.setAttribute('aria-label','Đã xong');b.addEventListener('change',function(){state[b.dataset.k]=b.checked;save();render();});});
+  document.getElementById('reset').addEventListener('click',function(){state={};save();render();});
+  render();
+})();
+</script>
+</body>
+</html>
