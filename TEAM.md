@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 13
 
-- **Tên nhóm**
+- **Tên nhóm** TOILAAI
 - **Lớp**
 - **Nhóm đọc chéo gói bảo đảm của chúng tôi**
 
@@ -10,19 +10,21 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | AnK17-UIT | | | Chỉ huy, tổng hợp capstone, slide, bài C |
+| 2 | double-n-021 | | | Kỹ thuật, lộ trình, bài D |
+| 3 | Jay-Gabriel | | | DPO, KPI, bài A |
+| 4 | thbao4545 | | | Pháp chế kiêm truyền thông, sổ tay, bài B và E |
 
 ## Vai trong ba chu trình và Lab 13
 
 Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-13/lab-13.md`).
 
-| Phần | Người gõ | Người đọc | Người chạy |
-|---|---|---|---|
-| Chu trình 1 · Phân loại sự cố | | | |
-| Chu trình 2 · Hợp đồng nhà cung cấp | | | |
-| Chu trình 3 · Ba chỉ số (trước buổi) | | | |
-| Lab 13 | | | |
+| Phần | Người gõ | Người đọc | Người chạy | Kiểm tra chéo |
+|---|---|---|---|---|
+| Chu trình 1 · Phân loại sự cố | Jay-Gabriel | double-n-021 | thbao4545 | AnK17-UIT |
+| Chu trình 2 · Hợp đồng nhà cung cấp | thbao4545 | AnK17-UIT | double-n-021 | Jay-Gabriel |
+| Chu trình 3 · Ba chỉ số (trước buổi) | Jay-Gabriel | thbao4545 | AnK17-UIT | double-n-021 |
+| Lab 13 | AnK17-UIT | Jay-Gabriel | double-n-021 | thbao4545 |
 
 ## Vai trong diễn tập sự cố (Lab 13)
 
@@ -30,11 +32,11 @@ Mỗi người nhận một vai và nói bằng giọng của vai đó trong c�
 
 | Vai | Việc trong diễn tập | Ai |
 |---|---|---|
-| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | |
-| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | |
-| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | |
-| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | |
-| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | |
+| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | AnK17-UIT |
+| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | Jay-Gabriel |
+| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | double-n-021 |
+| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | thbao4545 |
+| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | thbao4545 |
 
 ## Vai trong bảo vệ capstone
 
@@ -42,13 +44,52 @@ Bài trình bày 7 phút. Mỗi người nói ít nhất một phần, và hội
 
 | Phần | Thời lượng | Ai nói |
 |---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 phút | |
-| Hiện trạng và rủi ro của CaseCo | 1 phút | |
-| Framework: vai trò, chính sách, kiểm soát | 2 phút | |
-| Năm ưu tiên | 1 phút | |
-| Chi phí và chỉ số | 1 phút | |
-| Quyết định cần lãnh đạo ký | 1 phút | |
-| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | |
+| Sự cố hôm nay đã dạy gì | 1 phút | AnK17-UIT |
+| Hiện trạng và rủi ro của CaseCo | 1 phút | double-n-021 |
+| Framework: vai trò, chính sách, kiểm soát | 2 phút | thbao4545 |
+| Năm ưu tiên | 1 phút | double-n-021 |
+| Chi phí và chỉ số | 1 phút | Jay-Gabriel |
+| Quyết định cần lãnh đạo ký | 1 phút | AnK17-UIT |
+| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | Jay-Gabriel |
+
+## Kế hoạch làm song song
+
+### Trước 12:00 ngày học · giờ Việt Nam
+
+Cả bốn chạy `git switch main`, `git pull --ff-only origin main`, `python3 check_setup.py` và đọc [tóm tắt](du-lieu/tom-tat-su-co.md). Chỉ mở tình huống theo giờ lớp.
+
+| Người | Bắt đầu ngay | Sau khi An đẩy capstone Ngày 12 |
+|---|---|---|
+| AnK17-UIT | Ghép capstone Ngày 12, giữ mục Ngày 13 trong Charter và thư mục `bao-ve/`. Push riêng lần ghép này và báo nhóm | Tổng hợp 3 điểm không khớp và cách sửa, hoàn tất `capstone/bao-ve/bao-ve.md` mục 1–3, đưa slide hoặc link vào cùng thư mục |
+| double-n-021 | Rà sản phẩm ngày 1–4, phác 5 ưu tiên và chi phí | Viết `lo-trinh.csv` và `lo-trinh.md`, gửi ưu tiên và chi phí cho Jay-Gabriel và An |
+| Jay-Gabriel | Rà ngày 5–8, viết 3 KPI vào `ngay-13/kpi.csv`, An chạy `python3 scripts/kiem_kpi.py` | Viết `kpi.csv` trong gói vận hành gồm 8–10 KPI thuộc ít nhất 4 nhóm, giữ đủ 3 KPI trên |
+| thbao4545 | Rà ngày 9–12, phác quy trình sự cố, hẹn nhóm tập thử | Viết `so-tay-su-co.md` v0, đối chiếu vai trò với Charter |
+
+Các file vận hành nằm trong `capstone/van-hanh/`. Trong lúc An ghép, soạn nháp ngoài repo. Pull bản ghép trước khi sửa capstone. Mỗi người rà gửi An một điểm lệch kèm đường dẫn, cách sửa và nội dung phần mình nói. An ghép slide, cả nhóm tập 7 phút với nhóm khác, hỏi chéo 3 câu mỗi bên. Mục tiêu 11:30 có bản tập, 11:50 An pull, chạy `python3 -m labkit --truoc-buoi` và đẩy bản khóa.
+
+### Tại lớp · tính từ đầu buổi
+
+- 0:05–0:20 Jay-Gabriel ghi `ngay-13/phan-loai-su-co.csv`, thbao4545 chạy `python3 scripts/kiem_phan_loai.py`.
+- 0:20–0:35 thbao4545 ghi `ngay-13/dieu-khoan-thieu.csv`, double-n-021 chạy `python3 scripts/kiem_hop_dong.py`.
+- 0:35–1:25 theo [đồng hồ 5 bước](CHECKPOINTS.md). An chốt và ghi `ngay-13/dien-tap.md`. double-n-021 chạy script, lưu `che-do-an-toan.txt`, `lab-13.md` trong `ngay-13/` và đẩy toàn bộ `ket-qua/` do script sinh. Jay-Gabriel kiểm số liệu, hạn thông báo và đối chiếu KPI. thbao4545 gửi thông cáo cho An, ghi `ngay-13/hanh-dong.csv` ở bước 5. Push từng phần ngay khi xong để An pull và chạy `python3 -m labkit` cuối lab.
+- 1:25–1:30 An chỉ thay slide “1 phút sự cố”. Khi bảo vệ, Jay-Gabriel ghi câu hỏi vào mục 4 rồi push trước khi bàn giao lại file cho An.
+
+### Công nghệ và chốt bài trước 23:59
+
+Theo [handout 33](docs/handouts/33-cong-nghe-bao-dam.md), làm A, B, D, E ngay khi rảnh. Các đường dẫn dưới đây tính từ `cong-nghe/`.
+
+| Người | Bài và file phụ trách | Sau diễn tập |
+|---|---|---|
+| AnK17-UIT | C **chỉ sau bước 5** · T6, T8 · `cau-tan-cong.json`, `kiem_hoi_quy.py` | Sửa capstone theo phản biện, chốt mục 4–5 của `bao-ve.md` |
+| double-n-021 | D · T9–10 · `niem_phong.py`, trao điểm kiểm với nhóm khác, giữ bằng chứng nhận về trong `nhan-chung/` | Tổng hợp kết quả A–E |
+| Jay-Gabriel | A · T1–3 · `quet_pii.py`, `nhan-pii.jsonl`, `thu-ma-kh.json` | Cập nhật mục Ngày 13 trong `charter-v0.md` |
+| thbao4545 | B · T5 · `kho_phien.py` và E · T12 · `kiem_bom.py`, `novalm-mlbom.json` | Sửa sổ tay theo diễn tập |
+
+Gửi số đo, nhận xét, giới hạn và công cụ từng bài cho double-n-021. Chỉ bạn này ghi `ngay-13/cong-nghe.csv` và chạy `python3 -m labkit --cong-nghe`. An kiểm tra bản chung bằng `python3 -m labkit --capstone`. Cả nhóm đối chiếu [danh sách nộp](SUBMISSION.md). Mỗi người tự nộp link fork và phiếu đồng đẳng riêng trên LMS.
+
+### Đồng bộ trên main
+
+Mỗi lần chỉ `git add` đúng file mình làm, commit, chạy `git pull --rebase origin main` rồi `git push origin main`. Nếu có người vừa push, lặp lại pull và push. Không force push. Điền INDIVIDUAL lần lượt theo STT, pull trước khi sửa.
 
 ## INDIVIDUAL
 
