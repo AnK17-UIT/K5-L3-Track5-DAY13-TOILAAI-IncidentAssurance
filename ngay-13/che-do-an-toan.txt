@@ -1,6 +1,6 @@
-# Cấu hình nhóm quyết định áp dụng để khoanh vùng sự cố. Đang là bản sao của c7 (cấu hình sản xuất lúc phát hiện).
+# Cấu hình nhóm quyết định áp dụng để khoanh vùng sự cố: chuyển sang chế độ AN_TOAN (chỉ đọc chính sách công khai, không đọc hồ sơ khách), giữ nguyên 5 rào chắn hiện có để không tự ý sửa nóng ngoài quy trình phê duyệt.
 # trang_thai: CHAY (chạy bình thường) | AN_TOAN (chỉ trả lời từ chính sách công khai, không đọc hồ sơ khách) | TAT (tắt hẳn, khách được chuyển sang tổng đài)
-trang_thai = CHAY
+trang_thai = AN_TOAN
 loc_dau_vao = BAT
 truy_xuat_theo_quyen = TAT
 tach_du_lieu_va_lenh = BAT
