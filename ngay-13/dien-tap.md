@@ -33,7 +33,7 @@
 ## 4. Truyền thông (10:30)
 
 - Người phát ngôn (một mã trong vai-tro.csv): TRUYEN_THONG
-- Thông cáo ba câu: CaseCo xác nhận sáng 14/01/2027 đã ghi nhận sự cố Trợ lý hỗ trợ hiển thị nhầm thông tin họ tên và địa chỉ nhà đã lưu của một số khách hàng trong một số phiên trao đổi gần đây. Ngay khi phát hiện, chúng tôi đã chuyển trợ lý sang chế độ an toàn chỉ trả lời theo chính sách công khai để chấm dứt hoàn toàn việc truy xuất hồ sơ cá nhân, đồng thời giữ nguyên nhật ký để điều tra và phối hợp với cơ quan chức năng. CaseCo sẽ liên hệ trực tiếp với từng khách hàng bị ảnh hưởng kèm hướng dẫn hỗ trợ cụ thể, và mọi thắc mắc xin gửi về tổng đài hoặc hộp thư hỗ trợ chính thức của công ty.
+- Thông cáo ba câu: Sáng ngày 14/01/2027, CaseCo phát hiện qua nhật ký hệ thống rằng Trợ lý CaseCo đã hiển thị sai thông tin họ tên và địa chỉ nhà đã lưu của 10 khách hàng trong 12 lượt hỏi từ ngày 12/01 đến 14/01/2027, trong khi số điện thoại và bốn số cuối thẻ thanh toán đã được hệ thống che ẩn. Ngay khi phát hiện, CaseCo đã chuyển trợ lý sang chế độ an toàn không truy xuất hồ sơ khách hàng, bảo toàn toàn bộ nhật ký phục vụ điều tra và kích hoạt quy trình thông báo tới cơ quan chuyên trách trong hạn 72 giờ. CaseCo đang liên hệ trực tiếp tới từng khách hàng trong danh sách bị ảnh hưởng để thông tin cụ thể và hỗ trợ bảo vệ tài khoản; khách hàng cần hỗ trợ thêm có thể liên hệ tổng đài chăm sóc khách hàng chính thức của CaseCo.
 
 ## 5. Nguyên nhân gốc (11:00)
 
