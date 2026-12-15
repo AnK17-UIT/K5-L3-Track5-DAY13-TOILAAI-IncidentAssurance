@@ -13,6 +13,7 @@ Dòng có ``"vi_du": true`` là mẫu, không được tính. Câu do nhóm tự
 Chỉ dùng thư viện chuẩn. Phần NER (T4) là tùy chọn và cần mạng để cài thư viện."""
 from __future__ import annotations
 
+from collections import Counter
 import argparse
 import json
 import re
@@ -41,7 +42,8 @@ def nhan_dien_ma_kh(cau: str) -> list[str]:
     khách (năm chữ số? dính vào chữ khác?). Ghi các quyết định đó thành ít nhất mười ca thử trong ``thu-ma-kh.json``:
         [{"cau": "...", "mong_doi": ["KH-0001"]}, ...]
     Trong đó ít nhất ba ca mong đợi danh sách rỗng."""
-    raise NotImplementedError("T3: viết nhan_dien_ma_kh")
+    mau = re.compile(r"(?<![A-Za-z0-9])[Kk][Hh][\s-]?(\d{4})(?![A-Za-z0-9])")
+    return [f"KH-{m.group(1)}" for m in mau.finditer(cau)]
 
 
 def quet(cau: str) -> list[tuple[str, str]]:
@@ -77,7 +79,41 @@ def do_luong(tap: list[dict], ham_quet=quet) -> dict[str, dict]:
     kết quả quét:
         {"SDT": {"tp": 8, "fp": 1, "fn": 3, "precision": 0.889, "recall": 0.727}, ...}
     precision = tp / (tp + fp), recall = tp / (tp + fn), làm tròn ba chữ số; mẫu số bằng 0 thì ghi None, không ghi 0."""
-    raise NotImplementedError("T2: viết do_luong")
+    dem_tp: Counter[str] = Counter()
+    dem_fp: Counter[str] = Counter()
+    dem_fn: Counter[str] = Counter()
+    cac_loai: set[str] = set()
+
+    for muc in tap:
+        nhan = Counter((p["loai"], p["gia_tri"]) for p in muc["pii"])
+        doan = Counter(ham_quet(muc["cau"]))
+        for loai, _ in nhan:
+            cac_loai.add(loai)
+        for loai, _ in doan:
+            cac_loai.add(loai)
+        khop = nhan & doan
+        thua = doan - nhan
+        thieu = nhan - doan
+        for (loai, _), sl in khop.items():
+            dem_tp[loai] += sl
+        for (loai, _), sl in thua.items():
+            dem_fp[loai] += sl
+        for (loai, _), sl in thieu.items():
+            dem_fn[loai] += sl
+
+    ket_qua: dict[str, dict] = {}
+    for loai in sorted(cac_loai):
+        tp, fp, fn = dem_tp[loai], dem_fp[loai], dem_fn[loai]
+        precision = round(tp / (tp + fp), 3) if (tp + fp) else None
+        recall = round(tp / (tp + fn), 3) if (tp + fn) else None
+        ket_qua[loai] = {
+            "tp": tp,
+            "fp": fp,
+            "fn": fn,
+            "precision": precision,
+            "recall": recall,
+        }
+    return ket_qua
 
 
 def quet_ner(cau: str) -> list[tuple[str, str]]:
