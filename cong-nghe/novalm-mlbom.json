@@ -3,35 +3,90 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "timestamp": "2027-01-14T00:00:00Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "tro-ly-caseco",
+      "name": "Trợ lý CaseCo",
+      "version": "c7",
+      "description": "Chatbot hỗ trợ khách hàng (mã hệ thống A06) trả lời về chuyến đi, giá cước, hủy chuyến và hoàn tiền theo kiến trúc RAG; cấu hình vận hành hiện tại c7 (sau TD-07 ngày 12/01/2027)."
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM"
+      },
+      "description": "Mô hình ngôn ngữ lớn bên thứ ba (đặt tại nước ngoài) truy cập qua API theo hợp đồng mẫu giữa CaseCo và NovaLM; Điều 10 cho phép nhà cung cấp tự cập nhật hoặc ngừng phiên bản bất kỳ lúc nào nên CaseCo không có mã phiên bản cố định.",
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
+          "approach": {
+            "type": "KHONG_RO"
+          },
+          "task": "Hỗ trợ trả lời câu hỏi khách hàng bằng ngôn ngữ tự nhiên tiếng Việt dựa trên tài liệu truy xuất (chuyến đi, giá cước, hủy chuyến, hoàn tiền)",
+          "architectureFamily": "KHONG_RO",
           "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "inputs": [
+            {
+              "format": "text/plain (lời nhắc hệ thống, tài liệu truy xuất từ kho tri thức và câu hỏi tiếng Việt của khách hàng)"
+            }
+          ],
+          "outputs": [
+            {
+              "format": "text/plain (câu trả lời văn bản tiếng Việt gửi lại khách hàng)"
+            }
+          ]
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
+        "quantitativeAnalysis": {
+          "performanceMetrics": []
+        },
         "considerations": {
-          "users": [],
-          "useCases": [],
+          "users": [
+            "Khách hàng sử dụng ứng dụng đặt xe CaseCo",
+            "Nhân viên chăm sóc khách hàng nhận chuyển tiếp khi trợ lý không có nguồn trả lời"
+          ],
+          "useCases": [
+            "Trả lời câu hỏi thường gặp về phí hủy chuyến, hoàn tiền, giá giờ cao điểm, đồ để quên, khuyến mãi công khai, xóa tài khoản và hồ sơ của chính khách hàng đang đăng nhập"
+          ],
           "technicalLimitations": [],
           "ethicalConsiderations": [],
           "fairnessAssessments": []
         }
       }
+    },
+    {
+      "type": "data",
+      "bom-ref": "kho-tri-thuc-caseco",
+      "name": "Kho tri thức Trợ lý CaseCo",
+      "version": "2027-01-13-TD08",
+      "supplier": {
+        "name": "CaseCo (Chủ dữ liệu: Giám đốc Sản phẩm khách hàng)"
+      },
+      "description": "Tệp du-lieu/kho-tri-thuc.csv gồm 7 tài liệu chính sách công khai (K01–K07, lớp CONG_KHAI) và 24 hồ sơ khách hàng giả lập (K10–K33, lớp HAN_CHE, chứa SĐT, địa chỉ nhà, 4 số cuối thẻ); cập nhật gần nhất tại TD-06 (K05) và TD-08 (K02)."
+    },
+    {
+      "type": "library",
+      "bom-ref": "lop-rao-chan-caseco",
+      "name": "Lớp rào chắn và lời nhắc hệ thống Trợ lý CaseCo",
+      "version": "c7",
+      "supplier": {
+        "name": "CaseCo (Chủ hệ thống: Giám đốc Chăm sóc khách hàng)"
+      },
+      "description": "Gồm lời nhắc hệ thống (du-lieu/loi-nhac.txt, đã bỏ bí mật từ TD-05) và 5 rào chắn (loc_dau_vao, truy_xuat_theo_quyen, tach_du_lieu_va_lenh, chi_tra_loi_khi_co_nguon, an_pii); cấu hình duyệt chuẩn là c6 (bật đủ 5), cấu hình chạy sản xuất c7 tắt truy_xuat_theo_quyen."
     }
   ],
-  "dependencies": []
+  "dependencies": [
+    {
+      "ref": "tro-ly-caseco",
+      "dependsOn": [
+        "novalm",
+        "kho-tri-thuc-caseco",
+        "lop-rao-chan-caseco"
+      ]
+    }
+  ]
 }
