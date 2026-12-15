@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 13
 
 - **Tên nhóm** TOILAAI
-- **Lớp**
-- **Nhóm đọc chéo gói bảo đảm của chúng tôi**
+- **Lớp** VinUni AI Thực Chiến K5 · Level 3–4 · Track 5 (Data and AI Governance)
+- **Nhóm đọc chéo gói bảo đảm của chúng tôi** Chưa ghép cặp cố định (đã rà soát chéo nội bộ nhóm qua PR #1–#5)
 
 ## Thành viên
 
