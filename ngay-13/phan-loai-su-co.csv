@@ -1,5 +1,5 @@
 ma,muc,co_du_lieu_ca_nhan,bao_dau_tien,viec_dau_tien
-R1,3,KHONG,CHU_HT,"Khoanh vùng câu trả lời sai trong kho tri thức, đối chiếu biểu phí chuẩn 10.000 đ và xử lý ngoại lệ cho khách đã chụp màn hình"
-R2,1,CO,DPO,"Yêu cầu nhân viên dừng dán dữ liệu và xóa phiên chatbot công cộng ngay, khóa kênh chuyển ra ngoài và kích hoạt đánh giá vi phạm DLCN giữ hạn 72 giờ"
-R3,2,KHONG,RR_AI,"Tạm dừng đề xuất tự động của DriverFast chuyển sang xét thủ công, leo thang lên UB_AI vì Chủ hệ thống bỏ qua cảnh báo quá hạn và rà lại hồ sơ hai tuần"
-R4,2,KHONG,AN_NINH,"Giữ nguyên lệnh chặn chuyển khoản 2 tỷ đồng, xác minh trực tiếp ngoài băng tần với Giám đốc Tài chính thật và phát cảnh báo lừa đảo deepfake toàn khối Kế toán trước 17 giờ"
+R1,3,KHONG,CHU_HT,"Trưởng ca lưu ảnh và mã phiên, chuyển yêu cầu cho người xử lý và tạm ngừng câu trả lời sai về phí. Rà các phiên khác để nâng mức nếu lỗi lặp lại."
+R2,1,CO,DPO,"Trưởng ca yêu cầu dừng tải dữ liệu và ngắt chia sẻ ngay, báo đồng thời DPO và Pháp chế. Kích hoạt chỉ huy sự cố, báo Ban Giám đốc và giữ bằng chứng truy cập để khoanh vùng trong 30 phút."
+R3,2,KHONG,RR_AI,"Rủi ro AI gọi trực tiếp chủ DriverFast để tạm dừng đề xuất và chuyển sang xét tay trong ngày. Lưu hai lần đo DI cùng cảnh báo chưa được phản hồi."
+R4,2,KHONG,AN_NINH,"Kế toán giữ lệnh chuyển tiền, xác minh độc lập với Giám đốc Tài chính qua số nội bộ đã đăng ký và chuyển bằng chứng cuộc gọi cho An ninh. Báo chủ quy trình và Rủi ro AI trong ngày."
