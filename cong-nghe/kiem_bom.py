@@ -20,10 +20,22 @@ from pathlib import Path
 BOM = Path(__file__).resolve().parent / "novalm-mlbom.json"
 KHONG_RO = "KHONG_RO"
 
-# TODO T12: nhóm tự chọn ít nhất tám đường dẫn và trọng số (số dương, tổng đúng 100). Trường nào quan trọng hơn cho
-# một đơn vị đi thuê mô hình thì nặng hơn; ghi lý do vào ngay-13/cong-nghe.csv. Đường dẫn viết bằng dấu chấm, số là chỉ
-# mục danh sách, ví dụ "components.0.modelCard.modelParameters.task". Được thêm đường dẫn tới trường mới mà nhóm thêm.
-TRONG_SO: dict[str, float] = {}
+# 11 đường dẫn trọng yếu cho bên đi thuê mô hình (10 đường dẫn vào NovaLM + dependencies), tổng trọng số = 100.
+# Ưu tiên trọng số cao (15) cho phiên bản mô hình, tập dữ liệu huấn luyện và chỉ số định lượng vì quyết định trực tiếp
+# khả năng tái hiện kiểm thử, đánh giá bản quyền/thiên lệch và tuân thủ Điều 28 Luật 134/2025/QH15.
+TRONG_SO: dict[str, float] = {
+    "components.0.version": 15,
+    "components.0.modelCard.modelParameters.datasets": 15,
+    "components.0.modelCard.quantitativeAnalysis.performanceMetrics": 15,
+    "components.0.modelCard.considerations.technicalLimitations": 10,
+    "components.0.modelCard.considerations.fairnessAssessments": 10,
+    "components.0.modelCard.considerations.ethicalConsiderations": 10,
+    "components.0.modelCard.modelParameters.architectureFamily": 5,
+    "components.0.supplier.name": 5,
+    "components.0.modelCard.modelParameters.task": 5,
+    "components.0.modelCard.modelParameters.inputs": 5,
+    "dependencies": 5,
+}
 
 
 def lay(bom, duong_dan: str):
@@ -49,9 +61,18 @@ def co_gia_tri(x) -> bool:
 
 
 def diem_day_du(bom: dict, trong_so: dict[str, float] | None = None) -> tuple[float, list[str]]:
-    """TODO T12. Trả về (điểm từ 0 tới 100, danh sách đường dẫn còn thiếu theo thứ tự trọng số giảm dần).
+    """Trả về (điểm từ 0 tới 100, danh sách đường dẫn còn thiếu theo thứ tự trọng số giảm dần).
     Điểm = tổng trọng số của các đường dẫn ``co_gia_tri``, làm tròn một chữ số. ``trong_so`` None thì dùng TRONG_SO."""
-    raise NotImplementedError("T12: viết diem_day_du")
+    bang = TRONG_SO if trong_so is None else trong_so
+    tong = 0.0
+    thieu: list[tuple[float, str]] = []
+    for duong_dan, trong in bang.items():
+        if co_gia_tri(lay(bom, duong_dan)):
+            tong += float(trong)
+        else:
+            thieu.append((float(trong), duong_dan))
+    thieu.sort(key=lambda item: -item[0])
+    return round(tong, 1), [d for _, d in thieu]
 
 
 def main() -> int:

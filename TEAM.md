@@ -99,3 +99,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @thbao4545
+
+- Việc đã làm: Phụ trách Pháp chế kiêm Truyền thông, Sổ tay sự cố (`capstone/van-hanh/so-tay-su-co.md` v0 đủ 6 mục, mốc 30 phút / 72 giờ), Chu trình 2 hợp đồng nhà cung cấp (`ngay-13/dieu-khoan-thieu.csv` với 7 điều khoản thiếu của NovaLM), Bài B (`cong-nghe/kho_phien.py` đạt 2.0/2.0) và Bài E (`cong-nghe/kiem_bom.py` + `cong-nghe/novalm-mlbom.json` đạt 2.0/2.0, độ đầy đủ 20.0/100 phản ánh đúng 7 trường thiếu cần đòi nhà cung cấp), cập nhật dòng B và E trong `ngay-13/cong-nghe.csv`.
+- Điều học được: Hợp đồng nhà cung cấp AI chỉ chia trách nhiệm tài chính giữa hai bên chứ không chuyển nghĩa vụ pháp lý 72 giờ hay trách nhiệm với khách hàng ra khỏi CaseCo; đồng thời kiểm soát kỹ thuật như kho che PII theo phiên (`KhoPhien`) không thể thay thế kiểm soát phân quyền ở lớp truy xuất, và một bản ML-BOM ghi trung thực `KHONG_RO` có giá trị hơn nhiều so với điền cho đẹp vì nó biến điểm mù kỹ thuật thành danh mục điều khoản đàm phán cụ thể.
