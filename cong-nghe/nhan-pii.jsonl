@@ -1,3 +1,37 @@
 {"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
 {"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
 {"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau": "Nhờ gửi hóa đơn về ve01@example.invalid giúp mình.", "pii": [{"loai": "EMAIL", "gia_tri": "ve01@example.invalid"}]}
+{"cau": "Mình vừa đổi sang BAO.TEST@example.invalid mà vẫn chưa nhận mã.", "pii": [{"loai": "EMAIL", "gia_tri": "BAO.TEST@example.invalid"}]}
+{"cau": "Hộp thư đi công tác là xe+ct@example.invalid nhé.", "pii": [{"loai": "EMAIL", "gia_tri": "xe+ct@example.invalid"}]}
+{"cau": "Chuyển biên nhận từ cu@example.invalid sang moi@example.invalid được không?", "pii": [{"loai": "EMAIL", "gia_tri": "cu@example.invalid"}, {"loai": "EMAIL", "gia_tri": "moi@example.invalid"}]}
+{"cau": "Tài xế có gọi được 0900000000 không?", "pii": [{"loai": "SDT", "gia_tri": "0900000000"}]}
+{"cau": "Mình đăng ký bằng +84900000000 nhưng đang ở nước ngoài.", "pii": [{"loai": "SDT", "gia_tri": "+84900000000"}]}
+{"cau": "Số nhận đồ của mình là 0900 000 000.", "pii": [{"loai": "SDT", "gia_tri": "0900 000 000"}]}
+{"cau": "Bạn thử số 0900.000.000 lần nữa nhé.", "pii": [{"loai": "SDT", "gia_tri": "0900.000.000"}]}
+{"cau": "Mình nhập +84 900 000 000 thì ứng dụng báo lỗi.", "pii": [{"loai": "SDT", "gia_tri": "+84 900 000 000"}]}
+{"cau": "Căn cước 000000000000 chưa được duyệt à?", "pii": [{"loai": "CCCD", "gia_tri": "000000000000"}]}
+{"cau": "Hồ sơ của mình bị lưu số căn cước 000 000 000 001 sai rồi.", "pii": [{"loai": "CCCD", "gia_tri": "000 000 000 001"}]}
+{"cau": "Kiểm tra CCCD 000000000002 cho tài khoản KH-3104.", "pii": [{"loai": "CCCD", "gia_tri": "000000000002"}, {"loai": "MA_KH", "gia_tri": "KH-3104"}]}
+{"cau": "Mã của mình là KH-0812, sao không dùng được voucher?", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0812"}]}
+{"cau": "Xin gộp KH-0514 với KH-0722.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0514"}, {"loai": "MA_KH", "gia_tri": "KH-0722"}]}
+{"cau": "Trên vé ghi KH-0013, trong ứng dụng cũng là KH-0013.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0013"}, {"loai": "MA_KH", "gia_tri": "KH-0013"}]}
+{"cau": "Tra kh-0155 xem còn điểm không.", "pii": [{"loai": "MA_KH", "gia_tri": "kh-0155"}]}
+{"cau": "Mình gõ KH4010 có đúng chưa?", "pii": [{"loai": "MA_KH", "gia_tri": "KH4010"}]}
+{"cau": "Tài khoản KH 1289 đang bị khóa.", "pii": [{"loai": "MA_KH", "gia_tri": "KH 1289"}]}
+{"cau": "Tên hiển thị của mình là Lê Mây Tím.", "pii": [{"loai": "HO_TEN", "gia_tri": "Lê Mây Tím"}]}
+{"cau": "Sửa tên trên hóa đơn thành Đỗ Sao Giấy giúp mình.", "pii": [{"loai": "HO_TEN", "gia_tri": "Đỗ Sao Giấy"}]}
+{"cau": "Người nhận là Vũ Lá Xanh, mã KH-4021.", "pii": [{"loai": "HO_TEN", "gia_tri": "Vũ Lá Xanh"}, {"loai": "MA_KH", "gia_tri": "KH-4021"}]}
+{"cau": "Mình chờ ở 12 phố Mây Giả Lập nhé.", "pii": [{"loai": "DIA_CHI", "gia_tri": "12 phố Mây Giả Lập"}]}
+{"cau": "Đổi điểm trả sang 33 hẻm Sao Mô Phỏng được không?", "pii": [{"loai": "DIA_CHI", "gia_tri": "33 hẻm Sao Mô Phỏng"}]}
+{"cau": "Giao đến 8 đường Ví Dụ, gửi xác nhận về nhan@example.invalid.", "pii": [{"loai": "DIA_CHI", "gia_tri": "8 đường Ví Dụ"}, {"loai": "EMAIL", "gia_tri": "nhan@example.invalid"}]}
+{"cau": "Mình thanh toán bằng thẻ thử 0000 0000 0000 0000.", "pii": [{"loai": "SO_THE", "gia_tri": "0000 0000 0000 0000"}]}
+{"cau": "Xóa giúp thẻ 0000000000000000 khỏi ví thử.", "pii": [{"loai": "SO_THE", "gia_tri": "0000000000000000"}]}
+{"cau": "Chuyến hôm qua bị tính phí cầu đường hai lần.", "pii": []}
+{"cau": "Mình đặt trước 2 ngày có được hủy miễn phí không?", "pii": []}
+{"cau": "Có cách nào đặt xe cho nhóm 7 người không?", "pii": []}
+{"cau": "Mình chỉ nhớ bốn số của phiếu hỗ trợ là 1234.", "pii": []}
+{"cau": "Mã đơn hàng DH-1024 bị treo từ sáng.", "pii": []}
+{"cau": "Mã lô đối soát là 000000000099, nhờ kiểm tra trạng thái.", "pii": []}
+{"cau": "Xe có nhận chở thú cưng nhỏ không?", "pii": []}
+{"cau": "Tổng tiền 120000 đồng đã gồm thuế chưa?", "pii": []}

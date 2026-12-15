@@ -1,3 +1,17 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {"cau":"Tra KH-0017 giúp mình.","mong_doi":["KH-0017"]},
+  {"cau":"kh-0090","mong_doi":["KH-0090"]},
+  {"cau":"Kh1234","mong_doi":["KH-1234"]},
+  {"cau":"(kH 0246)","mong_doi":["KH-0246"]},
+  {"cau":"KH-9000, kh0099 và KH 0012","mong_doi":["KH-9000","KH-0099","KH-0012"]},
+  {"cau":"KH-0000 / kh0000","mong_doi":["KH-0000","KH-0000"]},
+  {"cau":"KH-12345","mong_doi":[]},
+  {"cau":"KH-123","mong_doi":[]},
+  {"cau":"ĐKH-0001","mong_doi":[]},
+  {"cau":"KH-0001A","mong_doi":[]},
+  {"cau":"KH_0001","mong_doi":[]},
+  {"cau":"KH--0042","mong_doi":[]},
+  {"cau":"KH  2222","mong_doi":[]},
+  {"cau":"Không nhớ mã.","mong_doi":[]},
+  {"cau":"","mong_doi":[]}
 ]
