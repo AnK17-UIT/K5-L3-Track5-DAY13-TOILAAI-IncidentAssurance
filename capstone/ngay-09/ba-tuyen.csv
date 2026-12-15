@@ -1,0 +1,8 @@
+ma,vai,tuyen,bao_cao_cho,ly_do
+V1,Nhóm Khoa học dữ liệu,TUYEN_1,CTO,"Xây và huấn luyện mô hình trực tiếp phục vụ nghiệp vụ nên thuộc tuyến 1; báo cáo cho CTO là lãnh đạo khối công nghệ."
+V2,Giám đốc Vận hành tài xế,TUYEN_1,COO,"Là chủ hệ thống SafeScore trực tiếp dùng kết quả để thưởng và kỷ luật tài xế nên sở hữu rủi ro ở tuyến 1; báo cáo cho COO."
+V3,Nhóm Kiểm định mô hình,TUYEN_2,CRO,"Kiểm định độc lập và thách thức mô hình của tuyến 1 trước khi phê duyệt nên thuộc tuyến 2; báo cáo cho CRO để độc lập hoàn toàn với CTO và nhóm xây mô hình."
+V4,Phòng Rủi ro AI,TUYEN_2,CRO,"Soạn chính sách AI, vận hành sổ đăng ký AI và thách thức đánh giá rủi ro của tuyến 1 nên thuộc tuyến 2; báo cáo cho CRO."
+V5,Cán bộ bảo vệ dữ liệu cá nhân (DPO),TUYEN_2,GC,"Giám sát tuân thủ bảo vệ dữ liệu cá nhân, duyệt DPIA và tư vấn quyền chủ thể dữ liệu nên thuộc tuyến 2; báo cáo cho GC theo sơ đồ tổ chức."
+V6,Kiểm toán nội bộ,TUYEN_3,UB_KT,"Đánh giá độc lập cả tuyến 1 và tuyến 2 nên thuộc tuyến 3; báo cáo trực tiếp lên Ủy ban Kiểm toán thuộc HĐQT để giữ độc lập với ban điều hành."
+V7,Ủy ban Kiểm toán thuộc HĐQT,QUAN_TRI,HDQT,"Thuộc cơ quan quản trị, nhận báo cáo từ kiểm toán nội bộ và giám sát cuối cùng hệ thống kiểm soát rủi ro; báo cáo lên HĐQT."

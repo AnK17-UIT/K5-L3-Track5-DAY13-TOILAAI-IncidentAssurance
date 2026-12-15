@@ -1,0 +1,21 @@
+bang,cot,lop,dlcn,can_cu,owner
+hanh_khach,ho_ten,MAT,co_ban,Khoản 1 Điều 3 NĐ 356/2025/NĐ-CP: họ tên gắn với hồ sơ hành khách.,Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,so_dien_thoai,MAT,co_ban,Khoản 7 Điều 3 NĐ 356/2025/NĐ-CP: số điện thoại đăng ký của hành khách.,Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,email,MAT,co_ban,Khoản 11 Điều 3 NĐ 356/2025/NĐ-CP: email nhận hóa đơn gắn với hồ sơ hành khách. Rà khoản 10 nếu kiêm tài khoản đăng nhập.,Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,ngay_sinh,MAT,co_ban,Khoản 2 Điều 3 NĐ 356/2025/NĐ-CP: ngày sinh khai khi đăng ký.,Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,dong_y_tiep_thi,MAT,co_ban,Khoản 11 Điều 3 NĐ 356/2025/NĐ-CP: trạng thái đồng ý gắn với từng khách.,Trưởng bộ phận Chăm sóc khách hàng
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,Điểm h khoản 1 Điều 4 NĐ 356/2025/NĐ-CP: GPS điểm đón gắn với chuyến của hành khách.,Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,co_ban,Khoản 11 Điều 3 NĐ 356/2025/NĐ-CP áp dụng cho danh sách mã chuyến gắn với khách theo mô tả hiện có. Chờ Pháp chế xác nhận phạm vi điểm h khoản 1 Điều 4 nếu chế độ xem qua mã chuyến có kèm vị trí GPS của hành khách. Phiên bản phân loại này áp dụng cho cột mã chuyến.,Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,MAT,co_ban,Khoản 11 Điều 3 NĐ 356/2025/NĐ-CP: giá cước từng chuyến liên kết được với hành khách.,Trưởng khối Vận hành
+thanh_toan,so_the_token,HAN_CHE,nhay_cam,Chờ Pháp chế xác nhận. Tạm xử lý như dữ liệu nhạy cảm khi đối chiếu điểm k khoản 1 Điều 4 NĐ 356/2025/NĐ-CP. CaseCo hoặc cổng thanh toán có thể quy đổi token thành số thẻ hoặc liên kết token với khách hay hồ sơ thẻ không? Với khả năng liên kết thực tế thì điểm k có áp dụng cho token CaseCo lưu không? Đối chiếu tiêu chí khử nhận dạng tại khoản 11 Điều 2 Luật 91/2025/QH15.,Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,HAN_CHE,nhay_cam,Chờ Pháp chế xác nhận. Tạm xử lý như dữ liệu nhạy cảm. Khi bốn số cuối được lưu cùng hồ sơ giao dịch của một khách thì trường này có thuộc thông tin thẻ ngân hàng theo điểm k khoản 1 Điều 4 NĐ 356/2025/NĐ-CP hay thuộc khoản 11 Điều 3 nếu nằm ngoài Điều 4?,Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,Khoản 7 Điều 3 NĐ 356/2025/NĐ-CP: số định danh cá nhân. Hạn chế vì có thể liên kết hồ sơ tài xế.,Trưởng nhóm Quản lý tài xế
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,Điểm i khoản 1 Điều 4 NĐ 356/2025/NĐ-CP: ảnh hai mặt thẻ căn cước.,Trưởng nhóm Quản lý tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,Chờ Pháp chế xác nhận. Tạm xử lý như dữ liệu nhạy cảm. Hệ thống chỉ lưu ảnh chân dung hay sử dụng đặc điểm khuôn mặt để xác định tài xế khi đăng nhập? Đối chiếu khoản 6 Điều 3 cho ảnh thông thường và điểm đ khoản 1 Điều 4 NĐ 356/2025/NĐ-CP cho dữ liệu sinh trắc học theo khoản 2 Điều 31 Luật 91/2025/QH15. Xác định điều khoản áp dụng cho ảnh nguồn và mẫu sinh trắc nếu có.,Trưởng nhóm Quản lý tài xế
+tai_xe,bien_so_xe,MAT,co_ban,Khoản 7 Điều 3 NĐ 356/2025/NĐ-CP: biển số xe trong hồ sơ tài xế.,Trưởng nhóm Quản lý tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,Chờ Pháp chế xác nhận. Tạm xử lý như dữ liệu nhạy cảm. Với CaseCo là bên chi trả thu nhập thì số tài khoản thụ hưởng gắn với tài xế thuộc điểm k hoặc điểm m khoản 1 Điều 4 NĐ 356/2025/NĐ-CP theo quy định cụ thể nào? Nếu nằm ngoài Điều 4 thì đối chiếu khoản 11 Điều 3.,Trưởng nhóm Quản lý tài xế
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,Điểm d khoản 1 Điều 4 NĐ 356/2025/NĐ-CP: thông tin tình trạng sức khỏe do tài xế tự khai.,Trưởng nhóm Quản lý tài xế
+tai_xe,diem_danh_gia,MAT,co_ban,Khoản 11 Điều 3 NĐ 356/2025/NĐ-CP: điểm đánh giá gắn với hồ sơ tài xế.,Trưởng nhóm Quản lý tài xế
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,Chat tự do có thể chứa đời sống riêng tư hoặc sức khỏe thuộc điểm c hoặc d khoản 1 Điều 4 NĐ 356/2025/NĐ-CP. Bảo vệ cả cột theo rủi ro này.,Trưởng bộ phận Chăm sóc khách hàng
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,Giả định số liệu gộp theo tuần và kênh không cho phép xác định cá nhân kể cả khi kết hợp nguồn khác. Đối chiếu khoản 1 Điều 2 Luật 91/2025/QH15.,Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Biểu giá đã công bố và áp dụng chung.,Trưởng khối Vận hành

@@ -1,0 +1,17 @@
+vai_tro,lop,quyen,dieu_kien,muc_dich_duoc_phep
+tong_dai_vien,CONG_KHAI,DAY_DU,,
+tong_dai_vien,NOI_BO,KHONG,,
+tong_dai_vien,MAT,DAY_DU,co_ticket;trong_ca,goi_lai_khach
+tong_dai_vien,HAN_CHE,CHE,co_ticket;trong_ca,tra_cuu_khieu_nai
+nha_khoa_hoc_du_lieu,CONG_KHAI,DAY_DU,,
+nha_khoa_hoc_du_lieu,NOI_BO,TONG_HOP,trong_ca,phan_tich_kenh
+nha_khoa_hoc_du_lieu,MAT,TONG_HOP,trong_ca,huan_luyen_mo_hinh_gia
+nha_khoa_hoc_du_lieu,HAN_CHE,KHONG,,
+marketing,CONG_KHAI,DAY_DU,,
+marketing,NOI_BO,KHONG,,
+marketing,MAT,DAY_DU,trong_ca,gui_khuyen_mai
+marketing,HAN_CHE,KHONG,,
+van_hanh_tai_xe,CONG_KHAI,DAY_DU,,
+van_hanh_tai_xe,NOI_BO,KHONG,,
+van_hanh_tai_xe,MAT,KHONG,,
+van_hanh_tai_xe,HAN_CHE,DAY_DU,co_ticket;trong_ca,duyet_ho_so_tai_xe

@@ -95,9 +95,9 @@ Mỗi lần chỉ `git add` đúng file mình làm, commit, chạy `git pull --r
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @AnK17-UIT
 
-- Việc đã làm:
+- Việc đã làm: Phân công nhóm, tích hợp [bằng chứng quản trị](capstone/README.md) từ Ngày 1–6 và 9 vào capstone, kiểm tra KPI và chạy lại bài C trên c6, c7 và AN_TOAN. Đối chiếu kết quả với dòng C trong `ngay-13/cong-nghe.csv` và kiểm tra cả bốn mốc bằng labkit.
 - Điều học được:
 
 ### @thbao4545

@@ -1,0 +1,15 @@
+ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng,cach_ly,2,Trưởng khối Vận hành,8,"Steward dữ liệu chuyến đi, Nhóm Phân tích kinh doanh"
+DQ-R02,chuyen_di.gia_cuoc_vnd,Chính xác,0 dòng,cach_ly,2,Trưởng khối Vận hành,8,"Steward dữ liệu chuyến đi, Trưởng khối Tài chính"
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,0 dòng,chan,1,Trưởng khối Vận hành,2,"Steward dữ liệu chuyến đi, Giám đốc Kinh doanh, Nhóm Khoa học dữ liệu"
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 dòng,canh_bao,3,Trưởng khối Vận hành,24,Steward dữ liệu chuyến đi
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 dòng,cach_ly,2,Trưởng khối Vận hành,8,"Steward dữ liệu chuyến đi, Nhóm Khoa học dữ liệu"
+DQ-R06,chuyen_di.tai_xe_id,Hợp lệ,0 dòng,cach_ly,2,Trưởng khối Vận hành,8,"Trưởng nhóm Quản lý tài xế, Steward dữ liệu tài xế, Nhóm Khoa học dữ liệu"
+DQ-R07,chuyen_di.kenh,Hợp lệ,0 dòng,cach_ly,2,Trưởng khối Vận hành,8,"Trưởng Marketing, Nhóm Phân tích kinh doanh"
+DQ-R08,thanh_toan.don_vi,Hợp lệ,0 dòng,chan,1,Trưởng khối Tài chính,2,"Chủ tịch Hội đồng dữ liệu, Giám đốc Kinh doanh, Steward dữ liệu doanh thu"
+DQ-R09,thanh_toan.so_tien,Hợp lệ,0 dòng,chan,1,Trưởng khối Tài chính,2,"Steward dữ liệu doanh thu, Giám đốc Kinh doanh"
+DQ-R10,thanh_toan.so_tien,Nhất quán,0 dòng,cach_ly,2,Trưởng khối Tài chính,8,"Steward dữ liệu doanh thu, Trưởng khối Vận hành, Kế toán"
+DQ-R11,chuyen_di.chuyen_id,Duy nhất,0 dòng,cach_ly,2,Trưởng khối Vận hành,8,"Steward dữ liệu chuyến đi, Nhóm Phân tích kinh doanh"
+DQ-R12,chuyen_di.ghi_nhan_luc,Kịp thời,0 dòng,canh_bao,3,Trưởng khối Vận hành,24,"Steward dữ liệu chuyến đi, Trưởng Data Engineering"
+DQ-R13,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng,chan,1,Trưởng khối Vận hành,2,"Steward dữ liệu chuyến đi, Trưởng khối Tài chính"
+DQ-R14,chuyen_di.ket_thuc_luc,Nhất quán,0 dòng,canh_bao,3,Trưởng khối Vận hành,24,"Steward dữ liệu chuyến đi, Nhóm Khoa học dữ liệu"
