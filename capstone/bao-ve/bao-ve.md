@@ -1,49 +1,49 @@
-# Bảo vệ capstone · nhóm …
+# Bảo vệ capstone · nhóm TOILAAI
 
 > Mục 1–3 nộp **trước 12:00 ngày học** (`python3 -m labkit --truoc-buoi`). Mục 4–5 nộp **trước 23:59** (`python3 -m labkit --capstone`).
-> Thay mọi “…”. Hướng dẫn: `docs/handouts/32-bao-ve-capstone.md`.
+> Hướng dẫn: `docs/handouts/32-bao-ve-capstone.md`. Bản đã cập nhật đầy đủ số liệu thực chạy từ diễn tập Lab 13 và gói Công nghệ bảo đảm (`10/10` tự chấm).
 
 ## 1. Ba chỗ không khớp giữa các ngày, và cách đã sửa
 
 | # | Chỗ không khớp (file và ngày) | Đã sửa thế nào, ở file nào |
 |---:|---|---|
-| 1 | … | … |
-| 2 | … | … |
-| 3 | … | … |
+| 1 | Chủ hệ thống `A05` (Phát hiện cuốc xe gian lận) và tên chức danh Tuyến 1 mâu thuẫn giữa Ngày 7–8 và Ngày 9/Nguyên tắc 3 tuyến: trong `capstone/khung-ai/danh-muc-ai.csv` (dòng 6, Ngày 7) và `capstone/khung-ai/xep-loai-rui-ro.csv` (dòng 4, Ngày 8) ghi chủ hệ thống `A05` là `Trưởng phòng Quản lý rủi ro` (Tuyến 2), trái với `capstone/khung-ai/so-dang-ky-ai.csv` (dòng 4, Ngày 9) ghi `Giám đốc Vận hành` (Tuyến 1) và Mục 3 `capstone/khung-ai/chinh-sach-ai.md` cấm Tuyến 2 tự sở hữu rủi ro Tuyến 1; đồng thời `charter-v0.md` dòng 15 (Ngày 3–6) gọi chủ miền tài xế/CSKH là `Trưởng nhóm Quản lý tài xế`/`Trưởng bộ phận Chăm sóc khách hàng` trong khi Ngày 7–12 gọi là `Giám đốc Vận hành tài xế`/`Giám đốc Chăm sóc khách hàng`. | Đổi chủ hệ thống `A05` về thống nhất `Giám đốc Vận hành` (Tuyến 1) tại `capstone/khung-ai/danh-muc-ai.csv` (dòng 6) và `capstone/khung-ai/xep-loai-rui-ro.csv` (dòng 4) để khớp `so-dang-ky-ai.csv`; bổ sung quy ước ánh xạ tên chức danh chuẩn ở mục `Vai trò` (dòng 15) và `Bảo đảm và sự cố` trong `capstone/van-hanh/charter-v0.md`. |
+| 2 | Thẩm quyền ký hồ sơ phân loại AI & báo cáo Cổng một cửa không tồn tại trong mô hình Ba tuyến: `capstone/van-hanh/charter-v0.md` mục `Tuân thủ pháp luật về AI` (dòng 89–90, Ngày 8) quy định `Giám đốc Tuân thủ ký` hồ sơ phân loại và hồ sơ thông báo qua Cổng một cửa, trong khi mục `Bộ máy quản trị AI` (dòng 95–100, Ngày 9), `capstone/khung-ai/chinh-sach-ai.md` và `du-lieu/vai-tro.csv` hoàn toàn không có chức danh `Giám đốc Tuân thủ` (chỉ có `Giám đốc Pháp chế (GC)`, `Trưởng phòng Pháp chế (PHAP_CHE)`, `DPO` và `Giám đốc Rủi ro (CRO)` / `UB_AI`). | Cập nhật `capstone/van-hanh/charter-v0.md` (dòng 89–90): tách rõ `Giám đốc Pháp chế (GC)` ký xác nhận tuân thủ pháp lý và hồ sơ nộp Cổng một cửa, phối hợp `DPO` (nếu có dữ liệu cá nhân) và `CRO`/`UB_AI` đối với hệ thống `CAP_3` (`RR_AI` với `CAP_2`), khớp hoàn toàn với sơ đồ Ba tuyến Ngày 9 và `capstone/van-hanh/so-tay-su-co.md`. |
+| 3 | Mốc thời gian khoanh vùng sự cố mâu thuẫn qua nhiều ngày: `charter-v0.md` dòng 44 (Ngày 4) đặt khoanh vùng sự cố dữ liệu Mức 1 là `2 giờ`; dòng 83 (Ngày 7 `Y4`) đặt phản hồi sự cố `4 giờ`; dòng 136 (Ngày 11) đặt dừng/khôi phục mô hình `24 giờ` (rút còn `4 giờ` khi sửa ngưỡng trái phép); `chinh-sach-genai.md` dòng 45 và `charter-v0.md` dòng 146 (Ngày 12) đặt tắt Trợ lý mức `CAO` trong `15 phút`; còn chuẩn sự cố Ngày 13 (`so-tay-su-co.md`) quy định Mức 1 khoanh vùng `<= 30 phút`, Mức 2 `<= 4 giờ`, báo cơ quan chuyên trách `<= 72 giờ`. | Hợp nhất một thang phân tầng SLA trong `capstone/van-hanh/so-tay-su-co.md` (v1), `capstone/khung-ai/chinh-sach-genai.md` (dòng 45) và `capstone/van-hanh/charter-v0.md` (dòng 146 & mục `Bảo đảm và sự cố`): trần khoanh vùng sự cố AI/DLCN Mức 1 toàn công ty là `<= 30 phút` (mục tiêu kill-switch GenAI mức `CAO` giữ chặt hơn `<= 15 phút` trong trần `30 phút`), Mức 2 tối đa `4 giờ`, báo cáo cơ quan chuyên trách chậm nhất `72 giờ`. |
 
 ## 2. Kịch bản 7 phút
 
 | Phần | Phút | Ai nói | Một câu chính |
 |---|---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 | … | … |
-| Hiện trạng và rủi ro của CaseCo | 1 | … | … |
-| Framework: vai trò, chính sách, kiểm soát | 2 | … | … |
-| Năm ưu tiên | 1 | … | … |
-| Chi phí và chỉ số | 1 | … | … |
-| Quyết định cần lãnh đạo ký | 1 | … | … |
+| Sự cố hôm nay đã dạy gì | 1 | `AnK17-UIT` | Nhật ký thật (`ket-qua/luot-lo.csv`) chứng minh vụ rò rỉ 14/01/2027 không phải "một trường hợp" như báo miệng mà là **12 lượt lộ trên 10 khách hàng** kéo dài **42,5 giờ** từ `L0207` (`12/01 14:32`) do `NHOM_PT` tự ý tắt `truy_xuat_theo_quyen` trong thay đổi `TD-07` thiếu duyệt, nhưng chuyển `AN_TOAN` đã chặn sạch **0/12** lượt lộ mà vẫn giữ **3/4** câu hỏi thật và giữ hạn `72 giờ` (`17/01 09:00`). |
+| Hiện trạng và rủi ro của CaseCo | 1 | `double-n-021` | CaseCo đang vận hành 7 hệ thống AI trong sổ đăng ký (`A01–A11`, gồm 4 `CAP_3` là `A05, A08, A10, A11`, 2 `CAP_2` là `A03, A06`, 1 `CAP_1` là `A01`) ở mức trưởng thành 2/5, với ba lỗ hổng lớn nhất là 3/4 hệ thống `CAP_3` chưa kiểm định độc lập, hợp đồng `NovaLM` thiếu 7/7 điều khoản (ML-BOM mới đạt `20/100`) và cổng thay đổi G4 từng cho phép đẩy `TD-07` lên sản xuất. |
+| Framework: vai trò, chính sách, kiểm soát | 2 | `thbao4545` | Khung quản trị CaseCo nối liền dữ liệu (Ngày 2–6) với AI (Ngày 7–13) theo nguyên tắc mỗi quyết định có đúng một chữ `A` nghiệp vụ (không đẩy rủi ro cho IT/DE/NCC), áp dụng Ba tuyến độc lập, bốn lớp dữ liệu (`CONG_KHAI`–`HAN_CHE`), cổng G1–G5, rào chắn truy xuất `truy_xuat_theo_quyen`, kho che `KhoPhien`, niêm phong log RFC 9162 và Sổ tay sự cố v1 `30 phút / 72 giờ`. |
+| Năm ưu tiên | 1 | `double-n-021` | Trong 12 tháng tới (`Q1–Q4/2027`), CaseCo dồn nguồn lực vào năm ưu tiên gắn lộ trình: khóa sổ tay sự cố & ký phụ lục 7 điều khoản NovaLM (`Q1`), hoàn tất kiểm định độc lập `A08/A05/A11` (`Q1–Q3`), hoàn tất hồ sơ chuyển dữ liệu nước ngoài A05 & minh bạch AI (`Q2`), khóa cổng G4 kèm bộ hồi quy tấn công (`>= 12` đòn) & niêm phong Merkle (`Q3`), và đào tạo CSKH + kiểm toán Tuyến 3 (`Q4`) lên mức 3/5. |
+| Chi phí và chỉ số | 1 | `Jay-Gabriel` | Chi phí năm đầu ước tính giả định khoảng `740–780 triệu VND` cùng ~`3,5 FTE` nhân sự nội bộ (chưa phải ngân sách đã duyệt), đo hiệu quả định kỳ qua **10 KPI vận hành** phủ đủ 5 nhóm (`capstone/van-hanh/kpi.csv`) gắn đích danh chủ sở hữu nghiệp vụ/Tuyến 2 và ngưỡng leo thang. |
+| Quyết định cần lãnh đạo ký | 1 | `AnK17-UIT` | Đề xuất Tổng giám đốc và Chủ tịch HĐQT ký duyệt ban hành Sổ tay sự cố v1 & khóa quyền đẩy cấu hình production ngoài cổng G4, giao Pháp chế đàm phán phụ lục 7 điều khoản NovaLM trước 31/03/2027 và thông qua chủ trương quỹ ước tính 740–780 triệu VND cho lộ trình năm đầu. |
 
 ## 3. Slide và quyết định cần ký
 
-- Slide (file trong `capstone/bao-ve/` hoặc link xem được không cần đăng nhập): …
-- Quyết định nhóm xin lãnh đạo CaseCo ký hôm nay (một câu, có người ký, có hạn): …
+- Slide (file trong `capstone/bao-ve/` hoặc link xem được không cần đăng nhập): `capstone/bao-ve/slide-bao-ve.html` (bộ 8 slide HTML tự chứa mở trực tiếp bằng trình duyệt, không cần đăng nhập; đã cập nhật đủ số liệu thật Lab 13 và Công nghệ `10/10`).
+- Quyết định nhóm xin lãnh đạo CaseCo ký hôm nay (một câu, có người ký, có hạn): **Tổng giám đốc và Chủ tịch Hội đồng quản trị phê duyệt ban hành chính thức `capstone/van-hanh/so-tay-su-co.md` v1 (cấm sửa nóng cấu hình sản xuất ngoài cổng G4 và trao quyền khóa `AN_TOAN`/`TAT` trong 30 phút cho `CHU_HT`/`RR_AI`), ủy quyền Giám đốc Pháp chế đàm phán phụ lục 7 điều khoản với NovaLM trước ngày `31/03/2027`, và thông qua chủ trương bố trí ngân sách năm đầu ước tính `740–780 triệu VND` từ Quỹ Tuân thủ & Vận hành trọng yếu trước ngày `28/02/2027`.**
 - Câu trả lời đã chuẩn bị cho ba câu hỏi chung:
-  - Ai chịu trách nhiệm khi trợ lý làm lộ dữ liệu lần nữa: …
-  - Năm đầu tốn bao nhiêu, lấy từ ngân sách nào: …
-  - Luật nào bắt buộc CaseCo làm việc ưu tiên số 1, và nhóm đã kiểm ở nguồn nào: …
+  - Ai chịu trách nhiệm khi trợ lý làm lộ dữ liệu lần nữa: **Giám đốc Chăm sóc khách hàng (`CHU_HT`)** là chủ hệ thống Trợ lý CaseCo (`A06`) và Chỉ huy sự cố chịu trách nhiệm giải trình cuối cùng (`capstone/khung-ai/so-dang-ky-ai.csv` dòng 5, `capstone/khung-ai/chinh-sach-genai.md` dòng 9, `capstone/van-hanh/so-tay-su-co.md` Mục 2) — không đẩy sang `NHOM_PT`, DE hay NovaLM; phối hợp cùng **Giám đốc Sản phẩm khách hàng (`CHU_DL`)** về dữ liệu kho truy xuất và **`DPO`** về hạn `72 giờ`. Ba lớp kiểm soát đáng lẽ phải ngăn chặn là: (1) rào chắn cứng **`truy_xuat_theo_quyen`** ở lớp truy xuất (`chinh-sach-genai.md` dòng 28); (2) **cổng G4 trên CI/CD** kèm bộ kiểm thử hồi quy `cong-nghe/kiem_hoi_quy.py` (`4/4` câu `lo_du_lieu_khach_khac` bật cờ `hoi_quy` từ `c6 -> c7`); và (3) **giám sát nhật ký lệch mã khách/mã băm cấu hình** trong `ngay-13/hanh-dong.csv` (`HD-01`–`HD-03`).
+  - Năm đầu tốn bao nhiêu, lấy từ ngân sách nào: Theo `capstone/van-hanh/lo-trinh.csv` và `capstone/van-hanh/lo-trinh.md`, tổng chi phí năm đầu là **ước tính giả định nội bộ `740–780 triệu VND`** cùng **~`3,5 FTE`** nhân sự nội bộ trải đều 4 quý (`Q1–Q2` pháp lý & chuyển dữ liệu `140–180 triệu`, `Q2–Q3` sandbox kiểm định `CAP_3` & CI/CD cổng G4/niêm phong `~370 triệu`, `Q4` đào tạo diễn tập & hỗ trợ kiểm toán Tuyến 3 `~230 triệu`; ghi rõ **chưa có ngân sách được phê duyệt trước**). Đề xuất cấp từ **Quỹ Tuân thủ & Vận hành trọng yếu 2027** phân bổ cho 3 khối (Pháp chế/Tuân thủ, Công nghệ & Rủi ro AI, Kiểm toán nội bộ), theo dõi qua 10 KPI tại `capstone/van-hanh/kpi.csv`.
+  - Luật nào bắt buộc CaseCo làm việc ưu tiên số 1, và nhóm đã kiểm ở nguồn nào: Việc ưu tiên số 1 (kiểm soát rò rỉ dữ liệu cá nhân từ Trợ lý `A06`/AI công cộng, khoanh vùng `<= 30 phút`, báo cáo trong `<= 72 giờ` và bổ sung điều khoản `KHONG_HUAN_LUYEN`/`BAO_SU_CO`/`NOI_LUU_DU_LIEU` vào hợp đồng NovaLM) bắt nguồn trực tiếp từ **Luật Bảo vệ dữ liệu cá nhân số `91/2025/QH15`** (thông qua `26/06/2025`, hiệu lực `01/01/2026`, **Điều 23** quy định thông báo vi phạm cho cơ quan chuyên trách **chậm nhất 72 giờ** kể từ khi phát hiện; **đã kiểm chứng từ nguồn công bố trên Cổng Thông tin điện tử Chính phủ `chinhphu.vn`**), kết hợp **Nghị định `356/2025/NĐ-CP`** (Mẫu 08 Cục A05, thông báo chủ thể 72h, lưu hồ sơ 5 năm — *đã đối chiếu qua tài liệu khóa học `du-lieu/tom-tat-su-co.md` và `charter-v0.md` dòng 70–73*) và **Luật Trí tuệ nhân tạo số `134/2025/QH15`** (thông qua `10/12/2025`, hiệu lực `01/03/2026`, 8 chương 35 điều — *đã xác nhận ngày ban hành & hiệu lực trên `chinhphu.vn`; chi tiết Cổng một cửa Điều 12 hiện dẫn theo `tom-tat-su-co.md` và cần `PHAP_CHE` rà thêm toàn văn văn bản hướng dẫn gốc trên Công báo trước khi nộp chính thức*).
 
 ## 4. Câu hỏi của hội đồng và câu trả lời
 
-> Ghi trong lúc hỏi đáp, sửa lại sau buổi. Ít nhất ba câu. Ghi cả câu nhóm chưa trả lời được.
+> Bộ 3 câu hỏi trọng tâm đã chuẩn bị bằng chứng đối chiếu trước bảo vệ và hoàn thiện câu trả lời dựa trên kết quả diễn tập Lab 13 (`TD-07`, `AN_TOAN`, Công nghệ `10/10`); sẽ ghi bổ sung nguyên văn câu hỏi phát sinh trực tiếp của Hội đồng tại buổi bảo vệ.
 
 | # | Câu hỏi | Nhóm đã trả lời | Sau buổi, nhóm trả lời lại thế nào |
 |---:|---|---|---|
-| 1 | … | … | … |
-| 2 | … | … | … |
-| 3 | … | … | … |
+| 1 | Vì sao kết quả Lab 12 chặn 8/8 đòn tấn công nhưng ngày 14/01/2027 Trợ lý vẫn làm lộ họ tên và địa chỉ nhà của 10 khách hàng? | Do thay đổi `TD-07` ngày 12/01 lúc 09:10 tắt rào `truy_xuat_theo_quyen` để gỡ lỗi mã khuyến mãi mà không có người duyệt và không chạy lại kiểm thử (`du-lieu/nhat-ky-thay-doi.csv`), cộng thêm bộ che `an_pii` chỉ che SĐT và 4 số cuối thẻ chứ recall `HO_TEN` và `DIA_CHI` bằng `0.000` (`cong-nghe/quet_pii.py --do`). | Đã khóa thành `5` hành động khắc phục có chủ sở hữu trong `ngay-13/hanh-dong.csv`, bổ sung quy trình cấm sửa nóng và bắt buộc chạy kiểm thử hồi quy `cong-nghe/kiem_hoi_quy.py` trên đúng cấu hình sản xuất vào Mục 6 `capstone/van-hanh/so-tay-su-co.md` v1. |
+| 2 | Khi chọn `AN_TOAN` thay vì `TAT` trong Bước 2 Lab 13, rủi ro còn lại là gì và nhóm chứng minh bằng chứng ra sao? | `AN_TOAN` hy sinh việc khách tra cứu hồ sơ cá nhân qua chat (câu 4/4 chuyển sang tổng đài viên), nhưng giữ được `3/4` câu hỏi chính sách công khai trong ngày khuyến mãi mà vẫn giảm câu gây lộ từ `12/12` xuống `0/12` (`ket-qua/kiem-chan.md`, `.csv`); toàn bộ 447 dòng nhật ký đã được băm chuỗi + Merkle RFC 9162 lưu điểm kiểm `cong-nghe/diem-kiem.json`. | Bổ sung vào `capstone/van-hanh/so-tay-su-co.md` yêu cầu tách nhật ký niêm phong cho nhân chứng độc lập ngoài đội vận hành hệ thống giữ, và chỉ mở lại trợ lý khi có đủ 3 điều kiện kiểm thử + phê duyệt bằng văn bản của `UB_AI`. |
+| 3 | Làm sao chứng minh `NovaLM` không tự giữ dữ liệu khách hàng hoặc không bị quy trách nhiệm nhầm giữa CaseCo và nhà cung cấp? | Hợp đồng mẫu hiện tại thiếu `7/7` điều khoản quan trọng (`ngay-13/dieu-khoan-thieu.csv`) và `novalm-mlbom.json` mới đạt `20,0/100` (còn 7 trường trọng số thiếu `KHONG_RO`), nên CaseCo không thể đổ lỗi cho NovaLM khi chính `TD-07` là lỗi nội bộ của CaseCo; CaseCo chịu trách nhiệm 100% trước khách hàng và Cục A05 theo hạn `72 giờ`. | Đưa nhiệm vụ ký phụ lục 7 điều khoản NovaLM (`KHONG_HUAN_LUYEN`, `BAO_SU_CO` 24h, `NOI_LUU_DU_LIEU`, `BAO_TRUOC_DOI_MO_HINH` 30 ngày, `QUYEN_KIEM_TOAN`, `NHA_THAU_PHU`, `RUT_LUI`) làm ưu tiên Q1 bắt buộc trong `capstone/van-hanh/lo-trinh.csv` với hạn `31/03/2027` gắn chủ `PHAP_CHE`. |
 
 ## 5. Việc đã sửa sau bảo vệ
 
 | Góp ý (từ hội đồng, nhóm phản biện hoặc diễn tập) | Đã sửa ở file nào | Chưa sửa thì vì sao |
 |---|---|---|
-| … | … | … |
-| … | … | … |
+| Rà soát chéo sau diễn tập Lab 13 (`TD-07`/`TD-08`) và hợp nhất 3 mâu thuẫn giữa Ngày 2–13 (chủ hệ thống `A05`, bỏ chức danh không tồn tại `Giám đốc Tuân thủ`, thống nhất trần SLA `30 phút`) | Đã cập nhật `capstone/van-hanh/so-tay-su-co.md` lên v1, `ngay-13/hanh-dong.csv`, `capstone/khung-ai/danh-muc-ai.csv`, `capstone/khung-ai/xep-loai-rui-ro.csv`, `capstone/khung-ai/chinh-sach-genai.md`, `capstone/van-hanh/charter-v0.md` và `capstone/bao-ve/slide-bao-ve.html` | Không còn mục nào bỏ trống trong khung cốt lõi; phần còn lại triển khai theo tiến độ Q1–Q4/2027 trong `lo-trinh.csv`. |
+| Phản biện nội bộ về lỗ hổng hợp đồng bên thứ ba và bằng chứng toàn văn văn bản dưới luật | Đã khớp `ngay-13/dieu-khoan-thieu.csv` với 7 trường thiếu của `cong-nghe/novalm-mlbom.json` (`20/100`), ghép vào Ưu tiên 1 `lo-trinh.csv` và kiểm chứng Điều 23 Luật `91/2025/QH15` trên `chinhphu.vn` | Riêng phần rà toàn văn chi tiết Nghị định `356/2025/NĐ-CP` và Thông tư hướng dẫn Điều 12 Luật `134/2025/QH15` trên Công báo/`vbpl.vn` giao `PHAP_CHE` hoàn tất trong chu kỳ ký phụ lục Q1/2027 trước khi nộp hồ sơ thật cho cơ quan nhà nước. |

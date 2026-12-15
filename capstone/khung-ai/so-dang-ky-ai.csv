@@ -1,0 +1,8 @@
+ma,he_thong,muc_dich,chu_so_huu,bac_eu,muc_vn,cap_noi_bo,quy_tac,nguoi_phe_duyet,trang_thai,kiem_dinh_gan_nhat,tham_dinh_lai
+A01,Ước tính thời gian đến (ETA),Báo khách số phút xe tới,Giám đốc Sản phẩm khách hàng,TOI_THIEU,THAP,CAP_1,R1,CHU_HT,DANG_CHAY,CHUA,KHI_DOI_MUC_DICH
+A03,Gợi ý điểm đến,Gợi ý điểm đến khi khách mở app,Giám đốc Sản phẩm khách hàng,TOI_THIEU,THAP,CAP_2,R2a,RR_AI;DPO,DANG_CHAY,CHUA,2028-12
+A05,Phát hiện cuốc xe gian lận,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận",Giám đốc Vận hành,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-09
+A06,Chatbot hỗ trợ khách,Trả lời câu hỏi thường gặp,Giám đốc Chăm sóc khách hàng,MINH_BACH,TRUNG_BINH,CAP_2,R2a;R2b,RR_AI;DPO,DANG_CHAY,CHUA,2028-01
+A08,Điểm an toàn lái xe (SafeScore),"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật",Giám đốc Vận hành tài xế,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-09
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast),Đề xuất duyệt hay từ chối hồ sơ ứng tuyển,Trưởng phòng Tuyển dụng tài xế,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,CHO_PHE_DUYET,2026-12,2027-09
+A11,"Xác thực khuôn mặt tài xế (FaceCheck, Ngày 6)",Đối chiếu khuôn mặt trước ca làm,Giám đốc Vận hành tài xế,TOI_THIEU,THAP,CAP_3,R3c;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-09

@@ -3,7 +3,7 @@ A01,Ước tính thời gian đến (ETA),CO,Báo khách số phút xe tới,"H�
 A02,Giá cao điểm,KHONG,,,,,,,
 A03,Gợi ý điểm đến,CO,Gợi ý điểm đến khi khách mở app,Lịch sử chuyến của từng khách,TU_DONG,Khách hàng,THAP,,Giám đốc Sản phẩm khách hàng
 A04,Khóa tài khoản sau 5 lần sai mật khẩu,KHONG,,,,,,,
-A05,Phát hiện cuốc xe gian lận,CO,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận","GPS, thời gian, thanh toán",TU_DONG,"Tài xế, khách hàng",CAO,"Nhóm Xử lý khiếu nại tài xế, xem lại trong 24 giờ",Trưởng phòng Quản lý rủi ro
+A05,Phát hiện cuốc xe gian lận,CO,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận","GPS, thời gian, thanh toán",TU_DONG,"Tài xế, khách hàng",CAO,"Nhóm Xử lý khiếu nại tài xế, xem lại trong 24 giờ",Giám đốc Vận hành
 A06,Chatbot hỗ trợ khách,CO,Trả lời câu hỏi thường gặp,"Kho câu hỏi, chính sách giá, lịch sử hội thoại",TU_DONG,Khách hàng,TRUNG_BINH,Nhân viên chăm sóc khách hàng nhận chuyển tiếp,Giám đốc Chăm sóc khách hàng
 A07,Từ chối hồ sơ tài xế trên 60 tuổi,KHONG,,,,,,,
 A08,Điểm an toàn lái xe (SafeScore),CO,"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật","Phanh gấp, tăng tốc, tốc độ từ app tài xế",HO_TRO,Tài xế,CAO,Trưởng nhóm Vận hành tài xế,Giám đốc Vận hành tài xế

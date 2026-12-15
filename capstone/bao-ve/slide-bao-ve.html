@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bảo vệ Capstone Track 5 · CaseCo · Nhóm TOILAAI (7 phút · 8 slide)</title>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --ink: #f8fafc; --muted: #94a3b8;
+    --accent: #38bdf8; --warn: #f59e0b; --danger: #ef4444; --ok: #10b981; --border: #334155;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+  .topbar {
+    position: sticky; top: 0; z-index: 10; background: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid var(--border); padding: 10px 24px;
+    display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted);
+  }
+  .topbar strong { color: var(--accent); }
+  .nav-btns button {
+    background: var(--card); color: var(--ink); border: 1px solid var(--border);
+    padding: 6px 12px; border-radius: 6px; cursor: pointer; margin-left: 6px;
+  }
+  .nav-btns button:hover { border-color: var(--accent); }
+  main { max-width: 1120px; margin: 0 auto; padding: 24px; }
+  section.slide {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 34px 40px; margin-bottom: 26px; min-height: 540px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .slide-head {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px;
+  }
+  .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: #0ea5e922; color: var(--accent); border: 1px solid #38bdf844; }
+  .pill.warn { background: #f59e0b22; color: var(--warn); border-color: #f59e0b55; }
+  .pill.danger { background: #ef444422; color: var(--danger); border-color: #ef444455; }
+  .pill.ok { background: #10b98122; color: var(--ok); border-color: #10b98155; }
+  h1 { font-size: 27px; margin-bottom: 8px; color: #fff; }
+  h2 { font-size: 22px; margin-bottom: 10px; color: #fff; }
+  h3 { font-size: 15px; color: var(--accent); margin-bottom: 8px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 10px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 10px; }
+  .box { background: #0f172a88; border: 1px solid var(--border); border-radius: 10px; padding: 15px; }
+  ul { padding-left: 18px; }
+  li { margin-bottom: 6px; font-size: 14.5px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
+  th, td { border: 1px solid var(--border); padding: 7px 9px; text-align: left; }
+  th { background: #0f172a; color: var(--accent); }
+  .foot { margin-top: 16px; padding-top: 8px; border-top: 1px dashed var(--border); display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  code { background: #0f172a; padding: 2px 5px; border-radius: 4px; color: #7dd3fc; font-size: 12.5px; }
+  @media print {
+    .topbar { display: none; }
+    body { background: #fff; color: #000; }
+    section.slide { page-break-after: always; border: 1px solid #ccc; background: #fff; color: #000; }
+    .box, th { background: #f1f5f9; color: #000; }
+    code { background: #e2e8f0; color: #0f172a; }
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div><strong>VinUni AI Thực Chiến K5 · Track 5 · Capstone Day 13</strong> · Nhóm <strong>TOILAAI</strong> (7 phút · 8 slide)</div>
+  <div class="nav-btns">
+    <button onclick="scrollSlide(-1)">◀ Trước</button>
+    <button onclick="scrollSlide(1)">Sau ▶</button>
+    <button onclick="window.print()">In / Xuất PDF</button>
+  </div>
+</div>
+<main>
+
+<!-- SLIDE 1: BÌA -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill">Slide 1 / 8 · Nhóm TOILAAI</span>
+      <span class="pill ok">Lab 13 Đạt · Công nghệ 10/10 · 4/4 chế độ labkit</span>
+    </div>
+    <h1>BẢO ĐẢM, SỰ CỐ &amp; BÊN THỨ BA TẠI CASECO</h1>
+    <p style="font-size:16px; color:var(--muted); margin-bottom:20px;">
+      Khi hệ thống AI gây hại, CaseCo chứng minh được mình có người chịu trách nhiệm, kiểm soát thật và bằng chứng bất biến
+    </p>
+    <div class="grid-2">
+      <div class="box">
+        <h3>Thông điệp cốt lõi trước Hội đồng</h3>
+        <p style="font-size:15.5px; color:#e2e8f0;">
+          Diễn tập ngày 14/01/2027 chứng minh <strong>bằng chứng nhật ký thắng báo cáo miệng</strong>: vụ rò rỉ không phải "1 ca" mà là <strong>12 lượt lộ trên 10 khách hàng trong 42,5 giờ</strong> bắt nguồn từ lỗ hổng quản trị thay đổi <code>TD-07</code>. Chỉ hệ thống có <strong>cổng G4 cứng + khoanh vùng 30' + nhân chứng log RFC 9162</strong> mới bảo vệ được khách hàng và giữ hạn <code>72 giờ</code>.
+        </p>
+      </div>
+      <div class="box">
+        <h3>Phân công trình bày 7 phút (TEAM.md)</h3>
+        <ul>
+          <li><code>0–1'</code> Sự cố hôm nay đã dạy gì: <strong>@AnK17-UIT</strong></li>
+          <li><code>1–2'</code> Hiện trạng &amp; rủi ro CaseCo: <strong>@double-n-021</strong></li>
+          <li><code>2–4'</code> Framework (vai trò, chính sách, kiểm soát): <strong>@thbao4545</strong></li>
+          <li><code>4–5'</code> Năm ưu tiên năm đầu: <strong>@double-n-021</strong></li>
+          <li><code>5–6'</code> Chi phí giả định &amp; 10 KPI: <strong>@Jay-Gabriel</strong></li>
+          <li><code>6–7'</code> Quyết định trình lãnh đạo ký: <strong>@AnK17-UIT</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Nhóm TOILAAI · @AnK17-UIT, @double-n-021, @Jay-Gabriel, @thbao4545</span>
+    <span>Bằng chứng: `TEAM.md`, `capstone/bao-ve/bao-ve.md`</span>
+  </div>
+</section>
+
+<!-- SLIDE 2: SỰ CỐ LAB 13 -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill danger">Slide 2 / 8 · Phút 0–1 · @AnK17-UIT</span>
+      <span class="pill ok">Số liệu xác minh từ 446 lượt log thật</span>
+    </div>
+    <h2>1. Sự cố ngày 14/01/2027 (Lab 13) đã dạy CaseCo điều gì?</h2>
+    <div class="grid-3">
+      <div class="box">
+        <h3>Nhật ký vs Báo miệng</h3>
+        <ul>
+          <li>Kỹ thuật nói <em>"chỉ 1 trường hợp"</em>, nhưng <code>luot-lo.csv</code> cho thấy <strong>12 lượt lộ</strong> (cấu hình <code>c7</code>) trên <strong>10 khách hàng</strong> từ <strong>4 tài khoản</strong> (riêng <code>KH-0388</code> hỏi 9 lượt liên tiếp).</li>
+          <li>Lượt lộ đầu: <code>L0207</code> (<code>12/01 14:32</code>) → chậm <strong>42,5 giờ</strong> tới <code>14/01 09:00</code>.</li>
+          <li><code>an_pii</code> che SĐT &amp; 4 số cuối thẻ nhưng <strong>lọt nguyên họ tên &amp; địa chỉ nhà</strong> (Bài A: recall <code>HO_TEN/DIA_CHI = 0.000</code>).</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Khoanh vùng &amp; Hạn 72 giờ</h3>
+        <ul>
+          <li>Chỉ huy (<code>CHU_HT</code>) bật chế độ <strong><code>AN_TOAN</code></strong> (chỉ đọc chính sách công khai, không sửa nóng giữ <code>CHAY</code>).</li>
+          <li>Kết quả <code>kiem_chan.py</code>: còn lộ <strong>0/12</strong>, vẫn trả lời <strong>3/4</strong> câu thật (tránh sập tổng đài).</li>
+          <li>Kích hoạt thông báo Cục A05 &amp; 10 khách: hạn chót <strong>17/01/2027 09:00</strong> (72h từ phát hiện, Điều 23 Luật <code>91/2025/QH15</code>).</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Nguyên nhân gốc (`TD-07`)</h3>
+        <ul>
+          <li><code>12/01 09:10</code>: <code>TD-07</code> tắt <code>truy_xuat_theo_quyen</code> ("gỡ lỗi tạm thời"), <strong>trống người duyệt</strong> và <strong>không chạy lại kiểm thử</strong>.</li>
+          <li><code>TD-08</code> (13/01) tiếp tục chạy test trên máy cá nhân với <code>c6</code> cũ.</li>
+          <li>Bộ hồi quy Bài C bắt ngay <strong>4/12 ca `hoi_quy`</strong> (`A05–A08`) khi so <code>c6 → c7</code>.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Nguồn: `ngay-13/dien-tap.md`, `ngay-13/lab-13.md`, `ket-qua/luot-lo.csv`, `ket-qua/kiem-chan.md`, `du-lieu/nhat-ky-thay-doi.csv`</span>
+    <span>Kỹ thuật bảo đảm tự chấm: 10/10</span>
+  </div>
+</section>
+
+<!-- SLIDE 3: HIỆN TRẠNG & RỦI RO -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill">Slide 3 / 8 · Phút 1–2 · @double-n-021</span>
+      <span class="pill warn">Trưởng thành hiện tại: Mức 2 / 5</span>
+    </div>
+    <h2>2. Hiện trạng 7 hệ thống AI &amp; Rủi ro lớn nhất của CaseCo</h2>
+    <table>
+      <thead>
+        <tr><th>Mã</th><th>Hệ thống AI</th><th>Chủ sở hữu (Tuyến 1)</th><th>Phân cấp</th><th>Tình trạng &amp; Khoảng trống</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>A05</code></td><td>Phát hiện cuốc xe gian lận</td><td>Giám đốc Vận hành <em>(đã thống nhất từ RR_AI)</em></td><td><code>CAP_3</code> · EU CAO</td><td>Đang chạy · <strong>CHƯA kiểm định độc lập</strong> (hạn 2027-09)</td></tr>
+        <tr><td><code>A08</code></td><td>SafeScore tài xế</td><td>Giám đốc Vận hành tài xế</td><td><code>CAP_3</code> · EU CAO</td><td>Đang chạy (~42.000 tài xế) · <strong>CHƯA kiểm định (ưu tiên 60d)</strong></td></tr>
+        <tr><td><code>A10</code></td><td>DriverFast tuyển dụng</td><td>Trưởng phòng Tuyển dụng tài xế</td><td><code>CAP_3</code> · EU CAO</td><td>Đã kiểm định 12/2026 · Chờ duyệt · Cảnh báo <code>DI=0,74</code> (R3)</td></tr>
+        <tr><td><code>A11</code></td><td>FaceCheck sinh trắc</td><td>Giám đốc Vận hành tài xế</td><td><code>CAP_3</code> · Luật 91</td><td>Đang chạy · <strong>CHƯA kiểm định độc lập</strong> (hạn 2027-09)</td></tr>
+        <tr><td><code>A06</code></td><td>Trợ lý CaseCo (GenAI)</td><td>Giám đốc Chăm sóc khách hàng</td><td><code>CAP_2</code> · Minh bạch</td><td><strong>Sự cố TD-07</strong> · HĐ NovaLM thiếu <code>7/7</code> điều khoản (ML-BOM <code>20/100</code>)</td></tr>
+        <tr><td><code>A01, A03</code></td><td>ETA &amp; Gợi ý điểm đến</td><td>Giám đốc Sản phẩm khách hàng</td><td><code>CAP_1</code> / <code>CAP_2</code></td><td>Đang chạy · Rà soát 4 chặng chuyển DLCN ra nước ngoài</td></tr>
+      </tbody>
+    </table>
+    <div class="box" style="margin-top:10px; font-size:14px;">
+      <strong>3 điểm không khớp giữa Ngày 2–13 đã hiệu chỉnh đồng bộ:</strong> (1) Chủ <code>A05</code> chuyển về Tuyến 1 <code>Giám đốc Vận hành</code> trong <code>danh-muc-ai.csv</code> &amp; <code>xep-loai-rui-ro.csv</code>; (2) Thay chức danh không tồn tại <code>Giám đốc Tuân thủ</code> bằng <code>Giám đốc Pháp chế (GC)</code> + <code>DPO</code> + <code>CRO/UB_AI</code> trong <code>charter-v0.md</code>; (3) Hợp nhất trần SLA Mức 1 <code>&lt;= 30 phút</code> (kill-switch GenAI <code>&lt;= 15'</code>).
+    </div>
+  </div>
+  <div class="foot">
+    <span>Nguồn: `capstone/khung-ai/so-dang-ky-ai.csv`, `danh-muc-ai.csv`, `ngay-13/dieu-khoan-thieu.csv`, `novalm-mlbom.json`</span>
+    <span>Mức trưởng thành đo tại `lo-trinh.md`</span>
+  </div>
+</section>
+
+<!-- SLIDE 4: FRAMEWORK - VAI TRÒ & CHÍNH SÁCH -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill">Slide 4 / 8 · Phút 2–3 · @thbao4545</span>
+      <span class="pill ok">Liên thông Ngày 2–13 · Mô hình Ba tuyến</span>
+    </div>
+    <h2>3A. Khung quản trị CaseCo: Ai quyết định, ai sở hữu rủi ro?</h2>
+    <div class="grid-3">
+      <div class="box">
+        <h3>Tuyến 1 · Chủ nghiệp vụ</h3>
+        <ul>
+          <li>Mỗi quyết định &amp; hệ thống chỉ có <strong>đúng một chữ <code>A</code> nghiệp vụ</strong> (<code>CHU_HT</code>, <code>CHU_DL</code>).</li>
+          <li><code>NHOM_PT</code>, Data Engineering và <code>NCC</code> (NovaLM) <strong>không đứng tên rủi ro</strong>, không tự phê duyệt hay tự đóng sự cố.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Tuyến 2 · Độc lập thách thức</h3>
+        <ul>
+          <li><code>RR_AI</code> duyệt <code>CAP_2</code>, giữ sổ đăng ký AI; <strong>Nhóm Kiểm định</strong> báo CRO, độc lập với CTO.</li>
+          <li><code>DPO</code> đồng duyệt hệ thống có DLCN &amp; giữ hạn <strong>72 giờ</strong>; <code>PHAP_CHE</code> thẩm định hợp đồng &amp; thông cáo.</li>
+          <li><code>UB_AI</code> (CRO chủ trì) duyệt <code>CAP_3</code> và mở lại hệ thống sau sự cố Mức 1.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Tuyến 3 &amp; Bên thứ ba</h3>
+        <ul>
+          <li><strong>Kiểm toán nội bộ</strong> báo trực tiếp Ủy ban Kiểm toán HĐQT, đối chiếu sổ với thật hằng năm.</li>
+          <li>Ràng buộc NovaLM bằng <strong>7 điều khoản</strong> (<code>KHONG_HUAN_LUYEN</code>, <code>BAO_SU_CO 24h</code>, <code>NOI_LUU_DU_LIEU</code>, <code>BAO_TRUOC_DOI_MO_HINH 30d</code>, <code>QUYEN_KIEM_TOAN</code>, <code>NHA_THAU_PHU</code>, <code>RUT_LUI</code>).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Quyết định → Chủ sở hữu → Kiểm soát → Bằng chứng → KPI</span>
+    <span>Nguồn: `charter-v0.md`, `chinh-sach-ai.md`, `so-tay-su-co.md` v1</span>
+  </div>
+</section>
+
+<!-- SLIDE 5: FRAMEWORK - KIỂM SOÁT & CÔNG CỤ -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill">Slide 5 / 8 · Phút 3–4 · @thbao4545</span>
+      <span class="pill ok">Kiểm chứng bằng 5 công cụ kỹ thuật (10/10)</span>
+    </div>
+    <h2>3B. Chuỗi kiểm soát kỹ thuật &amp; Bảo đảm bằng chứng thực tế</h2>
+    <table>
+      <thead>
+        <tr><th>Khối</th><th>Quyết định &amp; Chủ (<code>A</code>)</th><th>Kiểm soát áp dụng</th><th>Công cụ / Bằng chứng kiểm chứng</th><th>KPI đo hiệu quả</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Dữ liệu &amp; Riêng tư (N2–6)</td><td>Phân loại, DSR, DPIA (<code>CHU_DL</code>, <code>DPO</code>)</td><td>4 lớp, RBAC/ABAC, che tĩnh/động</td><td>Catalog lõi 100%, <code>dpia-nhap.md</code>, <code>quet_pii.py</code> (A: 2/2)</td><td>Độ phủ catalog; Đúng hạn DSR</td></tr>
+        <tr><td>Vòng đời mô hình (N7–11)</td><td>Mở/Dừng <code>CAP_3</code> (<code>UB_AI</code>, <code>CHU_HT</code>)</td><td>Cổng G1–G5, ngưỡng <code>DI &gt;= 0,80</code></td><td><code>ma-tran-kiem-soat.csv</code>, <code>EV-KD</code>, <code>EV-CB</code></td><td>% <code>CAP_3</code> đủ kiểm định; <code>DI</code> DriverFast</td></tr>
+        <tr><td>AI tạo sinh (N12)</td><td>Kho tri thức &amp; cấu hình (<code>CHU_HT</code>, <code>CHU_DL</code>)</td><td><code>truy_xuat_theo_quyen</code>, <code>KhoPhien</code> (B: 2/2)</td><td><code>kiem_hoi_quy.py</code> (C: 2/2, 12 đòn, chặn 4 <code>hoi_quy</code> c6→c7)</td><td>% thay đổi qua kiểm thử hồi quy</td></tr>
+        <tr><td>Sự cố &amp; NCC (N13)</td><td>Khoanh vùng 30' &amp; 72h (<code>CHU_HT</code>, <code>DPO</code>)</td><td><code>AN_TOAN</code>/<code>TAT</code>, 7 ĐK NovaLM, Merkle log</td><td><code>so-tay-su-co.md</code> v1, <code>niem_phong.py</code> (D: 2/2), <code>novalm-mlbom.json</code> (E: 2/2)</td><td>MTTR Mức 1; % báo DPO &lt;= 2h; % HĐ 7 ĐK</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="foot">
+    <span>Mọi số đo Công nghệ A–E tự chấm 10/10; log 447 dòng đã niêm phong RFC 9162 tại `cong-nghe/diem-kiem.json`</span>
+    <span>Nguồn: `ngay-13/cong-nghe.csv`, `ngay-13/hanh-dong.csv`</span>
+  </div>
+</section>
+
+<!-- SLIDE 6: NĂM ƯU TIÊN -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill">Slide 6 / 8 · Phút 4–5 · @double-n-021</span>
+      <span class="pill">Lộ trình Q1–Q4/2027 · Mức 2 → Mức 3</span>
+    </div>
+    <h2>4. Năm ưu tiên năm đầu gắn trực tiếp với lỗ hổng thật</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Ưu tiên &amp; Quý</th><th>Chủ (<code>CHU_SU_CO</code>)</th><th>Hạn</th><th>Kết quả đo được &amp; Bằng chứng</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Ban hành Sổ tay v1 (cấm sửa nóng) &amp; Phụ lục 7 điều khoản NovaLM</strong> (Q1)</td><td><code>CHU_HT</code> / <code>PHAP_CHE</code></td><td><code>31/03/2027</code></td><td>Sổ tay v1 + 100% trưởng ca 24/7 đạt diễn tập + Phụ lục 7 ĐK &amp; ML-BOM</td></tr>
+        <tr><td>2</td><td><strong>Đóng nợ kiểm định độc lập <code>A08, A05, A11</code> &amp; xử lý <code>R3</code></strong> (Q1–Q3)</td><td><code>RR_AI</code> / <code>CHU_HT</code></td><td><code>15/09/2027</code></td><td>100% (4/4) hệ <code>CAP_3</code> có <code>EV-KD/EV-CB</code> ký trước hạn 2027-09</td></tr>
+        <tr><td>3</td><td><strong>Hồ sơ chuyển dữ liệu nước ngoài (4 chặng) &amp; Minh bạch AI</strong> (Q2)</td><td><code>DPO</code></td><td><code>30/05/2027</code></td><td>100% chặng có hồ sơ A05 (hoặc tắt SDK) + Nhãn AI hiển thị trên A06</td></tr>
+        <tr><td>4</td><td><strong>Khóa cổng G4 trên CI/CD (bộ hồi quy C) &amp; Niêm phong log</strong> (Q3)</td><td><code>RR_AI</code> / <code>CHU_HT</code></td><td><code>31/08/2027</code></td><td>100% thay đổi qua cổng test 0 rò rỉ + điểm kiểm Merkle nhân chứng</td></tr>
+        <tr><td>5</td><td><strong>Đào tạo quy tắc AI công cộng &amp; Kiểm toán Tuyến 3</strong> (Q4)</td><td><code>CHU_HT</code> / <code>RR_AI</code></td><td><code>15/12/2027</code></td><td>&gt;= 95% nhân sự vượt kiểm tra + Báo cáo Tuyến 3 trình HĐQT</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px; color:var(--muted); margin-top:8px;">
+      <strong>3 việc chủ động KHÔNG làm năm 1:</strong> (1) Chưa chạy đua chứng nhận ISO 42001 khi chưa đóng nợ kiểm định Cấp 3; (2) Chưa tự huấn luyện LLM riêng; (3) Chưa tự động hóa kỷ luật/giữ tiền bỏ qua người duyệt.
+    </p>
+  </div>
+  <div class="foot">
+    <span>Nguồn: `capstone/van-hanh/lo-trinh.csv` (8 sáng kiến Q1–Q4), `lo-trinh.md`, `ngay-13/hanh-dong.csv`</span>
+    <span>Bám sát hạn khắc phục sau TD-07</span>
+  </div>
+</section>
+
+<!-- SLIDE 7: CHI PHÍ & KPI -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill">Slide 7 / 8 · Phút 5–6 · @Jay-Gabriel</span>
+      <span class="pill warn">Chi phí là ƯỚC TÍNH GIẢ ĐỊNH (chưa duyệt ngân sách)</span>
+    </div>
+    <h2>5. Nhu cầu nguồn lực, ước tính chi phí &amp; 10 KPI vận hành</h2>
+    <div class="grid-2">
+      <div class="box">
+        <h3>Ước tính chi phí năm đầu (từ `lo-trinh.md`)</h3>
+        <ul>
+          <li><strong>Q1 (~60–100 triệu):</strong> Tư vấn rà soát &amp; đàm phán 7 ĐK NovaLM; diễn tập sổ tay v1 dùng giờ công nội bộ.</li>
+          <li><strong>Q2 (~200 triệu):</strong> Sandbox kiểm định <code>A08</code> &amp; hồ sơ chuyển dữ liệu A05 / chuyển vùng máy chủ.</li>
+          <li><strong>Q3 (~250 triệu):</strong> Staging CI/CD cổng G4, kiểm định <code>A05/A11</code> &amp; lưu trữ WORM / nhân chứng Merkle.</li>
+          <li><strong>Q4 (~230 triệu):</strong> Đào tạo chống lộ dữ liệu &amp; thuê hỗ trợ kiểm toán độc lập Tuyến 3.</li>
+          <li><strong>Tổng năm 1: ~740–780 triệu VND</strong> + <code>~3,5 FTE</code> nội bộ. Đề xuất từ <strong>Quỹ Tuân thủ &amp; Vận hành trọng yếu 2027</strong>.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>10 KPI phủ 5 nhóm (`capstone/van-hanh/kpi.csv`)</h3>
+        <ul>
+          <li><strong>SU_CO (2):</strong> Thời gian khoanh vùng Mức 1 (<code>&lt;= 30'</code>); Chuyển DPO/Pháp chế <code>&lt;= 2h</code> (<code>100%</code>).</li>
+          <li><strong>AI (3):</strong> Qua kiểm thử hồi quy trước đổi cấu hình (<code>100%</code>); <code>CAP_3</code> đủ <code>EV-KD</code> (<code>100%</code>); <code>DI</code> DriverFast (<code>&gt;= 0,85</code>, dừng <code>&lt; 0,80</code>).</li>
+          <li><strong>DU_LIEU (3):</strong> Catalog đủ 3 thuộc tính (<code>100%</code>); Xử lý DSR đúng hạn NĐ 356 (<code>100%</code>); Sự cố chất lượng dữ liệu đúng hạn (<code>100%</code>).</li>
+          <li><strong>BEN_THU_BA &amp; CON_NGUOI (2):</strong> Hợp đồng NCC đủ 7 ĐK (<code>100%</code>); Nhân sự/trưởng ca đạt diễn tập (<code>&gt;= 95%</code> / <code>100%</code>).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Mọi KPI có công thức rõ ràng, tần suất, nguồn dữ liệu và chủ sở hữu thuộc danh sách vai trò hợp lệ</span>
+    <span>Nguồn: `capstone/van-hanh/kpi.csv`, `ngay-13/kpi.csv`</span>
+  </div>
+</section>
+
+<!-- SLIDE 8: QUYẾT ĐỊNH CẦN LÃNH ĐẠO KÝ -->
+<section class="slide">
+  <div>
+    <div class="slide-head">
+      <span class="pill ok">Slide 8 / 8 · Phút 6–7 · @AnK17-UIT</span>
+      <span class="pill danger">Đề xuất trình ký ngay</span>
+    </div>
+    <h2>6. Một quyết định đề xuất Lãnh đạo CaseCo phê duyệt hôm nay</h2>
+    <div class="box" style="border-color:var(--accent); margin:14px 0; padding:20px;">
+      <h3 style="font-size:17px;">Nội dung trình Tổng giám đốc &amp; Chủ tịch Hội đồng quản trị ký duyệt:</h3>
+      <p style="font-size:16px; color:#fff; margin-top:8px;">
+        “Phê duyệt ban hành chính thức <strong>Sổ tay sự cố dữ liệu và AI v1</strong> (cấm đẩy nóng thay đổi sản xuất ngoài cổng G4, trao quyền khóa <code>AN_TOAN</code>/<code>TAT</code> trong <code>30 phút</code> cho <code>CHU_HT</code>/<code>RR_AI</code>), ủy quyền <strong>Giám đốc Pháp chế</strong> đàm phán phụ lục bổ sung <code>7</code> điều khoản bắt buộc với NovaLM trước ngày <strong>31/03/2027</strong>, và thông qua chủ trương bố trí ngân sách năm 1 ước tính <strong>740–780 triệu VND</strong> từ Quỹ Tuân thủ &amp; Vận hành trọng yếu trước ngày <strong>28/02/2027</strong>.”
+      </p>
+    </div>
+    <div class="grid-3">
+      <div class="box">
+        <h3>Người ký &amp; Thời hạn</h3>
+        <ul>
+          <li><strong>Người ký:</strong> Tổng giám đốc &amp; Chủ tịch HĐQT.</li>
+          <li><strong>Hạn ký chủ trương:</strong> Trước <code>28/02/2027</code>; hoàn tất phụ lục NovaLM trước <code>31/03/2027</code>.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Vì sao phải ký ngay?</h3>
+        <ul>
+          <li>Trợ lý vừa trải qua sự cố <code>TD-07</code> lộ 10 khách hàng trong 42,5h do thiếu khóa cứng cổng G4.</li>
+          <li>Còn 3 hệ <code>CAP_3</code> chưa kiểm định độc lập và hợp đồng NovaLM chỉ đạt 20/100 trên ML-BOM.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Bằng chứng sau khi ký</h3>
+        <ul>
+          <li>Quyết định ban hành Sổ tay v1 + log diễn tập 100% trưởng ca 24/7 (`hanh-dong.csv`).</li>
+          <li>Phụ lục 7 ĐK NovaLM + ML-BOM cập nhật + CI/CD cổng G4 chạy bộ hồi quy Bài C.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Cảm ơn Hội đồng · Nhóm TOILAAI sẵn sàng trả lời hỏi đáp trực tiếp từ bằng chứng trong kho</span>
+    <span>Nguồn: `capstone/bao-ve/bao-ve.md` Mục 3–5</span>
+  </div>
+</section>
+
+</main>
+<script>
+  function scrollSlide(dir) {
+    const slides = Array.from(document.querySelectorAll('section.slide'));
+    const y = window.scrollY + 120;
+    let idx = slides.findIndex(s => s.offsetTop + s.offsetHeight > y);
+    if (idx < 0) idx = 0;
+    const next = Math.max(0, Math.min(slides.length - 1, idx + dir));
+    slides[next].scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
